@@ -48,3 +48,10 @@ El archivo principal de Godot deberá encontrarse en:
 
 game/project.godot
 
+
+
+## Versiones históricas
+
+Las copias anteriores del juego están organizadas por separado en
+[archive/versiones/](archive/versiones/), con un índice y sus archivos originales.
+La versión de desarrollo más reciente se integrará en `game/` cuando esté lista.

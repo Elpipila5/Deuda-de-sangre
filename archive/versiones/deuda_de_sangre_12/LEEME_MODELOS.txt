@@ -1,0 +1,54 @@
+DEUDA DE SANGRE 10 — MISIONES Y CUATRO MODELOS NUEVOS
+
+Base: deuda_de_sangre10_misiones.zip, conservando sus tres encargos.
+Abre project.godot con Godot 4.6.3, espera la importación y pulsa F5.
+
+MODELOS SOLICITADOS
+Carnicero_texture.obj -> El Carnicero, tanto en el mapa como en sus cinemáticas.
+Zen_Modelos.obj -> Zen, tanto en el mapa como en sus cinemáticas.
+NPC-GANSTER-MALE.obj -> Pandilleros rivales hombres, junto a las mujeres existentes.
+NPC-WOMAN.obj -> Civiles mujeres, junto a los hombres existentes.
+
+Los civiles alternan sus dos modelos. En cada una de las tres zonas de la banda
+rival se conservan los seis NPC, ahora tres hombres y tres mujeres.
+Los aliados y policías conservan sus modelos anteriores.
+
+Los tres OBJ en pose T se adaptaron a las animaciones ya existentes del juego.
+Los dos NPC nuevos caminan y mantienen sus comportamientos, daño y ragdoll.
+Zen conserva la pose original de su OBJ y tiene una oscilación de reposo;
+su modelo no contiene caminata ni animación facial.
+Para evitar cargar casi un millón de caras por cada Zen, se preparó una copia
+para el juego con 50000 caras. El archivo original del repositorio no se cambia.
+
+TEXTURAS Y ALCANCE
+Las cuatro texturas nuevas son las del repositorio, empaquetadas sin cambiar
+sus bytes. No se añadieron tintes de color a sus materiales.
+Los modelos, texturas, materiales e importaciones que ya tenía la entrega base
+se conservan. También se conservan los shaders, la iluminación, las opciones,
+los controles y la lógica de las misiones.
+Sólo cambian npc.gd (selección del modelo) y cinematicas/actor.gd (actores reales),
+además de la nota de personajes en LEEME_MISIONES.txt.
+Los detalles y hashes están en characters/nuevos/ORIGEN.json y
+pruebas/integridad_modelos.json. integridad_version10.json corresponde a la
+integración anterior de misiones; el informe de modelos documenta esta etapa.
+
+CONTROLES CONSERVADOS
+M: mapa y localización de contactos. J: diario de encargos.
+E: hablar o recoger objetos. F: vehículos.
+Las misiones se piden al acercarte a los contactos, sin botones de prueba.
+
+VALIDACIÓN
+Godot 4.6.3: 31 comprobaciones de modelos y 131 de misiones correctas.
+Se comprobaron ambos sexos de NPC en sus poblaciones, animación del esqueleto,
+colisiones, huida, daño, ragdoll, contactos y cinemáticas, además de la batería
+de objetivos, guardado y recompensas de las misiones.
+También se renderizaron los modelos en reposo y caminando para revisar pesos,
+ropa y accesorios. No se realizó una partida manual completa en Windows.
+
+Pruebas:
+godot --headless --path . --script res://pruebas/verificar_modelos.gd
+godot --headless --path . --script res://pruebas/verificar_encargos.gd
+
+Se conserva el error previo de alineación !is_inside_tree() de los NPC de la
+versión 10, ya documentado en LEEME_MISIONES.txt. No se modificó ese sistema.
+La carpeta .godot se regenera al importar; no se incluye en el ZIP.

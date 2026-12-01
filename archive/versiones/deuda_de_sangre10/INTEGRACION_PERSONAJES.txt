@@ -1,0 +1,13 @@
+INTEGRACIÓN DE PERSONAJES — DEUDA DE SANGRE 4
+
+Moisex (moisex.glb) es el único personaje controlable. El resto de modelos se asignan aleatoriamente a los NPC.
+Los archivos GLB se encuentran en res://characters/.
+El puente character_visual.gd busca AnimationPlayer y selecciona idle/walk y otras animaciones disponibles.
+
+IMPORTANTE: Es una primera integración de modelos y animaciones, NO una integración completa de armas con huesos.
+Las armas del jugador siguen usando los pivotes procedurales originales; habrá que conectar la mano al hueso adecuado en una segunda fase.
+La escala y orientación de los GLB pueden necesitar ajustes según la exportación desde Blender.
+No se ha podido ejecutar Godot aquí para comprobar la apariencia final.
+
+Abre project.godot en Godot, espera a que importe los GLB y ejecuta la escena principal.
+Si el personaje no se ve, comprueba la escala y orientación de MoisexVisual.

@@ -1,0 +1,494 @@
+{
+  "base": "deuda_de_sangre10.zip",
+  "scripts_originales_modificados": [
+    "main.gd",
+    "map_screen.gd",
+    "player.gd"
+  ],
+  "campana_retirada": [
+    "mission_manager.gd",
+    "mission_manager.gd.uid"
+  ],
+  "archivos_originales_sin_cambios": 116,
+  "recursos_preservados": [
+    {
+      "archivo": "CAMBIOS_NPC.txt",
+      "sha256": "44d43df945ed813715e83e1809c215842240d9542c94bffe832f4a7717370c44"
+    },
+    {
+      "archivo": "car.gd",
+      "sha256": "4bdd3e2bf123c0165de238d93a57e2462b7680a8090b509981054d5865f79d50"
+    },
+    {
+      "archivo": "car.gd.uid",
+      "sha256": "d738094ef29e4f2b27e78dd772c2d6ab199ac469e083148f418bb80df7aa0634"
+    },
+    {
+      "archivo": "characters/animations tall childbase.glb",
+      "sha256": "8e6aaad3951a2941f80dcc0429be7944eb711c2e32df931e146c06818d833b12"
+    },
+    {
+      "archivo": "characters/animations tall childbase.glb.import",
+      "sha256": "e39b0e240296f78c253a03550149415ff0ceca5ae75f431c11f1e539061331b0"
+    },
+    {
+      "archivo": "characters/animations tall childbase_texture_0.png",
+      "sha256": "ca26775026397ae228f595b069d5ade1b533c813f4f4c80c634a681940655cd8"
+    },
+    {
+      "archivo": "characters/animations tall childbase_texture_0.png.import",
+      "sha256": "918e0cf576372faa66ed7fb840412ce8054aa3a2d53281bc45ae9314e898e03c"
+    },
+    {
+      "archivo": "characters/animations tall childbase_texture_0_metallic.png-texture_0_roughness.png",
+      "sha256": "ee7720629530ca582e3fdffa048c7533b24c9adc1b140aeac569b2170003f190"
+    },
+    {
+      "archivo": "characters/animations tall childbase_texture_0_metallic.png-texture_0_roughness.png.import",
+      "sha256": "57d3fe45f83a1b20d2a23a4631025c96c34db92d5c63e10d7f3ae65c10496d89"
+    },
+    {
+      "archivo": "characters/animations tall childbase_texture_0_normal.png",
+      "sha256": "39a1eb701f1360a271fba34aa4ba14f9a8f9654520a3357a4a941651e2c5628a"
+    },
+    {
+      "archivo": "characters/animations tall childbase_texture_0_normal.png.import",
+      "sha256": "398f44f5704127538b380424054aa18ab557131d68a1687f0cf42b5be289e9a7"
+    },
+    {
+      "archivo": "characters/character_visual.gd",
+      "sha256": "f1166771e15fb7e6bdf5953cc8cf52ac121608e7869d503a6ed4b336eff10f7e"
+    },
+    {
+      "archivo": "characters/character_visual.gd.uid",
+      "sha256": "35fd7a2089881be7aaf56bfac72bed5db0cf02e0e5a933ebc7a2ed673bbc54d8"
+    },
+    {
+      "archivo": "characters/mariana anivatins v3.glb",
+      "sha256": "71b4823ea04ca88e8d9a975126c25dfa16614295f634baad781dfa28de5be354"
+    },
+    {
+      "archivo": "characters/mariana anivatins v3.glb.import",
+      "sha256": "64c6f9a3238ab3f7ebf497e229aa674ce6bdd0b052173010c8e81776b83b915b"
+    },
+    {
+      "archivo": "characters/mariana anivatins v3_texture_0.png",
+      "sha256": "5e99aef9af1d12a398b84b92b0eeb9bf88a47d633cd1db11233b9fbcc12fb7a6"
+    },
+    {
+      "archivo": "characters/mariana anivatins v3_texture_0.png.import",
+      "sha256": "deb0542832ba20e70220ea08b98d695d3a34906b80b8943fb137033756a7622e"
+    },
+    {
+      "archivo": "characters/Moisex dad.glb",
+      "sha256": "0d94487d86e811f31fa74b729aafdba337c92e03b3a4e4c2a12115148e1a20b6"
+    },
+    {
+      "archivo": "characters/Moisex dad.glb.import",
+      "sha256": "88f63eb8815f56eb3be36245ae145e57c9ecf98e276f84d7b1b0e0557e53423a"
+    },
+    {
+      "archivo": "characters/Moisex mom.glb",
+      "sha256": "e4ffa670cb346638a78635cf36a13845afc192154d67104a03e58edadaedabce"
+    },
+    {
+      "archivo": "characters/Moisex mom.glb.import",
+      "sha256": "c53e9f8af240919e698bab95a3fb65ac918ed7f02e8bc1ea5272b7a390f96b75"
+    },
+    {
+      "archivo": "characters/moisex.glb",
+      "sha256": "71c6f1d276369a6352cdb761967e66ff759799c0ccc00a482122f79e68b17001"
+    },
+    {
+      "archivo": "characters/moisex.glb.import",
+      "sha256": "cc4b8bad689d7f2f6063c175ae45ba523a68a2a83319d06f43a68aa034a9d522"
+    },
+    {
+      "archivo": "characters/moisex_Image_0.png",
+      "sha256": "aeb552cdf7b7963f1aecbfc6da191e7fb6ed8f2119e901a99c6e5fae989ed8ec"
+    },
+    {
+      "archivo": "characters/moisex_Image_0.png.import",
+      "sha256": "dbe05ead9f2f9bfea19d38e45fa9fafce4c15005dc4fd564dc9fcd5a932a6bc1"
+    },
+    {
+      "archivo": "characters/moisex_texture.png",
+      "sha256": "d68735f180d90724e6e043de4270aea46cb15ccf33976c3d2047ecaf768d5d45"
+    },
+    {
+      "archivo": "characters/moisex_texture.png.import",
+      "sha256": "515c4c9cbf9366f1728aca38a09969f7cd4fc0bcd9cfad31cd0d9b550c0d3c77"
+    },
+    {
+      "archivo": "characters/npc gangsta woman.glb",
+      "sha256": "95010ca14368ff89895cbf0c66fbd650f8383fdeddb10a52da1d906b1fb392e9"
+    },
+    {
+      "archivo": "characters/npc gangsta woman.glb.import",
+      "sha256": "6de3d810f2ae5e0a4fd9b842e1fe86dbc8efa2624e5fcf3df8cf8058ff13ed82"
+    },
+    {
+      "archivo": "characters/npc gangsta woman_Meshy_AI_Riven_1020022322_texture.png",
+      "sha256": "35a9b6112e7caab83518d7175921734fc8a8f981e6ff3caca35a687abc01c9dc"
+    },
+    {
+      "archivo": "characters/npc gangsta woman_Meshy_AI_Riven_1020022322_texture.png.import",
+      "sha256": "8c26231a81cb13777c6650b8dbb4596cbcd574ff693b1f5ea28aa19bd58beee1"
+    },
+    {
+      "archivo": "characters/npc men.glb",
+      "sha256": "d8e4e834f974a981bbc2d81d83912f650c0afeed371f03696f31fcb63939380b"
+    },
+    {
+      "archivo": "characters/npc men.glb.import",
+      "sha256": "095d7a206a05db5dce30151b26439f7500e8c70af657313316b2312f93ff2a50"
+    },
+    {
+      "archivo": "characters/npc men_Meshy_AI_Green_Sweater_Guy_1020021225_texture.png",
+      "sha256": "392cf804e65b0ffac49703cf678b1f1ce00da23cf7dd78d57eeb5640f9fc72ca"
+    },
+    {
+      "archivo": "characters/npc men_Meshy_AI_Green_Sweater_Guy_1020021225_texture.png.import",
+      "sha256": "5536f2e71301c229bca9073dc993ea6a36f434ffe7a712d7ddb22aa8430d2b6c"
+    },
+    {
+      "archivo": "characters/personaje 1.glb",
+      "sha256": "f731a2cebfd02336a39d524e4700a8024c3c98cd8c5fed2ddd5371d95a05352a"
+    },
+    {
+      "archivo": "characters/personaje 1.glb.import",
+      "sha256": "c88695a27bdeadbf13ba08847fdd58b6f5ca8fd7994783191bacf08a40f93365"
+    },
+    {
+      "archivo": "characters/personaje 1_texture_0.png",
+      "sha256": "ce351110040512d9d8a410d28e049cf755e13e8d65ee848bca0e6826935b19aa"
+    },
+    {
+      "archivo": "characters/personaje 1_texture_0.png.import",
+      "sha256": "8666f91063fe8023f6ea6dc8c58d1e1abb2f76f55eda397568f23a715114a9e4"
+    },
+    {
+      "archivo": "characters/personaje 2.glb",
+      "sha256": "03ba6b7468002c98e0fea705b0bf4ac3db64c96d60fa947fbf0b04e41bd8c443"
+    },
+    {
+      "archivo": "characters/personaje 2.glb.import",
+      "sha256": "dd6f743a7e9d7d84e065174f18a1cdd339fe984808416ae6fcfafb56e0873301"
+    },
+    {
+      "archivo": "characters/personaje 2_texture_0.png",
+      "sha256": "e2b183b125bbd1538f28b6b8d9fb8e2281d96d505d75be8fead047038479ab51"
+    },
+    {
+      "archivo": "characters/personaje 2_texture_0.png.import",
+      "sha256": "9b96edfffc52a4b2d1c720bf44179981496f039aeaf4706d605d962109ea89b1"
+    },
+    {
+      "archivo": "characters/tornillo.glb",
+      "sha256": "8f60cecf2b89b4fdcb33b209bcd828641412dcf6bd7d117a52f50ce01a651a54"
+    },
+    {
+      "archivo": "characters/tornillo.glb.import",
+      "sha256": "1c0cc5c235ce5acb23e71cba863e70475b4a6a0b5864f3f63476fdaac4e5e44c"
+    },
+    {
+      "archivo": "characters/tornillo_texture.png",
+      "sha256": "8245669cf1c2d33ddc4a20e8f628ed94ad9387e7143fc2e52cc1fe7b23dbfc6d"
+    },
+    {
+      "archivo": "characters/tornillo_texture.png.import",
+      "sha256": "52225c0c70f17c92b1c5b332ef67dda00adb2ab2617584817f9f18bb562f9d43"
+    },
+    {
+      "archivo": "controls_table.gd",
+      "sha256": "0eba58a5d7025936d83ffec6ff95b50de44da7d4b16c933839b075314ff46c37"
+    },
+    {
+      "archivo": "controls_table.gd.uid",
+      "sha256": "518407dd6de3eb38b3354c68653c0baeb2793db19a09eb1d0be32970d69b2589"
+    },
+    {
+      "archivo": "cutscene.gd",
+      "sha256": "2952e3a5bff8c1416cce0cebf5bff927d90aa183eac28f47e72597e6dbec4dec"
+    },
+    {
+      "archivo": "cutscene.gd.uid",
+      "sha256": "f9d4ac3cf6b91e7b58f50b201b2d8bec84a1a2d6517e8f37d533e473e595c44a"
+    },
+    {
+      "archivo": "destructible.gd",
+      "sha256": "c9afbdaf3f649dca54ae470d1d2996c06e1df5162cba431401933892abda9268"
+    },
+    {
+      "archivo": "destructible.gd.uid",
+      "sha256": "f06491c855c730e8c7670a2e5c3265768a22006baca3ce305795c7a762786f61"
+    },
+    {
+      "archivo": "guns/obj_mtl/bullet-9mm.mtl",
+      "sha256": "708e28331fa08550ada9307420076af84cfb7f5a35108511244e3f18a6a71c11"
+    },
+    {
+      "archivo": "guns/obj_mtl/bullet-9mm.obj",
+      "sha256": "fada991f071f4dc8af28674d5b03397ef2c350756abf1296aa00fac77e34f76c"
+    },
+    {
+      "archivo": "guns/obj_mtl/bullet-9mm.obj.import",
+      "sha256": "013ac839b861e867d77c212f6480229e1348651672f0e9f4b6c68d7ab27ab95b"
+    },
+    {
+      "archivo": "guns/obj_mtl/bullet-shotgun.mtl",
+      "sha256": "a283d91d442b8fb1593d3c7dc6dc9ad85361c09e1c159a5dd9020068be58b2e7"
+    },
+    {
+      "archivo": "guns/obj_mtl/bullet-shotgun.obj",
+      "sha256": "e175d934f0b8ead7093c5e50c1da6ee577c221ab8a3f24cba9cca2b5fecc20ea"
+    },
+    {
+      "archivo": "guns/obj_mtl/bullet-shotgun.obj.import",
+      "sha256": "0c23a6861218747f82db2c68b89675574cc193b9120797d093685038d24fc827"
+    },
+    {
+      "archivo": "guns/obj_mtl/bullet-sniper.mtl",
+      "sha256": "0d69beb50d04b7c935d5a88d3bf973a5fc266de15ca69d25c716740f2fee9a7a"
+    },
+    {
+      "archivo": "guns/obj_mtl/bullet-sniper.obj",
+      "sha256": "ec179c839a7a4b0da3acd12870f0a8e8907c56cf4f154d64963087fb3ce40794"
+    },
+    {
+      "archivo": "guns/obj_mtl/bullet-sniper.obj.import",
+      "sha256": "81107772cf86de0188209db01279b329858badeacb0710498bb6db52b177b433"
+    },
+    {
+      "archivo": "guns/obj_mtl/pistol-coonan.mtl",
+      "sha256": "aacaefb48c6501246001f67c754a90dfa4bf7db3ab37046d950d118c6ff118c3"
+    },
+    {
+      "archivo": "guns/obj_mtl/pistol-coonan.obj",
+      "sha256": "14f748777908643a2e3193324074171e6b7b7b0607c9de8f96b35ac9ae1fe371"
+    },
+    {
+      "archivo": "guns/obj_mtl/pistol-coonan.obj.import",
+      "sha256": "a077a7bca14f367b2b2d655f115ce2d56cdd55c1d0fcf9b10f4aeec46081de50"
+    },
+    {
+      "archivo": "guns/obj_mtl/revolver-python.mtl",
+      "sha256": "a90a13ac9b583a36a0f304df6e2f7b19ea7491c5c218dacb2d6e3b981bbe7bd9"
+    },
+    {
+      "archivo": "guns/obj_mtl/revolver-python.obj",
+      "sha256": "309995cd7b7e77408c64565c45b40daa80ffdb8ac67179a333a228143cc0be67"
+    },
+    {
+      "archivo": "guns/obj_mtl/revolver-python.obj.import",
+      "sha256": "635f9a15ebb699b4c8163b874eb32aca88b270f9457dfb39ab85f681984feff3"
+    },
+    {
+      "archivo": "guns/obj_mtl/shotgun.mtl",
+      "sha256": "57715bea3e52f31e337aa3394241bdca27be598b187c54894b2f36e005a5a3af"
+    },
+    {
+      "archivo": "guns/obj_mtl/shotgun.obj",
+      "sha256": "839f8d130bf1e1b6a4d87627e8ed7ddd23d95e8b56d0c5c8c9a8f001225a6ad4"
+    },
+    {
+      "archivo": "guns/obj_mtl/shotgun.obj.import",
+      "sha256": "92d4b66b3a49859eb6a99d247d129ba8a6863b010aaca124fdb4fb6299bb71b6"
+    },
+    {
+      "archivo": "guns/obj_mtl/smg-mp5.mtl",
+      "sha256": "ca336697aded2cbb6a2d73584393c432630341e8bcf8019d70c8e8ee1d715e5c"
+    },
+    {
+      "archivo": "guns/obj_mtl/smg-mp5.obj",
+      "sha256": "b36deb68b16ae43e67606db8e2fe861a94bcd223daf4a1d3c7c9c66c625e03e3"
+    },
+    {
+      "archivo": "guns/obj_mtl/smg-mp5.obj.import",
+      "sha256": "672a7675c87edf0c66e74efdf69d6cf6333971753df8c0c91bbdb8606c4321bd"
+    },
+    {
+      "archivo": "guns/obj_mtl/smg-mp5x.mtl",
+      "sha256": "b640a12738a8dba408aab4282f81b2d26a4d71be0cfaa6fde118b220bacecb9b"
+    },
+    {
+      "archivo": "guns/obj_mtl/smg-mp5x.obj",
+      "sha256": "5cb8d2a2d690f746bad7c0547238443f498c1316d6445e7c7d002ef85f04965f"
+    },
+    {
+      "archivo": "guns/obj_mtl/smg-mp5x.obj.import",
+      "sha256": "eada7f416cd6c0e5c10618b6d4880dbd93e54ceb90a120302ffc8ebf3a2de8df"
+    },
+    {
+      "archivo": "guns/obj_mtl/sniper.mtl",
+      "sha256": "f9daf65fc268eb6ce5e59835d5888d5f9b3bb573fe6cd30c057970cdf657711d"
+    },
+    {
+      "archivo": "guns/obj_mtl/sniper.obj",
+      "sha256": "f789aca4d7f80f5b5e1583ff8175ad0522a8ac2567daaeca58821b6b3f061457"
+    },
+    {
+      "archivo": "guns/obj_mtl/sniper.obj.import",
+      "sha256": "0bebd2fb2ba4fbc64c747f3002a4db8bee86673bf81ec3efae538bfa95a63d74"
+    },
+    {
+      "archivo": "guns/obj_mtl/uzi.mtl",
+      "sha256": "9146b05a404c4d0a33a858d65b7b29f84fb867468186418a87c5202c30593c0a"
+    },
+    {
+      "archivo": "guns/obj_mtl/uzi.obj",
+      "sha256": "789d33e9e151bc8f92f8496be4b02b7e58d51c907d84090cc8c10e24e177297e"
+    },
+    {
+      "archivo": "guns/obj_mtl/uzi.obj.import",
+      "sha256": "e4eb59fe78ae0bf0467f7af6470d2f3055bb7db19c188631cbf630c0dbd36656"
+    },
+    {
+      "archivo": "heli.gd",
+      "sha256": "1733e23b52906a4384a97ec5c3a477b90e215d944d4eade6b1e73e7eb17999eb"
+    },
+    {
+      "archivo": "heli.gd.uid",
+      "sha256": "e2c9b480f644737d354cbd138865494ed471b83898372ac71f29ff8ba0ad8b6f"
+    },
+    {
+      "archivo": "hud.gd",
+      "sha256": "0716c78d4ef84c31e2c8ec48f6bad147313a8f0204322c2f2f659471a332aac6"
+    },
+    {
+      "archivo": "hud.gd.uid",
+      "sha256": "ffb73025d8128099b9374d1eb7489b1b5f225620e688ea6c1e1f8cfcde029f04"
+    },
+    {
+      "archivo": "input_hints.gd",
+      "sha256": "b4c965dc38d16e0ff02cea5689124ef104121bb97d37bf2192daff35b54329d0"
+    },
+    {
+      "archivo": "input_hints.gd.uid",
+      "sha256": "9d3c53cec981599a4fba26a5e70cd08f4615c0e142817b9d986259516046837d"
+    },
+    {
+      "archivo": "INTEGRACION_PERSONAJES.txt",
+      "sha256": "ac3e778da5adf33db9a2324fd7d51a88c90581b379e7f4a6f15ed10e8c257024"
+    },
+    {
+      "archivo": "main.gd.uid",
+      "sha256": "9861f33fdf8a9510c509a3dc98deef574df599bd4aa084014044d9c9413c484a"
+    },
+    {
+      "archivo": "main.tscn",
+      "sha256": "182b3989c0f1b29435d36fa0ac4bb525b93596d2f092514c2f361bf4a7790299"
+    },
+    {
+      "archivo": "map_screen.gd.uid",
+      "sha256": "e8a3b958edeca3c6df3487af261c401bb81508f44f38f969c0e465abff9f36a6"
+    },
+    {
+      "archivo": "menu.gd",
+      "sha256": "084087bdddc4c28be456c2c2ab2aeab30524c08f4921fd1f625ff95d1971eb8b"
+    },
+    {
+      "archivo": "menu.gd.uid",
+      "sha256": "b042f90f68bb1473ef8f6d9839d2b23f9d6610f4d6bd7593b3bb0423d9821731"
+    },
+    {
+      "archivo": "npc.gd",
+      "sha256": "8ef46b04ddfcd2145a4cc0132420beb9cec62d87274cf2112a5cadfe21238afd"
+    },
+    {
+      "archivo": "npc.gd.uid",
+      "sha256": "1b7b2d123b62619416f5f5f59881cbd86dc8493bbaba398ac67503b80df48532"
+    },
+    {
+      "archivo": "player.gd.uid",
+      "sha256": "6e1901a5379d8abc56c90b0132857e1388542528d44b07cb74b390fe4ef3e374"
+    },
+    {
+      "archivo": "project.godot",
+      "sha256": "cde205d79d8f66e8c0dac35146e70f4a2f7f3c4a2943d5caacf8712022c13a9a"
+    },
+    {
+      "archivo": "README.md",
+      "sha256": "9da4811b02e1b24b0e6f4f090a4775abefcd390df3590fe1486947d5e1d8dc49"
+    },
+    {
+      "archivo": "settings.gd",
+      "sha256": "8aea7aea21b1cbe1107a60586d2864d35c522962b6565d524f721417412623dc"
+    },
+    {
+      "archivo": "settings.gd.uid",
+      "sha256": "fce97e5bc15f1672284cf36fb5bcc9ca460775a32f0a439c2f00a717f3afa519"
+    },
+    {
+      "archivo": "sfx.gd",
+      "sha256": "e6d94ea75a535b4764dae7b7a27d25328476496fb280316a633df4472f154538"
+    },
+    {
+      "archivo": "sfx.gd.uid",
+      "sha256": "b19f1620e79fb23b0a6d3e94b27c6d68bb96ae54ecf12b36850834aa8d3632cf"
+    },
+    {
+      "archivo": "shaders.gd",
+      "sha256": "7daff56e2526c081e05cdfc0b407399d5f57d6ffc5ec4de742da0fc28775787d"
+    },
+    {
+      "archivo": "shaders.gd.uid",
+      "sha256": "f3d0fe87c1c9615d47080e972bba7a6cca3a2b9ea9237003f805991783aadfb3"
+    },
+    {
+      "archivo": "story_actor.gd",
+      "sha256": "bf64bb6a4efd306ba89effd5949d1eb8cca40386ccdafc95fc7aaf616efab302"
+    },
+    {
+      "archivo": "story_actor.gd.uid",
+      "sha256": "5b8f2f18d389f13eae53cddeed0706926d54699bff89cb706626255d9983f950"
+    },
+    {
+      "archivo": "story_data.gd",
+      "sha256": "1a2ad1fb152b1905f3c121fe25fbd2dba3c27c61485fb2017b63f1830c997274"
+    },
+    {
+      "archivo": "story_data.gd.uid",
+      "sha256": "15b69a1f306bf4eef12fb806603f9af4b9b5dc9f7265b18c2f5760b68e66ab8e"
+    },
+    {
+      "archivo": "tank.gd",
+      "sha256": "e116a7ca82de2a9d30bb27001d692bd30f9af04930c3c9086b94a0b614629d4a"
+    },
+    {
+      "archivo": "tank.gd.uid",
+      "sha256": "2860d1d3bb410d5fd2a31700eddedb7ff788b53f6805229b8a7b9929895494ef"
+    },
+    {
+      "archivo": "weapon_shop.gd",
+      "sha256": "974a917629b2d472559e9ca61957df5e1e2d7e2943a367ad6ad9cd8378d24dff"
+    },
+    {
+      "archivo": "weapon_shop.gd.uid",
+      "sha256": "8c79251d3b4dd8838b63932d22c0c55ff68336863d937ee28ad3da6a893cdbeb"
+    },
+    {
+      "archivo": "world_extra.gd",
+      "sha256": "87bdd3ca904dbd59dc69a0b489a2281accb0d141d55a6d28a4ff721a6d401847"
+    },
+    {
+      "archivo": "world_extra.gd.uid",
+      "sha256": "a8df81f9f9450e0b9f6172609ac63f27d11755f043329d31147170216a3cc24e"
+    }
+  ],
+  "funciones_visuales_identicas": [
+    "mat",
+    "_setup_environment",
+    "_setup_post",
+    "apply_settings",
+    "_apply_time",
+    "_setup_weather_fx",
+    "_init_weather",
+    "_set_weather_kind",
+    "_update_weather",
+    "_weather_tick"
+  ],
+  "comprobaciones_de_misiones": 131,
+  "fallos_de_comprobaciones": 0,
+  "error_previo_reproducido_en_base": "110 mensajes !is_inside_tree() en _align_model_feet; mismo número en base original y entrega"
+}

@@ -1,0 +1,113 @@
+{
+  "motor": "Godot 4.6.3",
+  "modo": "headless",
+  "comprobaciones": 595,
+  "suites": {
+    "optimizacion": {
+      "agrupacion": {
+        "batches": 582,
+        "boxes": 2123,
+        "build_ms": 42.319,
+        "shapes": 687,
+        "static_bodies": 687
+      },
+      "comprobaciones": 28,
+      "fallos": []
+    },
+    "clima": {
+      "comprobaciones": 77,
+      "distribucion": {
+        "0": 30073,
+        "2": 24878,
+        "3": 25059,
+        "4": 19990
+      },
+      "fallos": []
+    },
+    "poblacion_audio": {
+      "comprobaciones": 61,
+      "fallos": [],
+      "final": {
+        "car_active": 0,
+        "car_saved": 57,
+        "loaded_total": 300,
+        "npc_active": 0,
+        "npc_saved": 138,
+        "unloaded_total": 495
+      },
+      "inicial": {
+        "car_active": 32,
+        "car_saved": 25,
+        "loaded_total": 0,
+        "npc_active": 58,
+        "npc_saved": 78,
+        "unloaded_total": 103
+      }
+    },
+    "armas_radio": {
+      "comprobaciones": 93,
+      "fallos": []
+    },
+    "mando": {
+      "comprobaciones": 83,
+      "fallos": []
+    },
+    "nuevos_encargos": {
+      "comprobaciones": 102,
+      "fallos": [],
+      "recintos": {
+        "carnicero": {
+          "0": true,
+          "1": true,
+          "2": true
+        },
+        "llaves": {
+          "0": true,
+          "1": true,
+          "2": true
+        }
+      }
+    },
+    "revision_misiones": {
+      "comprobaciones": 64,
+      "decorados": {
+        "carnicero": {
+          "grupos": 28,
+          "piezas": 278
+        },
+        "llaves": {
+          "grupos": 24,
+          "piezas": 187
+        },
+        "zen": {
+          "grupos": 36,
+          "piezas": 351
+        }
+      },
+      "fallos": []
+    },
+    "suministros": {
+      "comprobaciones": 87,
+      "expendedoras": 33,
+      "fallos": [],
+      "frentes_accesibles": 33,
+      "pickups": {
+        "ammo": 8,
+        "armor": 6,
+        "health": 0
+      },
+      "reservas": [
+        160,
+        120,
+        200,
+        240,
+        240,
+        96,
+        60,
+        20
+      ]
+    }
+  },
+  "vista_previa_modelos": "Revisión 3D de modelos importados, ensamblados y texturizados.",
+  "limites_verificacion": "Sin FPS medidos ni partida visual en Windows."
+}

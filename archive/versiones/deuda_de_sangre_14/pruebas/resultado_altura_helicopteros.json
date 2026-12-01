@@ -1,0 +1,41 @@
+{
+  "comprobaciones": 26,
+  "fallos": [],
+  "metodo": "IA real en mapa 3D y consultas fisicas contra tejado",
+  "motor": "4.7.2-stable (official)",
+  "muestras": [
+    {
+      "altura_enemigo": 66.0,
+      "altura_jugador": 60.0,
+      "pico": 66.0
+    },
+    {
+      "altura_enemigo": 106.0,
+      "altura_jugador": 100.0,
+      "pico": 106.0
+    },
+    {
+      "altura_enemigo": 146.0,
+      "altura_jugador": 140.0,
+      "pico": 146.0
+    },
+    {
+      "altura_enemigo": 150.0,
+      "altura_jugador": 160.0,
+      "pico": 150.0
+    },
+    {
+      "altura_enemigo": 106.99974822998,
+      "contactos_fisicos": 0,
+      "cruce_tejado": 95.0
+    }
+  ],
+  "conduccion_y_camara": {
+    "bucle": "fisica real con eventos Xbox",
+    "comprobaciones": 16,
+    "fallos": [],
+    "motor": "4.7.2-stable (official)"
+  },
+  "total_comprobaciones": 42,
+  "alcance": "Pruebas automatizadas en Godot; sin partida visual ni mando físico."
+}

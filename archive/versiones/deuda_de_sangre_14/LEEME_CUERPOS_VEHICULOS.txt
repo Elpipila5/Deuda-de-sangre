@@ -1,0 +1,55 @@
+REVISIÓN POSTERIOR: ver LEEME_CONTROLES_CAMARA_VISUALES.txt para controles, cámara, pistas y efectos actuales.
+
+DEUDA DE SANGRE — CAÍDAS, VEHÍCULOS Y ENTREGA DE ZEN
+
+CUERPOS AL MORIR
+Se sustituyó el ragdoll que escribía traslaciones en el esqueleto por cuerpos físicos articulados
+separados de la piel. Sólo la pelvis desplaza al personaje; los otros huesos conservan posiciones
+locales, longitudes y escalas. Las articulaciones usan límites en radianes y una corrección de
+separación para evitar que los impactos acumulen energía y despeguen las extremidades.
+Los pesos de ropa y accesorios que apuntaban a neutral_bone, una raíz auxiliar inmóvil de ciertos
+modelos, se reasignan a huesos del cuerpo: ya no se quedan atrás formando triángulos largos.
+Las mallas corregidas se comparten por modelo. Se mantienen las caídas físicas, como máximo ocho
+cadáveres, estabilización de la física y desvanecimiento después de 12 segundos.
+Los NPC procedurales, como la policía, conservan su caída sin esqueleto.
+
+T-62 Y KA-52
+El tanque del ejército utiliza el T-62 proporcionado: casco y orugas compartidos, torreta giratoria
+independiente y disparos desde la boca de su cañón. Conserva salud, resistencia, persecución y armas.
+El helicóptero pilotable y el policial utilizan el Ka-52 proporcionado. Sus dos rotores coaxiales
+giran en sentidos opuestos y tienen discos de desenfoque independientes. Se conservan vuelo,
+armamento, radio, sonido, luces y daño. El helicóptero del noticiero mantiene el modelo civil.
+La geometría importada se agrupa por material y se comparte entre vehículos. Los materiales de
+daño son propios de cada instancia. No se cargan cientos de nodos de decoración por vehículo.
+Los archivos y licencias originales están en assets/vehiculos_nuevos/.
+
+CAMIÓN Y ENTREGA DE ZEN
+Se redujo la carga a cuatro cajas en dos filas, sujetas sobre una tarima. La altura de la tarima
+coincide con el piso real del modelo MilitaryTruck; las cajas ya no quedan suspendidas en el aire.
+1. Despeja el depósito y roba el camión como antes.
+2. Conduce al rectángulo pintado de la calle frente al acceso norte del parque y detente.
+3. Baja con F / Y. Camina hasta el contacto y entrega usando E / RB.
+El camión puede quedar a unos 14 metros del contacto; se comprueba el cajón de estacionamiento
+en lugar de exigir cercanía del vehículo al NPC. Debe seguir en el cajón y estar detenido.
+El marcador guía al estacionamiento mientras conduces y al contacto una vez estacionado.
+El plazo sigue siendo 3:30, e incluye bajar y hablar. El reloj se detiene al entregar, no al estacionar.
+La partida conserva la posición del camión, su salud, radio y tiempo restante.
+
+PAGOS ACTUALES
+                       Encargo clásico       Variante
+Zen                    $1,800                $3,500
+El Llaves              $2,200                $3,200
+El Carnicero           $2,000                $5,000
+Se cobra una vez al volver con el contacto. No se cambia el dinero que ya tiene la partida.
+
+VERIFICACIÓN
+710 comprobaciones automáticas correctas en Godot 4.7.2 sin ventana: 115 de esta revisión y 595
+de regresión. Resultado conjunto: pruebas/resultado_cuerpos_vehiculos.json.
+Se probaron los cuatro modelos de NPC con impactos normales y velocidades altas, conservación
+de huesos, ropa, articulaciones, reposo y límite de cadáveres; torreta y rotores; altura de cajas;
+estacionamiento, entrega, guardado/carga y pago sin duplicaciones. También las ocho suites anteriores.
+Se revisaron vistas previas 3D de los cuerpos y modelos ensamblados. No se midieron FPS ni se hizo
+una partida visual en Windows. La misión importante del guion queda pendiente para otra revisión.
+
+Abrir project.godot y esperar a que termine la importación antes de pulsar F5.
+El nombre interno del proyecto no cambia, para conservar la ubicación de las partidas guardadas.

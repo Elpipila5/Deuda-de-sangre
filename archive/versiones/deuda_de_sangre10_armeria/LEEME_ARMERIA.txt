@@ -1,0 +1,58 @@
+DEUDA DE SANGRE 10 — ARMERÍA SUR Y OBJETIVO ALTERNADO
+
+Abre project.godot con Godot 4.6.3, espera a que importe y pulsa F5.
+La base es deuda_de_sangre10_modelos.zip, con sus modelos y misiones.
+
+ARMERÍA TRASLADADA
+La tienda ya no está en la plaza. Está al sur de la ciudad, junto a la salida
+de la avenida x=40, con su acceso asfaltado, estacionamiento y señalización.
+Usa M para localizar el icono naranja de la armería. Sal por el borde sur
+de la ciudad, sigue la señal y pulsa F frente al mostrador.
+Edificio: (61, 0, 350). Punto de compra: (57.4, 0, 350).
+La ruta y el mostrador se han comprobado sin colisiones que bloqueen el paso.
+
+MENÚ DE LA ARMERÍA
+Catálogo de ocho armas, ficha con vista 3D, prestaciones, saldo y estados
+de arma adquirida o equipada. Compra/equipamiento y munición tienen botones
+separados. La vista se adapta al tamaño de pantalla y usa fuentes incluidas.
+El HUD se oculta mientras compras y vuelve al salir.
+Se mantienen las armas, los precios, los paquetes y los límites de munición.
+El mensaje de recarga indica la cantidad real cuando queda poco espacio.
+
+Teclado: flechas o W/S para elegir; Enter para comprar/equipar; R para munición;
+Esc para salir. También puedes pulsar las filas y botones con el ratón.
+Mando: cruceta para elegir; A para comprar/equipar; X para munición; B para salir.
+Los avisos de controles cambian según el dispositivo utilizado.
+
+OBJETIVO DEL CARNICERO
+El objetivo principal de Una deuda pendiente usa los modelos de la banda rival:
+primero mujer, luego hombre y así sucesivamente en cada nuevo encargo.
+Guardar y cargar conserva el modelo de la misión activa y el historial de
+alternancia. Abandonar y pedir otro encargo también alterna el modelo.
+Los guardias, las ubicaciones, el combate, los diálogos y las recompensas se
+mantienen. Las partidas anteriores sin estos nuevos campos siguen cargando.
+
+ALCANCE E INTEGRIDAD
+Sólo cambian tres scripts anteriores: main.gd, weapon_shop.gd y
+misiones/sistema_misiones.gd. Se añade ui/weapon_shop_view.gd, sus fuentes
+con licencia y la prueba correspondiente.
+Todos los modelos, imágenes, materiales de personajes, configuraciones de
+importación y shaders anteriores conservan sus bytes. La iluminación global
+se mantiene; las luces de exposición pertenecen sólo a la vista 3D del menú.
+La documentación antigua que sitúa la tienda en el parque queda sustituida
+por este archivo. Los informes de integridad de las etapas anteriores se
+conservan como antecedentes; el informe actual es integridad_armeria.json.
+
+VALIDACIÓN
+202 comprobaciones correctas: 40 de armería/alternancia, 131 de misiones
+y 31 de modelos. Se renderizaron el menú y el exterior con Godot 4.6.3
+en OpenGL Compatibility a 1280x720 y se comprobó la distribución también
+a 960x600 y 1920x1080. No se hizo una partida manual completa en Windows.
+
+godot --headless --path . --script res://pruebas/verificar_armeria.gd
+godot --headless --path . --script res://pruebas/verificar_encargos.gd
+godot --headless --path . --script res://pruebas/verificar_modelos.gd
+
+Se conserva el error previo !is_inside_tree() de alineación de NPC, documentado
+en LEEME_MISIONES.txt. No se modificó ese sistema.
+La carpeta .godot no se incluye; Godot la regenera al importar.

@@ -1,0 +1,81 @@
+{
+  "comprobaciones": 23,
+  "cuchillo": {
+    "dimensiones": "AABB(-0.02751818, -0.030396156, -0.33192053, 0.05503636, 0.06293899, 0.42000002)",
+    "partes": 3,
+    "triangulos": 356
+  },
+  "fallos": [],
+  "metodo": "animaciones importadas y piel calculada por CPU con los pesos de Godot",
+  "modelos": [
+    {
+      "clips": [
+        {
+          "clip": "idle",
+          "extension_maxima": 1.69310212135315,
+          "final": "AABB(-0.27843338, -0.03885457, -0.2797716, 0.5337432, 1.6931021, 0.4144957)",
+          "piso_minimo": -0.0390294604003429
+        },
+        {
+          "clip": "walk",
+          "extension_maxima": 1.70572066307068,
+          "final": "AABB(-0.31405476, -0.0438314, -0.22270705, 0.59161603, 1.6935748, 0.3961631)",
+          "piso_minimo": -0.0779649466276169
+        }
+      ],
+      "modelo": "mariana",
+      "pixeles_textura": 1048576,
+      "triangulos": 15997
+    },
+    {
+      "clips": [
+        {
+          "clip": "idle",
+          "extension_maxima": 1.80765318870544,
+          "final": "AABB(-0.32099324, -0.042303216, -0.262892, 0.6043055, 1.80669, 0.44563454)",
+          "piso_minimo": -0.0430506877601147
+        },
+        {
+          "clip": "walk",
+          "extension_maxima": 1.80393135547638,
+          "final": "AABB(-0.3022754, -0.049907308, -0.23324902, 0.5793743, 1.8039314, 0.41113788)",
+          "piso_minimo": -0.0499073080718517
+        },
+        {
+          "clip": "herido",
+          "extension_maxima": 1.80671012401581,
+          "final": "AABB(-0.32093027, -0.042303275, -0.26289025, 0.60425556, 1.7704644, 0.5717367)",
+          "piso_minimo": -0.0423032753169537
+        },
+        {
+          "clip": "caer",
+          "extension_maxima": 1.78448367118835,
+          "final": "AABB(-0.32093012, 0.005093963, -0.53541917, 0.60425544, 0.6563135, 1.7630918)",
+          "piso_minimo": 0.00419921707361937
+        }
+      ],
+      "modelo": "ernesto",
+      "pixeles_textura": 2359296,
+      "triangulos": 17792
+    },
+    {
+      "clips": [
+        {
+          "clip": "idle",
+          "extension_maxima": 1.69285917282104,
+          "final": "AABB(-0.405314, -0.03933097, -0.24899295, 0.71282196, 1.6923659, 0.40888917)",
+          "piso_minimo": -0.0393840447068214
+        },
+        {
+          "clip": "cuchillo",
+          "extension_maxima": 1.69328880310059,
+          "final": "AABB(-0.40527597, -0.039330576, -0.24897082, 0.8757988, 1.6923587, 0.40885013)",
+          "piso_minimo": -0.0394357182085514
+        }
+      ],
+      "modelo": "moises",
+      "pixeles_textura": 1048576,
+      "triangulos": 5742
+    }
+  ]
+}

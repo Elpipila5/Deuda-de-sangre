@@ -1,0 +1,54 @@
+OPTIMIZACION SOBRE DEUDA DE SANGRE 14 CON CLIMA CORREGIDO
+
+NOTA: las cifras de este documento corresponden a la etapa anterior a la descarga de poblacion por distancia.
+La entrega actual libera y repone NPC/autos; consultar LEEME_POBLACION_RADIO.txt y sus pruebas actualizadas.
+
+CAMBIOS
+- static_batch.gd agrupa cajas estaticas por material y celdas de 64 m. Conserva posiciones, tamanos, colores,
+  sombras y cada cuerpo de colision original. Los hologramas que giran no se agrupan. No se retira geometria.
+- npc.gd suspende pasos de fisica de NPC en reposo a mas de 160 m tanto de jugador como de camara.
+  Sus nodos y modelos permanecen y se reactivan al acercarse. Persecuciones, huidas y manos arriba siguen activas.
+  La distancia visible original se conserva. No se reducen las poblaciones ni el trafico.
+- character_visual.gd reutiliza las busquedas de animacion y el ajuste de altura de cada modelo. La alineacion
+  usa transformaciones locales y elimina el error previo !is_inside_tree() durante la creacion de NPC.
+- weapon_shop.gd deja de renderizar el SubViewport de vista previa mientras la armeria esta cerrada.
+- hud.gd y controls_table.gd evitan redibujar elementos ocultos o tablas de controles sin cambios.
+- main.gd usa un muestreo de pantalla sin mipmaps cuando no hay desenfoque; el clima nublado y los demas
+  estados con desenfoque mantienen el shader original. Se conservan vineta, grano, lluvia, nieve y reflejos.
+
+SE CONSERVA
+Todas las texturas y modelos originales, relieve, bosques, carreteras, armeria exterior, personajes, recargas,
+radio, coches, helicopteros, tanques, misiones, guardado, calidad grafica y sombras. El clima dinamico mantiene
+el ciclo dia/noche de 12 minutos y la probabilidad de nieve del 20% por sorteo.
+El nombre interno del proyecto sigue igual para mantener la ruta de los ajustes y partidas guardadas.
+
+MEDICION COMPARABLE DE CPU
+Godot 4.6.3, --headless --fixed-fps 60, misma semilla, configuracion inicial, punto del parque y 240 cuadros de
+calentamiento. Se midieron 360 cuadros de simulacion; no se dibujo con una GPU.
+
+                                       Antes       Despues
+Tiempo de los 360 cuadros (segundos)     13.874       5.340
+MeshInstance3D individuales             3270         1741
+Recursos de malla distintos             2508          979
+Nodos                                  11813        10735
+Cuerpos estaticos                        1356         1356
+Formas de colision                       3879         3879
+NPC                                      130          130
+Vehiculos                                 56           56
+Vistas 3D de tienda activas al cerrarla      1            0
+
+1529 cajas se agruparon en 450 MultiMesh sin retirar sus colisiones. El tiempo de CPU de esta prueba bajo
+aproximadamente un 62%. Es una comparacion local, no una promesa de FPS en Windows ni una medicion de GPU.
+Los datos originales de ambas mediciones estan en pruebas/mediciones_optimizacion.json.
+
+VALIDACION
+154 comprobaciones correctas: 28 de optimizacion, 77 de clima y 49 de regresion de misiones, radio, diario y tienda.
+Se compararon matrices de tamano/giro/posicion y materiales, las transformaciones de colision, hologramas,
+reactivacion de NPC, vista previa, pagos y fases de las tres misiones, y el clima de dia y de noche.
+El renderer Dummy no permite leer matrices de MultiMesh: las pruebas de geometria usan las matrices enviadas
+al renderer. No se hizo una partida manual ni una revision visual con GPU en Windows.
+
+COMANDOS (desde la carpeta del proyecto)
+godot --headless --path . --script res://pruebas/verificar_optimizacion.gd
+godot --headless --path . --script res://pruebas/verificar_clima.gd
+godot --headless --fixed-fps 60 --path . --script res://pruebas/medir_rendimiento.gd -- frames=360

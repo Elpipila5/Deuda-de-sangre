@@ -1,0 +1,15 @@
+INTEGRACION NPC - version corregida
+Moisex: protagonista.
+npc men.glb: civiles (faction=civ).
+npc gangsta woman.glb: pandilla (faction=rival/ally).
+Personajes importantes: excluidos de la poblacion aleatoria.
+Modelos anteriores: se ocultan para civiles y pandilleros.
+Policias: conservan provisionalmente el modelo procedural original porque no se ha proporcionado modelo policial.
+Rotacion GLB: 180 grados (verificar en Godot).
+Animacion caminar: se prioriza normal walk.
+play_action: acepta Array sin tipar.
+Sin validacion de ejecucion dentro de Godot; comprobar escala y orientacion.
+
+RAGDOLL: la muerte de los NPC con modelo GLB usa PhysicalBoneSimulator3D (npc.gd: _build_ragdoll, _launch_ragdoll). Compatible con los rigs "npc men/gangsta/tornillo" y "personaje 1/2" (smartrig). Requiere Godot 4.3+. Sin probar dentro de Godot.
+
+TEXTURAS: moisex.glb y tornillo.glb usan moisex_texture.png y tornillo_texture.png (characters/character_visual.gd, CUSTOM_TEXTURES).

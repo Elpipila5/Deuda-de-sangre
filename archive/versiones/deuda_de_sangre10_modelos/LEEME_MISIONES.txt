@@ -1,0 +1,53 @@
+DEUDA DE SANGRE 10 — INTEGRACIÓN DE ENCARGOS
+
+Abre project.godot en Godot 4.6.3, espera la importación y pulsa F5.
+
+ÚNICOS CAMBIOS DE JUEGO
+- La campaña de ocho misiones se sustituye por los encargos de Zen,
+  El Llaves y El Carnicero de la versión 7 proporcionada.
+- Se incorporan sus 11 intervenciones iniciales, cinemáticas de inicio/cierre,
+  objetivos, guardias, nueve destinos, repeticiones, recompensas y guardado.
+- No hay botones para probar cinemáticas ni para aceptar misiones a distancia.
+  Las conversaciones se activan al encontrar a cada personaje y pulsar E.
+- El diario permite marcar contactos y abandonar el encargo activo.
+
+CONTROLES
+E: hablar con un contacto cercano, recuperar paquetes o recoger llaves.
+F: control de vehículos original de la versión 10.
+M: mapa original de la versión 10; los contactos aparecen con su nombre.
+J: diario de encargos (tecla distinta para conservar M como mapa).
+E / Espacio: continuar el diálogo. Esc: omitir la conversación.
+
+CONTACTOS
+El Carnicero: parque, acceso sur.
+Zen: parque, camino central.
+El Llaves: taller al este del parque.
+Busca sus nombres en M o marca al contacto desde J.
+
+APARIENCIA CONSERVADA
+Los modelos, imágenes, archivos de importación, materiales de personajes,
+shaders, ajustes gráficos e iluminación global de la versión 10 se conservan.
+Las cinemáticas cargan a Moisex y El Llaves desde los modelos existentes con
+el mismo puente character_visual.gd original; no se importaron los materiales
+ni el modelo alternativo de Moisex de la versión 7.
+Zen y El Carnicero usan ahora sus modelos de GitHub: consulta LEEME_MODELOS.txt.
+
+VALIDACIÓN
+Godot 4.6.3: 131 comprobaciones automatizadas correctas, 0 fallos.
+Incluyen interacción E junto a los contactos, retirada de botones de ensayo,
+nueve destinos transitables, guardias, objetivos, llaves, entrega del carro,
+recompensas sin duplicación, repetición y restauración del checkpoint real.
+Prueba: godot --headless --path . --script res://pruebas/verificar_encargos.gd
+Integridad: pruebas/integridad_version10.json registra los recursos intactos.
+No se realizó una partida manual completa ni una revisión visual en Windows.
+
+ERROR PREEXISTENTE CONSERVADO POR ALCANCE
+Al crear NPC ambientales, el puente original calcula una transformación
+antes de entrar en el árbol de escena: !is_inside_tree() en _align_model_feet.
+Se reprodujeron los mismos 110 mensajes tanto al cargar la versión 10 original
+como durante la prueba integrada. No se modificó ese sistema ni sus materiales.
+Los guardias incorporados se inicializan dentro del árbol y no añaden ese error.
+
+La carpeta .godot no se incluye: Godot la regenera al importar el proyecto.
+El README original se conserva; su sección de ocho misiones queda sustituida
+por las instrucciones de este archivo.

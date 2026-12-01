@@ -1,0 +1,20 @@
+CUCHILLO DE LA FIESTA
+
+Origen: deerKnife.blend facilitado por el usuario.
+SHA-256 del archivo original: e816ac5fdebafd4918cb4b73bad5a846e75a0f5eb49339d89e34796ddd7aa27f
+
+Se exportaron sus tres mallas, con 184 vértices de origen y 356 triángulos.
+Se conservaron la forma de la hoja, la guarda y la empuñadura. Se normalizó
+la longitud a 42 cm y el origen se situó en el centro del agarre.
+
+El .blend referencia tres imágenes externas no incluidas en el envío:
+072b8943-159f-4079-b2f7-6ef642b528b9.png
+56c982f2-ecc0-4d31-a0ef-2fd1cc71ad14.png
+884d7f47-c4b7-4014-b064-2d0284b63121 (1).png
+
+El GLB usa materiales de acero, guarda oscura y empuñadura de asta sin
+necesitar esas imágenes. Tamaño del GLB: 14,868 bytes. No requiere Blender
+para jugar. Se usa en la vista del jugador y en la mano del doble de cine.
+El original permanece como archivo aportado por el usuario.
+
+Esta nota documenta la procedencia; no otorga licencias nuevas al original.

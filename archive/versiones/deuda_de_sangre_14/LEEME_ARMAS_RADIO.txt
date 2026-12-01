@@ -1,0 +1,53 @@
+DEUDA DE SANGRE — MIRA, INVENTARIO Y RADIO
+
+1. BAZOOKA
+Al mantener clic derecho / LT usa una cuadrícula de captura 3 × 3 y un zoom de 32 grados.
+La barra ámbar muestra la adquisición y el verde confirma el objetivo fijado. El sniper mantiene
+su mira circular y su zoom de 18 grados. Ver LEEME_EXPLOSIONES_COMBATE_MIRA.md.
+Se ocultan el arma y los brazos durante la mira para evitar la obstrucción de la cámara.
+La posición del modelo permanece a la altura de la cadera para no tapar la pantalla al soltar la mira.
+La fijación usa toda el área de la cuadrícula y exige línea de visión al vehículo; tarda unos
+0.6 segundos y entrega el objetivo al misil guiado. No fija objetivos a través de paredes.
+
+2. ARMAS POR ORDEN DE COMPRA
+El catálogo conserva sus identificadores para modelos, precios, daño y munición. El inventario
+mantiene una lista independiente en orden de adquisición, sin huecos reservados.
+Teclas 1–8, rueda, cambio rápido, armería y HUD usan los espacios de esa lista.
+La pistola inicial cuenta como un arma ya poseída: normalmente ocupa el espacio 1.
+Comprar una escopeta a continuación le asigna el 2; con un inventario vacío sería el 1.
+Una compra no cambia automáticamente el arma que llevas: usa su tecla, la rueda o EQUIPAR.
+Los checkpoints guardan weapon_order. Un guardado anterior conserva las armas y recibe
+espacios consecutivos por orden de catálogo, ya que antes no existía un historial de compras.
+Se validan índices, propiedad y duplicados al cargar.
+
+3. MANOS LIBRES
+El inicio, la carga de partida y la reaparición dejan el arma guardada hasta seleccionarla.
+0 / cruceta abajo guarda el arma; Manos libres también aparece en la rueda Tab / LB.
+Guardar cancela recarga, apuntado y fijación, sin perder armas ni munición.
+Se ocultan las armas de primera y tercera persona y no se permite disparar desarmado.
+
+4. RADIO
+G / cruceta abajo en vehículos enciende y apaga la radio. El HUD muestra un botón con su estado.
+Vehículos estacionados, de misión y helicópteros comienzan con radio apagada.
+Los coches del tráfico la traen encendida al robarlos. El estado manual posterior queda en cada coche.
+Al bajar se detiene la reproducción. Al volver se respeta el interruptor, incluso tras descargar y
+reconstruir un coche lejano. R / T cambian de estación sin encender una radio apagada.
+Permitir radio en vehículos, en Opciones > Juego, conserva el control general del audio.
+Las canciones MP3 y todos los recursos gráficos anteriores se conservan.
+
+5. VALIDACIÓN
+259 comprobaciones correctas: 93 de armas y radio, 28 de optimización, 77 de clima y 61 de población/audio.
+Pruebas de integración en Godot 4.6.3 sin ventana. Se verifican compra, equipamiento, teclas 1–8,
+rueda, recarga, guardado nuevo y antiguo, visibilidad de la mira, zoom, fijación real por raycast,
+oclusión por paredes, seguimiento del misil, controles de radio, helicóptero y descarga de coches.
+También se ejecutan las regresiones de optimización, clima, población, misiones y audio.
+Estas pruebas no equivalen a una evaluación visual o de FPS en Windows.
+
+Desde la carpeta del proyecto:
+godot --headless --path . --script res://pruebas/verificar_armas_radio.gd
+godot --headless --path . --script res://pruebas/verificar_optimizacion.gd
+godot --headless --path . --script res://pruebas/verificar_clima.gd
+godot --headless --path . --script res://pruebas/verificar_poblacion_audio.gd
+
+La prueba nueva conserva y restaura el archivo de partida que encuentre. Se recomienda ejecutarla
+con XDG_DATA_HOME temporal en Linux para aislar todos los archivos de usuario durante las pruebas.

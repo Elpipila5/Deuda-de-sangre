@@ -1,0 +1,34 @@
+{
+  "motor": "Godot 4.7.2",
+  "comprobaciones": 287,
+  "fallos": [],
+  "areas": [
+    {
+      "archivo": "resultado_fiesta.json",
+      "comprobaciones": 64,
+      "fallos": []
+    },
+    {
+      "archivo": "resultado_guia_misiones.json",
+      "comprobaciones": 34,
+      "fallos": []
+    },
+    {
+      "archivo": "resultado_modelos_fiesta.json",
+      "comprobaciones": 23,
+      "fallos": []
+    },
+    {
+      "archivo": "resultado_recintos_actuales.json",
+      "comprobaciones": 64,
+      "fallos": []
+    },
+    {
+      "archivo": "resultado_nuevos_encargos.json",
+      "comprobaciones": 102,
+      "fallos": []
+    }
+  ],
+  "interfaz": "Inspección de interfaz a 1280x720 con la escena 3D desactivada; escenarios y colisiones verificados en las pruebas del motor.",
+  "plataforma": "Linux; eventos de teclado y mando simulados; sin prueba en Windows con mando físico."
+}

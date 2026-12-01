@@ -1,0 +1,73 @@
+{
+  "repositorio": "Elpipila5/Deuda-de-sangre",
+  "commit": "fa5be25b34c8f30bdb4c056f8ec2acc73c1ce490",
+  "archivos_fuente": [
+    {
+      "ruta": "game/assets/characters/models/Carnicero_texture.obj",
+      "git_blob_sha1": "f36e67fbc5dd855ac3ef0a81a1fc39cb0537ae1a",
+      "bytes": 1130579
+    },
+    {
+      "ruta": "game/assets/characters/models/Zen_Modelos.obj",
+      "git_blob_sha1": "957f519aa6bfeb907ad24dfa0b5912b607896f44",
+      "bytes": 95345467
+    },
+    {
+      "ruta": "game/assets/characters/models/NPC-GANSTER-MALE.obj",
+      "git_blob_sha1": "c77ec2ea83ec6e7ea84f030fc3b4b4da448da2f6",
+      "bytes": 1115181
+    },
+    {
+      "ruta": "game/assets/characters/models/NPC-WOMAN.obj",
+      "git_blob_sha1": "9930715e6e3bd0181bcaa1b3bc54e2997979d0ef",
+      "bytes": 1031878
+    },
+    {
+      "ruta": "game/assets/characters/materials/Carnicero_texture.mtl",
+      "git_blob_sha1": "bc41db88d79a8b9f171ae952bc029b84522ee328",
+      "bytes": 228
+    },
+    {
+      "ruta": "game/assets/characters/materials/Zen.mtl",
+      "git_blob_sha1": "018b574afe5aaaeb1a417fb6c85e8a20677e3542",
+      "bytes": 221
+    },
+    {
+      "ruta": "game/assets/characters/materials/NPC-GANSTER-MALE.mtl",
+      "git_blob_sha1": "72c9cc1091b7f53789fe8299ce656bbd636232ad",
+      "bytes": 220
+    },
+    {
+      "ruta": "game/assets/characters/materials/NPC-WOMAN.mtl",
+      "git_blob_sha1": "6f718a475d0b19953538d894cf700a8abd808be8",
+      "bytes": 221
+    },
+    {
+      "ruta": "game/assets/characters/textures/Carnicero_texture.png",
+      "git_blob_sha1": "dad0e2a90f7cdacbdc120405444291da8b7093df",
+      "bytes": 5047043
+    },
+    {
+      "ruta": "game/assets/characters/textures/Zen_texture.png",
+      "git_blob_sha1": "aa414645dc2dec42bc51ccb099e4f0780b27a7b3",
+      "bytes": 5695111
+    },
+    {
+      "ruta": "game/assets/characters/textures/NPC-GANSTER-MALE_texture.png",
+      "git_blob_sha1": "e703c51484f938c62126c5f817088ab935121ece",
+      "bytes": 4809086
+    },
+    {
+      "ruta": "game/assets/characters/textures/NPC-WOMAN_texture.png",
+      "git_blob_sha1": "39c1f32ad11bb8b3096a467d4165e635491242fe",
+      "bytes": 4965372
+    }
+  ],
+  "adaptacion": {
+    "carnicero": "Geometría y UV del OBJ seleccionado; huesos y animaciones del NPC hombre existente, pesos calculados para la nueva malla.",
+    "rival_hombre": "Geometría y UV del OBJ seleccionado; huesos y animaciones del NPC hombre existente, pesos calculados para la nueva malla.",
+    "civil_mujer": "Geometría y UV del OBJ seleccionado; huesos y animaciones de la pandillera existente, pesos calculados para la nueva malla. Bolso y correa vinculados al torso.",
+    "zen": "Geometría y UV del OBJ seleccionado reducida de 934942 a 50000 caras para el juego; pose original conservada, sin esqueleto ni caminata.",
+    "texturas": "Las cuatro imágenes PNG del repositorio están embebidas sin cambiar sus bytes. Sin tinte de color añadido."
+  }
+}

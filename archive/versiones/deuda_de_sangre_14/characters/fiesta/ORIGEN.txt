@@ -1,0 +1,29 @@
+MODELOS ADAPTADOS PARA LA FIESTA
+
+Mariana:
+Repositorio del equipo: https://github.com/Elpipila5/Deuda-de-sangre
+Malla: game/assets/characters/models/Mariana_Modelos.obj
+Git blob: c8527a337a66943eb3a13a5f07823b97589e9481
+Textura: game/assets/characters/textures/Mariana_texture.png
+Git blob: 14d1d976f6f18819f0f6c7e730981a4adb745389
+Se corrigieron las referencias originales del MTL, se adaptaron los pesos del
+esqueleto de mariana anivatins v3.glb y se conservaron los UV del modelo de GitHub.
+La textura de juego tiene 1024x1024 px.
+
+Ernesto Ortega, padre de Mariana:
+Modelo original Diesel.glb facilitado por el usuario en esta conversación.
+Los archivos FBX, OBJ y MTL enviados son formatos alternativos del mismo modelo;
+el GLB contiene esqueleto y texturas y no necesita esos archivos para funcionar.
+Se conservaron geometría facial, cabello, ropa y silueta; se retiraron dos variantes
+superpuestas de cejas. Materiales mates, una malla y tres superficies.
+Texturas de cuerpo y ropa: 1024x1024; cabello/ojos: 512x512.
+Espera y caminata adaptadas desde el movimiento de Moisés. Herida y caída autoradas.
+17,792 triángulos. GLB de juego: 1,969,272 bytes.
+
+Moisés:
+Malla, esqueleto y textura de Moisés del proyecto. Textura 1024x1024.
+Este doble de cinemática incluye espera y una acción de cuchillo creada para la misión.
+No sustituye el modelo del jugador ni sus armas en la ciudad.
+
+Esta nota identifica la procedencia y las modificaciones técnicas; no atribuye
+licencias nuevas a los recursos originales del equipo o a los aportados por el usuario.
