@@ -1,0 +1,12 @@
+{
+  "comprobaciones": 14,
+  "fallos": [],
+  "fps_gpu": "no medidos",
+  "mascara_bytes": 21845,
+  "particulas_por_calidad": [
+    28,
+    40,
+    48,
+    58
+  ]
+}

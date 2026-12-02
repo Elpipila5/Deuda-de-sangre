@@ -1,0 +1,18 @@
+{
+  "comprobaciones": 64,
+  "decorados": {
+    "carnicero": {
+      "grupos": 28,
+      "piezas": 278
+    },
+    "llaves": {
+      "grupos": 24,
+      "piezas": 187
+    },
+    "zen": {
+      "grupos": 36,
+      "piezas": 351
+    }
+  },
+  "fallos": []
+}

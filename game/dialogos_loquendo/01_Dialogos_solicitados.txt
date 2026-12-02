@@ -1,0 +1,941 @@
+﻿DEUDA DE SANGRE V1.32 — DIÁLOGOS SOLICITADOS PARA LOQUENDO
+
+Introducción completa, conversaciones de inicio/aceptación de todas las misiones
+y despedida final con Mariana, Zen y la familia de Moisés.
+29 escenas; 182 intervenciones, incluyendo las 12 variantes de una pista del auto.
+
+Graba un MP3 por intervención con el nombre indicado en Archivo.
+Lee únicamente el texto del personaje: no leas títulos, identificadores ni indicaciones.
+Moisés y Moisex son el mismo personaje y deben usar la misma voz.
+En la misión Sin foto, con pistas hay 12 versiones de una frase: graba las 12.
+El juego usa una de esas versiones según el color y la carrocería de cada encargo.
+Las pausas marcadas NO GRABAR no necesitan un audio.
+
+
+INTRODUCCIÓN · VISTA DE LA CIUDAD
+Escena: inicio_apertura
+
+01. Narrador
+Archivo: inicio_apertura_001_relato.mp3
+La ciudad despierta. En las afueras, otro turno empieza.
+
+
+========================================================================
+
+INTRODUCCIÓN · MISMA BASURA
+Escena: inicio_turno
+
+01. Moisés
+Archivo: inicio_turno_001_moises.mp3
+Mismo día, misma basura.
+
+02. Narrador
+Archivo: inicio_turno_002_relato.mp3
+Otro turno como recolector termina. Moisés vuelve a casa con lo justo para el día.
+
+
+========================================================================
+
+INTRODUCCIÓN · SOBREVIVIR
+Escena: inicio_cena
+
+01. Armando
+Archivo: inicio_cena_001_armando.mp3
+Qué onda, carnal. ¿Cómo te fue hoy?
+
+02. Luis
+Archivo: inicio_cena_002_luis.mp3
+¡Hermano! Qué onda.
+
+03. Moisés
+Archivo: inicio_cena_003_moises.mp3
+Lo mismo de siempre. Ese trabajo apenas alcanza para pasar el día.
+
+04. Natalia
+Archivo: inicio_cena_004_natalia.mp3
+Todo trabajo es digno, hijo. Nos ayuda a vivir otro día.
+
+05. Moisés
+Archivo: inicio_cena_005_moises.mp3
+Sobrevivir, mamá, no vivir. Merecemos más.
+
+06. Alejandro
+Archivo: inicio_cena_006_alejandro.mp3
+Debiste seguir estudiando. Todavía podemos ahorrar para la prepa.
+
+07. Moisés
+Archivo: inicio_cena_007_moises.mp3
+Mejor guarden ese dinero para Luis. Él sí es muy listo.
+
+08. Narrador
+Archivo: inicio_cena_008_relato.mp3
+Después de cenar, Moisés sale a caminar por el barrio.
+
+
+========================================================================
+
+INTRODUCCIÓN · UNA OPORTUNIDAD
+Escena: inicio_conocido
+
+01. Viejo conocido
+Archivo: inicio_conocido_001_conocido.mp3
+¡Moi! Cuánto tiempo. ¿Cómo te ha ido?
+
+02. Moisés
+Archivo: inicio_conocido_002_moises.mp3
+Aquí, trabajando de lo que salga. ¿Y tú? Te ves bien.
+
+03. Viejo conocido
+Archivo: inicio_conocido_003_conocido.mp3
+Ventajas de la chamba. Trabajo para los Necios.
+
+04. Moisés
+Archivo: inicio_conocido_004_moises.mp3
+¿La banda que controla la ciudad?
+
+05. Viejo conocido
+Archivo: inicio_conocido_005_conocido.mp3
+Los mismos. Pagan bien. Si quieres, hay un encargo sencillo: llevar un carro a un taller.
+
+06. Moisés
+Archivo: inicio_conocido_006_moises.mp3
+¿Y cuánto pagan por eso?
+
+07. Viejo conocido
+Archivo: inicio_conocido_007_conocido.mp3
+Como tres mil. Te presento al encargado; el carro está aquí cerca.
+
+08. Moisés
+Archivo: inicio_conocido_008_moises.mp3
+Eso es más de lo que gano en una semana... Solo es llevar un carro. No será nada malo, ¿no?
+
+
+========================================================================
+
+INTRODUCCIÓN · EL PRIMER ENCARGO
+Escena: inicio_auto
+
+01. Encargado del taller
+Archivo: inicio_auto_001_encargado.mp3
+¿Tú eres el nuevo que viene por el trabajo del carro?
+
+02. Moisés
+Archivo: inicio_auto_002_moises.mp3
+Sí. Me dijeron que había que llevarlo al taller.
+
+03. Encargado del taller
+Archivo: inicio_auto_003_encargado.mp3
+Es este. Déjalo en la entrada y te pago al llegar.
+
+04. Moisés
+Archivo: inicio_auto_004_moises.mp3
+Está bien. Vamos a hacerlo.
+
+
+========================================================================
+
+INTRODUCCIÓN · EL TALLER
+Escena: inicio_entrega
+
+01. Narrador
+Archivo: inicio_entrega_001_relato.mp3
+Moisés entrega el auto en el taller. Su primer encargo para los Necios está hecho.
+
+02. Encargado del taller
+Archivo: inicio_entrega_002_encargado.mp3
+Buen trabajo. Aquí están los tres mil. Mañana te presentamos con los que dan los encargos.
+
+03. Moisés
+Archivo: inicio_entrega_003_moises.mp3
+¿Tres mil por esto? Claro que vuelvo.
+
+
+========================================================================
+
+INTRODUCCIÓN · LA MAÑANA SIGUIENTE
+Escena: inicio_despensa
+
+01. Alejandro
+Archivo: inicio_despensa_001_alejandro.mp3
+¿Y toda esta comida? ¿De dónde sacaste tanto dinero?
+
+02. Moisés
+Archivo: inicio_despensa_002_moises.mp3
+Conseguí una chamba en un taller. Ya pagué la comida y las cuentas.
+
+03. Alejandro
+Archivo: inicio_despensa_003_alejandro.mp3
+No te vayas a meter en cosas malas. Ten cuidado, hijo.
+
+04. Moisés
+Archivo: inicio_despensa_004_moises.mp3
+Me fue bien. Hoy me van a presentar con los demás.
+
+
+========================================================================
+
+INTRODUCCIÓN · LOS NECIOS
+Escena: inicio_base
+
+01. Integrante de los Necios
+Archivo: inicio_base_001_maton.mp3
+Estos son los tres que reparten el trabajo. Solo ellos hablan directamente con el jefe.
+
+02. Integrante de los Necios
+Archivo: inicio_base_002_maton.mp3
+El Llaves se encarga de los carros y las motos.
+
+03. El Llaves
+Archivo: inicio_base_003_llaves.mp3
+Si sabes manejar y traer lo que te pido, nos vamos a entender.
+
+04. Integrante de los Necios
+Archivo: inicio_base_004_maton.mp3
+Zen lleva los paquetes, el alcohol y el tabaco.
+
+05. Zen
+Archivo: inicio_base_005_zen.mp3
+Qué onda, Moi. Cuando quieras una chamba, me buscas.
+
+06. Integrante de los Necios
+Archivo: inicio_base_006_maton.mp3
+Y El Carnicero se encarga de la seguridad.
+
+07. El Carnicero
+Archivo: inicio_base_007_carnicero.mp3
+Cumple tus encargos y no habrá problemas.
+
+08. Integrante de los Necios
+Archivo: inicio_base_008_maton.mp3
+Los encuentras en la plaza y en el taller que está al este. Empieza hablando con El Llaves.
+
+
+========================================================================
+
+INTRODUCCIÓN · TU PRIMER CONTACTO
+Escena: inicio_plaza
+
+01. Moisés
+Archivo: inicio_plaza_001_moises.mp3
+Aquí empieza todo. Voy a buscar a El Llaves.
+
+02. Narrador
+Archivo: inicio_plaza_002_relato.mp3
+El Llaves está en el taller al este de la plaza. Sigue su marcador y acércate para hablar. Zen y El Carnicero también tienen encargos disponibles.
+
+
+========================================================================
+
+MISIÓN NORMAL · CAMBIO DE DUEÑO
+Escena: normal_llaves
+
+01. El Llaves
+Archivo: normal_llaves_001_llaves.mp3
+que onda moisés, oye, el jefe te quiere poner a chambear en chinga así que te pondré un encargo fácil, hay un carro viejo que el jefe quiere que robe para tunearlo
+
+02. Moisés
+Archivo: normal_llaves_002_moises.mp3
+eh? Pues, bueno, seguro puedo con eso, suena fácil
+
+
+========================================================================
+
+MISIÓN INTERMEDIA · SIN FOTO, CON PISTAS
+Escena: intermedia_llaves
+
+01. El Llaves
+Archivo: intermedia_llaves_001_llaves.mp3
+Moi, tengo otro carro para recoger... pero perdí la foto que me mandó el patrón.
+
+02. Moisés
+Archivo: intermedia_llaves_002_moises.mp3
+¿Y se supone que adivine cuál es?
+
+03. El Llaves
+Archivo: intermedia_llaves_003_llaves_azul_sedan.mp3
+Variante de la misma intervención: carroceria = sedán sin alerón, color = azul
+Indicación (no leer): Variante de la misma intervención: el juego elige una según las pistas del auto.
+Tampoco tanto. Me acuerdo de dos cosas: es azul y la carrocería es sedán sin alerón. En el patio hay tres candidatos.
+
+03. El Llaves
+Archivo: intermedia_llaves_003_llaves_azul_cupe.mp3
+Variante de la misma intervención: carroceria = cupé con alerón trasero, color = azul
+Indicación (no leer): Variante de la misma intervención: el juego elige una según las pistas del auto.
+Tampoco tanto. Me acuerdo de dos cosas: es azul y la carrocería es cupé con alerón trasero. En el patio hay tres candidatos.
+
+03. El Llaves
+Archivo: intermedia_llaves_003_llaves_azul_suv.mp3
+Variante de la misma intervención: carroceria = SUV alto de carrocería cuadrada, color = azul
+Indicación (no leer): Variante de la misma intervención: el juego elige una según las pistas del auto.
+Tampoco tanto. Me acuerdo de dos cosas: es azul y la carrocería es SUV alto de carrocería cuadrada. En el patio hay tres candidatos.
+
+03. El Llaves
+Archivo: intermedia_llaves_003_llaves_rojo_sedan.mp3
+Variante de la misma intervención: carroceria = sedán sin alerón, color = rojo
+Indicación (no leer): Variante de la misma intervención: el juego elige una según las pistas del auto.
+Tampoco tanto. Me acuerdo de dos cosas: es rojo y la carrocería es sedán sin alerón. En el patio hay tres candidatos.
+
+03. El Llaves
+Archivo: intermedia_llaves_003_llaves_rojo_cupe.mp3
+Variante de la misma intervención: carroceria = cupé con alerón trasero, color = rojo
+Indicación (no leer): Variante de la misma intervención: el juego elige una según las pistas del auto.
+Tampoco tanto. Me acuerdo de dos cosas: es rojo y la carrocería es cupé con alerón trasero. En el patio hay tres candidatos.
+
+03. El Llaves
+Archivo: intermedia_llaves_003_llaves_rojo_suv.mp3
+Variante de la misma intervención: carroceria = SUV alto de carrocería cuadrada, color = rojo
+Indicación (no leer): Variante de la misma intervención: el juego elige una según las pistas del auto.
+Tampoco tanto. Me acuerdo de dos cosas: es rojo y la carrocería es SUV alto de carrocería cuadrada. En el patio hay tres candidatos.
+
+03. El Llaves
+Archivo: intermedia_llaves_003_llaves_verde_sedan.mp3
+Variante de la misma intervención: carroceria = sedán sin alerón, color = verde
+Indicación (no leer): Variante de la misma intervención: el juego elige una según las pistas del auto.
+Tampoco tanto. Me acuerdo de dos cosas: es verde y la carrocería es sedán sin alerón. En el patio hay tres candidatos.
+
+03. El Llaves
+Archivo: intermedia_llaves_003_llaves_verde_cupe.mp3
+Variante de la misma intervención: carroceria = cupé con alerón trasero, color = verde
+Indicación (no leer): Variante de la misma intervención: el juego elige una según las pistas del auto.
+Tampoco tanto. Me acuerdo de dos cosas: es verde y la carrocería es cupé con alerón trasero. En el patio hay tres candidatos.
+
+03. El Llaves
+Archivo: intermedia_llaves_003_llaves_verde_suv.mp3
+Variante de la misma intervención: carroceria = SUV alto de carrocería cuadrada, color = verde
+Indicación (no leer): Variante de la misma intervención: el juego elige una según las pistas del auto.
+Tampoco tanto. Me acuerdo de dos cosas: es verde y la carrocería es SUV alto de carrocería cuadrada. En el patio hay tres candidatos.
+
+03. El Llaves
+Archivo: intermedia_llaves_003_llaves_blanco_sedan.mp3
+Variante de la misma intervención: carroceria = sedán sin alerón, color = blanco
+Indicación (no leer): Variante de la misma intervención: el juego elige una según las pistas del auto.
+Tampoco tanto. Me acuerdo de dos cosas: es blanco y la carrocería es sedán sin alerón. En el patio hay tres candidatos.
+
+03. El Llaves
+Archivo: intermedia_llaves_003_llaves_blanco_cupe.mp3
+Variante de la misma intervención: carroceria = cupé con alerón trasero, color = blanco
+Indicación (no leer): Variante de la misma intervención: el juego elige una según las pistas del auto.
+Tampoco tanto. Me acuerdo de dos cosas: es blanco y la carrocería es cupé con alerón trasero. En el patio hay tres candidatos.
+
+03. El Llaves
+Archivo: intermedia_llaves_003_llaves_blanco_suv.mp3
+Variante de la misma intervención: carroceria = SUV alto de carrocería cuadrada, color = blanco
+Indicación (no leer): Variante de la misma intervención: el juego elige una según las pistas del auto.
+Tampoco tanto. Me acuerdo de dos cosas: es blanco y la carrocería es SUV alto de carrocería cuadrada. En el patio hay tres candidatos.
+
+04. El Llaves
+Archivo: intermedia_llaves_004_llaves.mp3
+Las llaves están dentro de la casa. Revisa bien los autos: unos se parecen en el color y otros en la forma. Tráeme el que cumpla las dos pistas.
+
+05. Moisés
+Archivo: intermedia_llaves_005_moises.mp3
+Va. Y si me equivoco, me lo dices antes de desarmarlo.
+
+06. El Llaves
+Archivo: intermedia_llaves_006_llaves.mp3
+Eso sí. Lo revisamos aquí en el taller; si no es, vuelves por otro.
+
+
+========================================================================
+
+MISIÓN NORMAL · PAQUETES PERDIDOS
+Escena: normal_zen
+
+01. Zen
+Archivo: normal_zen_001_zen.mp3
+Indicación (no leer): con voz relajada
+que ooooooonda Moi, oye, este, ¿que te iba a decir? Ah, Simon, oye un wey se robó unos paquetes míos de droga, estoy muy ido para ir por ellos, ¿Jalas a ir por ellos?
+
+02. Moisés
+Archivo: normal_zen_002_moises.mp3
+¿Que quieres que haga que?
+
+03. Zen
+Archivo: normal_zen_003_zen.mp3
+ah, ¿El teléfono no funciona? Bueno, como te dije antes-
+
+04. Moisés
+Archivo: normal_zen_004_moises.mp3
+olvídalo, si, lo haré
+
+05. Zen
+Archivo: normal_zen_005_zen.mp3
+con madreeeeee, gracias Moi
+
+
+========================================================================
+
+MISIÓN INTERMEDIA · ÚLTIMA SALIDA
+Escena: intermedia_zen
+
+01. Zen
+Archivo: intermedia_zen_001_zen.mp3
+Moi, ahora sí necesito que le pises. Mi contacto sale de la ciudad en tres minutos y medio. La droga está en un camión que nos robaron.
+
+02. Moisés
+Archivo: intermedia_zen_002_moises.mp3
+¿Y hasta ahorita me dices? ¿Dónde los tienen?
+
+03. Zen
+Archivo: intermedia_zen_003_zen.mp3
+En el depósito marcado, dentro de un camión militar con capota. Hay seis guardias. Despeja la zona, roba el camión y estaciónalo en el cajón marcado de la calle, frente al acceso norte del parque.
+
+04. Moisés
+Archivo: intermedia_zen_004_moises.mp3
+Voy por ellos. Dile que me espere.
+
+05. Zen
+Archivo: intermedia_zen_005_zen.mp3
+Eso intento, Moi. El reloj corre en cuanto salgamos de aquí. No destruyas el camión. Cuando lo estaciones, baja y habla con él para entregar. No hace falta meter el camión al parque.
+
+
+========================================================================
+
+MISIÓN NORMAL · UNA DEUDA PENDIENTE
+Escena: normal_carnicero
+
+01. El Carnicero
+Archivo: normal_carnicero_001_carnicero.mp3
+pendejo, el patrón quiere que te mande a matar a alguien, hazlo
+
+02. Moisés
+Archivo: normal_carnicero_002_moises.mp3
+espera ¿Qué? Osea-
+
+03. El Carnicero
+Archivo: normal_carnicero_003_carnicero.mp3
+hazlo
+
+04. Moisés
+Archivo: normal_carnicero_004_moises.mp3
+......bueno, lo haré
+
+
+========================================================================
+
+MISIÓN INTERMEDIA · LA LISTA COMPLETA
+Escena: intermedia_carnicero
+
+01. El Carnicero
+Archivo: intermedia_carnicero_001_carnicero.mp3
+Esta vez no es uno. Son tres: El Cobrador, La Sombra y El Contador. El patrón quiere cerrar la cuenta completa.
+
+02. Moisés
+Archivo: intermedia_carnicero_002_moises.mp3
+Tres nombres, tres problemas. ¿Están juntos?
+
+03. El Carnicero
+Archivo: intermedia_carnicero_003_carnicero.mp3
+Se separaron: uno está en el refugio del norte, otro en La Herradura y otro en el escondite del este. Cada uno tiene escoltas. Tú decides el orden; no vuelvas dejando a uno vivo.
+
+04. Moisés
+Archivo: intermedia_carnicero_004_moises.mp3
+Entendido. Cuando termine con los tres, vuelvo.
+
+
+========================================================================
+
+LA FIESTA · PREPARATIVOS CON ARMANDO
+Escena: fiesta_preparativos
+
+01. Armando
+Archivo: fiesta_preparativos_001_armando.mp3
+¡Qué onda, Moi! ¿Cómo andas?
+
+02. Moisés
+Archivo: fiesta_preparativos_002_moises.mp3
+Ando algo preocupado, pero bien dentro de todo. ¿Y Luis?
+
+03. Armando
+Archivo: fiesta_preparativos_003_armando.mp3
+Está en los cursos de dibujo que le pagaste. Se supone que lo llevarías a su primer día, pero como no llegaste lo llevé yo.
+
+04. Moisés
+Archivo: fiesta_preparativos_004_moises.mp3
+Ay, maldición. Es verdad, lo olvidé por completo.
+
+05. Armando
+Archivo: fiesta_preparativos_005_armando.mp3
+Tranquilo, bro, tú se los pagaste. Pero, en fin, ¿qué es eso que te preocupa?
+
+06. Moisés
+Archivo: fiesta_preparativos_006_moises.mp3
+Cosas del trabajo... Hay una reunión importante.
+
+07. Armando
+Archivo: fiesta_preparativos_007_armando.mp3
+Ajá, sí, reunión. No ocupas fingir conmigo, sé en qué andas.
+
+08. Moisés
+Archivo: fiesta_preparativos_008_moises.mp3
+¿Qué? No ando en nada de eso...
+
+09. Armando
+Archivo: fiesta_preparativos_009_armando.mp3
+Sí, claro. No te preocupes; mientras tengamos dinero no me importa cómo lo consigas. Tener ropa de marca es increíble.
+
+10. Armando
+Archivo: fiesta_preparativos_010_armando.mp3
+Bueno, ya me voy. Tengo otra cita.
+
+11. Moisés
+Archivo: fiesta_preparativos_011_moises.mp3
+¿Otra? Espero que al menos sea con la misma chica.
+
+
+========================================================================
+
+LA FIESTA · ENCARGO DEL CARNICERO
+Escena: fiesta_encargo
+
+01. El Carnicero
+Archivo: fiesta_encargo_001_carnicero.mp3
+Llegaste, al fin.
+
+02. Moisés
+Archivo: fiesta_encargo_002_moises.mp3
+Simón, ¿qué quería decirme el patrón?
+
+03. El Carnicero
+Archivo: fiesta_encargo_003_carnicero.mp3
+Quiere que mates a un objetivo importante. Un desertor de la banda.
+
+04. Moisés
+Archivo: fiesta_encargo_004_moises.mp3
+¿Qué? ¿No se supone que de los importantes te ocupas tú?
+
+05. El Carnicero
+Archivo: fiesta_encargo_005_carnicero.mp3
+El jefe te quiere poner a prueba. Yo pienso que es una terrible idea, pero el jefe habló, así que más te vale no regarla.
+
+06. El Carnicero
+Archivo: fiesta_encargo_006_carnicero.mp3
+Se fue cuando tuvo suficiente dinero. Ahora regresa a la ciudad como si nada a abrir negocios. Debemos recordarle a cualquiera que nunca se abandona a los Necios.
+
+07. Moisés
+Archivo: fiesta_encargo_007_moises.mp3
+Sí, claro, yo me encargo.
+
+08. El Carnicero
+Archivo: fiesta_encargo_008_carnicero.mp3
+Entra como invitado al Salón Aurora, al este de la ciudad. Te doy este cuchillo para el encargo. Espera a que el anfitrión quede solo, hazlo sin disparos y sal sin que te reconozcan. Yo me quedo aquí.
+
+
+========================================================================
+
+DESPUÉS DE LA FIESTA · PAQUETE EQUIVOCADO
+Escena: posterior_zen
+
+01. Zen
+Archivo: posterior_zen_001_zen.mp3
+Moi, después de lo de la fiesta todos andan distraídos. Dejé un paquete junto a un pedido y un vecino se llevó el mío por error.
+
+02. Moisés
+Archivo: posterior_zen_002_moises.mp3
+¿Sabe lo que trae?
+
+03. Zen
+Archivo: posterior_zen_003_zen.mp3
+No. Piensa que son cosas que compró. Te marco dónde se sienta a esperar el camión. Habla con él y tráemelo; no hace falta hacerle nada.
+
+04. Moisés
+Archivo: posterior_zen_004_moises.mp3
+Va, yo arreglo el malentendido.
+
+
+========================================================================
+
+DESPUÉS DE LA FIESTA · LA PRIMERA BANDERA
+Escena: posterior_llaves
+
+01. El Llaves
+Archivo: posterior_llaves_001_llaves.mp3
+Después de la fiesta hay que bajar el perfil. Hoy el encargo es al volante: quiero que ganes una carrera con el carro que preparé.
+
+02. Moisés
+Archivo: posterior_llaves_002_moises.mp3
+Eso suena mejor. ¿Dónde arranca?
+
+03. El Llaves
+Archivo: posterior_llaves_003_llaves.mp3
+En el cruce del este. Son tres rivales y ocho controles, en orden. El auto amarillo es el tuyo; súbete y habrá cuenta regresiva. No se vale cambiar de carro ni disparar.
+
+04. Moisés
+Archivo: posterior_llaves_004_moises.mp3
+Gano la carrera y vuelvo contigo.
+
+05. El Llaves
+Archivo: posterior_llaves_005_llaves.mp3
+Exacto. Si pierdes o destruyes el carro, hablamos y lo intentas de nuevo.
+
+
+========================================================================
+
+DESPUÉS DE LA FIESTA · LA CUADRILLA DEL ESTE
+Escena: posterior_carnicero
+
+01. El Carnicero
+Archivo: posterior_carnicero_001_carnicero.mp3
+Una cuadrilla rival está aprovechando lo de la fiesta para meterse en nuestros negocios. Se reunió en el escondite del camino del este.
+
+02. Moisés
+Archivo: posterior_carnicero_002_moises.mp3
+¿Cuántos son?
+
+03. El Carnicero
+Archivo: posterior_carnicero_003_carnicero.mp3
+Veinte. Esta vez es la banda completa. Te marqué el acceso; lleva municiones y chaleco. No regreses dejando el trabajo a medias.
+
+04. Moisés
+Archivo: posterior_carnicero_004_moises.mp3
+Entendido. Vuelvo cuando termine.
+
+
+========================================================================
+
+MUDANZA · CONVERSACIÓN CON LOS PADRES
+Escena: mudanza_inicio
+
+01. Alejandro
+Archivo: mudanza_inicio_001_alejandro.mp3
+Mijo, quiero que seas sincero. ¿De dónde sale todo ese dinero?
+
+02. Moisés
+Archivo: mudanza_inicio_002_moises.mp3
+Ya le dije, apá. Conseguí un buen trabajo en un taller.
+
+03. Alejandro
+Archivo: mudanza_inicio_003_alejandro.mp3
+He esperado una prueba de ese trabajo. Sé que andas en una banda; deja de fingir.
+
+04. Natalia
+Archivo: mudanza_inicio_004_natalia.mp3
+Hijo, por favor, deja de mentirnos.
+
+05. Moisés
+Archivo: mudanza_inicio_005_moises.mp3
+¿Y qué si es cierto? Antes no alcanzaba para nada. Ahora vivimos mejor.
+
+06. Alejandro
+Archivo: mudanza_inicio_006_alejandro.mp3
+A base de arruinar la vida de otras personas. No voy a aceptar más ese dinero.
+
+07. Moisés
+Archivo: mudanza_inicio_007_moises.mp3
+¿Me está corriendo de la casa que yo arreglé?
+
+08. Alejandro
+Archivo: mudanza_inicio_008_alejandro.mp3
+Cuando entiendas por qué está mal, ven a hablar. Ahora tienes que irte.
+
+09. Natalia
+Archivo: mudanza_inicio_009_natalia.mp3
+Moisés, tranquilo. No levantes la mano. Somos tu familia.
+
+10. Moisés
+Archivo: mudanza_inicio_010_moises.mp3
+...Tiene razón, mamá. Me iré en cuanto recoja mi ropa.
+
+
+========================================================================
+
+UN NOMBRE EN LOS NECIOS · ENCUENTRO EN LA BASE
+Escena: apodo
+
+01. Integrante de los Necios
+Archivo: apodo_001_maton.mp3
+¡Moi! Con los encargos de Zen, El Llaves y El Carnicero, más lo de la fiesta, ya te ganaste un nombre aquí.
+
+02. Moisés
+Archivo: apodo_002_moises.mp3
+No manches, ¿neta? Con madre. A ver, dime mi apodo.
+
+03. Integrante de los Necios
+Archivo: apodo_003_maton.mp3
+Tu apodo de ahora en adelante será... el Moisex.
+
+04. Moisés
+Archivo: apodo_004_moises.mp3
+NO GRABAR: pausa sin palabras.
+...
+
+05. Integrante de los Necios
+Archivo: apodo_005_maton.mp3
+¿Qué? ¿No te gusta?
+
+06. Moisés
+Archivo: apodo_006_moises.mp3
+¿Eh? Ah, no, no, me encanta. Suena... ¿intimidante?
+
+07. Integrante de los Necios
+Archivo: apodo_007_maton.mp3
+Simón. Se me ocurrió a mí. De nada, campeón.
+
+08. Moisés
+Archivo: apodo_008_moises.mp3
+Sí, sí, gracias. Lo llevaré con orgullo y eso.
+
+
+========================================================================
+
+SIN MENTIRAS · RECOGER A MARIANA
+Escena: mariana_recoger
+
+01. Mariana
+Archivo: mariana_recoger_001_mariana.mp3
+Gracias por venir por mí. Ya necesitaba salir de esta casa.
+
+02. Moisés
+Archivo: mariana_recoger_002_moises.mp3
+Si todavía tienes ganas, vamos por esos tacos. Sin prisas.
+
+03. Mariana
+Archivo: mariana_recoger_003_mariana.mp3
+Sí. Hoy quiero hablar contigo de lo de mi papá. Aquí todo me recuerda a él.
+
+04. Moisés
+Archivo: mariana_recoger_004_moises.mp3
+Vamos. Hay algo que yo también tengo que decirte.
+
+
+========================================================================
+
+LA ÚLTIMA CARGA · ENCARGO DE LOS TRES CONTACTOS
+Escena: encargo_conjunto
+
+01. El Llaves
+Archivo: encargo_conjunto_001_llaves.mp3
+Te mandamos llamar los tres porque esta vez el trabajo va junto. Queremos un carro, con todo lo que trae adentro.
+
+02. Zen
+Archivo: encargo_conjunto_002_zen.mp3
+Es una camioneta azul. Los asientos de atrás y la cajuela están llenos de droga. El carro y la carga tienen que llegar completos.
+
+03. El Carnicero
+Archivo: encargo_conjunto_003_carnicero.mp3
+La guardan en el refugio del camino del este. Son quince de su banda y el cabecilla. No salgas con que dejaste al jefe por ahí.
+
+04. Moisés
+Archivo: encargo_conjunto_004_moises.mp3
+¿Y después de despejar el lugar?
+
+05. El Llaves
+Archivo: encargo_conjunto_005_llaves.mp3
+Te llevas esa camioneta, ninguna otra. La traes a la base y la estacionas despacio por el acceso este.
+
+06. Zen
+Archivo: encargo_conjunto_006_zen.mp3
+No descargues nada en la calle. Nosotros recibimos el carro aquí.
+
+07. El Carnicero
+Archivo: encargo_conjunto_007_carnicero.mp3
+Quince y el cabecilla. Luego el carro. Aquí te esperan seis mil.
+
+08. Moisés
+Archivo: encargo_conjunto_008_moises.mp3
+Entendido. Voy por él.
+
+09. Moisés
+Archivo: encargo_conjunto_009_moises.mp3
+Indicación (no leer): Pensamiento de Moisés. No leer la palabra Pensando.
+Otro encargo más. Le dije a Mariana que quería cambiar... ¿cuántas veces voy a seguir diciéndome que este será el último?
+
+
+========================================================================
+
+UN NUEVO COMIENZO · DECISIÓN CON MARIANA
+Escena: dejar_necios
+
+01. Mariana
+Archivo: dejar_necios_001_mariana.mp3
+Te estaba esperando. ¿Terminaste lo que te pidieron?
+
+02. Moisés
+Archivo: dejar_necios_002_moises.mp3
+Sí. El Llaves, Zen y el Carnicero me mandaron por un carro cargado. Ya lo dejé en su base.
+
+03. Mariana
+Archivo: dejar_necios_003_mariana.mp3
+¿Y ahora qué sigue? ¿Otro carro, otra persona, otro encargo?
+
+04. Moisés
+Archivo: dejar_necios_004_moises.mp3
+Eso dijeron. Que después habrá más.
+
+05. Mariana
+Archivo: dejar_necios_005_mariana.mp3
+Entonces deja de esperar a que ellos te den permiso de vivir. Mi papá también decía que todo era por nuestro futuro y nunca paró.
+
+06. Moisés
+Archivo: dejar_necios_006_moises.mp3
+Si me voy, para los Necios voy a ser un traidor.
+
+07. Mariana
+Archivo: dejar_necios_007_mariana.mp3
+Quedarte por miedo a lo que ellos digan no puede ser tu única opción. Vámonos a otro lugar, Moisés. Los dos. Empecemos de cero.
+
+08. Moisés
+Archivo: dejar_necios_008_moises.mp3
+No te puedo prometer una mansión ni la vida que tenías.
+
+09. Mariana
+Archivo: dejar_necios_009_mariana.mp3
+No te estoy pidiendo eso. Quiero una casa tranquila, un trabajo normal y saber que vas a regresar. Podemos construir algo nosotros.
+
+10. Moisés
+Archivo: dejar_necios_010_moises.mp3
+Tampoco puedo borrar lo que hice. Ni lo de tu papá ni todo lo demás.
+
+11. Mariana
+Archivo: dejar_necios_011_mariana.mp3
+No te pido que lo borres. Te pido que no sigas haciendo lo mismo. Lo que decidas desde hoy también cuenta.
+
+12. Moisés
+Archivo: dejar_necios_012_moises.mp3
+Está bien. Dejo a los Necios. No más encargos para ellos. Me voy contigo.
+
+13. Mariana
+Archivo: dejar_necios_013_mariana.mp3
+Entonces prepara lo necesario. Nos iremos juntos, sin volver a depender de ellos.
+
+14. Moisés
+Archivo: dejar_necios_014_moises.mp3
+Indicación (no leer): Pensamiento de Moisés. No leer la palabra Pensando.
+Por primera vez no estaba aceptando un encargo. Estaba eligiendo mi propia vida.
+
+
+========================================================================
+
+CADA QUIEN SU CAMINO · INICIO
+Escena: final_zen
+
+01. Zen
+Archivo: final_zen_001_zen.mp3
+Ya sé que te vas de los Necios, Moi. Tranquilo, no vine a detenerte.
+
+02. Moisés
+Archivo: final_zen_002_moises.mp3
+¿No vas a decirme que les debo todo, como los demás?
+
+03. Zen
+Archivo: final_zen_003_zen.mp3
+No. Después del carro con la droga me cayó el veinte: siempre habrá otro encargo. Yo también quiero salirme.
+
+04. Moisés
+Archivo: final_zen_004_moises.mp3
+Mariana y yo queremos empezar de cero. Pero El Llaves y el Carnicero no lo van a dejar así.
+
+05. Zen
+Archivo: final_zen_005_zen.mp3
+Ya te están buscando. Se juntaron en el refugio del norte. Si no los enfrentas, van a ir hasta la casa de Mariana.
+
+06. Moisés
+Archivo: final_zen_006_moises.mp3
+Entonces voy a hablarles de frente.
+
+07. Zen
+Archivo: final_zen_007_zen.mp3
+Si mandan a Tornillo, su último refugio está al sur, en La Herradura. Yo me voy por mi lado. Cuídate, carnal.
+
+
+========================================================================
+
+LA RUPTURA · INICIO
+Escena: final_traidores
+
+01. El Llaves
+Archivo: final_traidores_001_llaves.mp3
+¡Mira quién vino! El pinche traidor. ¿Te llenaste los bolsillos y ahora ya no nos conoces?
+
+02. Moisés
+Archivo: final_traidores_002_moises.mp3
+Ya terminé con ustedes. No se acerquen a Mariana ni a mi familia.
+
+03. El Carnicero
+Archivo: final_traidores_003_carnicero.mp3
+¡Cabrón desagradecido! Aquí no decides irte y ya.
+
+04. El Llaves
+Archivo: final_traidores_004_llaves.mp3
+No vas a venir a darnos órdenes después de todo lo que hicimos por ti.
+
+05. Moisés
+Archivo: final_traidores_005_moises.mp3
+Les di la oportunidad de dejarlo aquí.
+
+06. El Carnicero
+Archivo: final_traidores_006_carnicero.mp3
+Pues ven. A ver si te queda valor para sostener lo que dices.
+
+
+========================================================================
+
+LA ÚLTIMA DEUDA · INICIO
+Escena: final_tornillo
+
+01. Tornillo
+Archivo: final_tornillo_001_tornillo.mp3
+Así que tú eres el que decidió traicionarnos. Esto se termina aquí.
+
+02. Moisés
+Archivo: final_tornillo_002_moises.mp3
+No voy a seguir trabajando para ti. Y no vas a volver a buscarnos.
+
+03. Tornillo
+Archivo: final_tornillo_003_tornillo.mp3
+Todavía tengo treinta hombres dispuestos a pararte. A ver hasta dónde llegas.
+
+
+========================================================================
+
+EMPEZAR DE CERO · MARIANA, ZEN Y LA FAMILIA
+Escena: despedida_familia
+
+01. Mariana
+Archivo: despedida_familia_001_mariana.mp3
+Volviste. Eso era lo que más quería. ¿Ya terminó?
+
+02. Moisés
+Archivo: despedida_familia_002_moises.mp3
+Sí. Tornillo y sus hombres ya no van a buscarnos. Esta vez sí podemos irnos.
+
+03. Natalia
+Archivo: despedida_familia_003_natalia.mp3
+Mariana nos llamó. No queríamos que tuvieras que despedirte otra vez, hijo.
+
+04. Alejandro
+Archivo: despedida_familia_004_alejandro.mp3
+Nos vamos con ustedes. No puedo cambiar lo que pasó en casa, pero sí estar contigo ahora.
+
+05. Moisés
+Archivo: despedida_familia_005_moises.mp3
+¿De verdad quieren dejar todo esto?
+
+06. Armando
+Archivo: despedida_familia_006_armando.mp3
+Ya lo hablamos. Tú no te vas solo, carnal. Nosotros también queremos empezar de nuevo.
+
+07. Luis
+Archivo: despedida_familia_007_luis.mp3
+Y esta vez nos vamos todos. Ya tenemos las cosas listas.
+
+08. Mariana
+Archivo: despedida_familia_008_mariana.mp3
+Hay sitio para todos. Una casa tranquila y un trabajo honrado; lo demás lo iremos resolviendo.
+
+09. Zen
+Archivo: despedida_familia_009_zen.mp3
+Me alegra verlos juntos. Yo también me voy, pero por mi lado. Esta vez cada quien elige su camino.
+
+10. Moisés
+Archivo: despedida_familia_010_moises.mp3
+Cuídate, Zen. Gracias por no darme la espalda.
+
+11. Alejandro
+Archivo: despedida_familia_011_alejandro.mp3
+Vámonos, hijo. Hay una vida esperándonos fuera de aquí.
+
+12. Moisés
+Archivo: despedida_familia_012_moises.mp3
+Juntos. Desde cero.
+

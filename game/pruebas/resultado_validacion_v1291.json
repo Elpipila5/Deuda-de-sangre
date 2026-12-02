@@ -1,0 +1,58 @@
+{
+  "version": "1.29.1",
+  "motor": "Godot 4.7.2",
+  "comprobaciones": 382,
+  "fallos": [],
+  "resultados": [
+    {
+      "informe": "pruebas/resultado_presencia_mariana.json",
+      "comprobaciones": 39,
+      "fallos": []
+    },
+    {
+      "informe": "pruebas/resultado_redencion.json",
+      "comprobaciones": 67,
+      "fallos": []
+    },
+    {
+      "informe": "pruebas/resultado_acto_tres.json",
+      "comprobaciones": 79,
+      "fallos": []
+    },
+    {
+      "informe": "pruebas/resultado_progresion_partidas.json",
+      "comprobaciones": 160,
+      "fallos": []
+    },
+    {
+      "informe": "pruebas/resultado_fiesta_sigilo_y_poses.json",
+      "comprobaciones": 37,
+      "fallos": []
+    }
+  ],
+  "causa_reproducida": {
+    "antes_de_la_llamada": "oculta en V1.29",
+    "entre_misiones": "oculta en V1.29",
+    "despues_de_la_decision": "oculta en V1.29"
+  },
+  "correcciones": [
+    "Presencia independiente de la disponibilidad de la misión",
+    "Modelo original de la fiesta: characters/fiesta/mariana.glb",
+    "Casa localizable desde el diario y el mapa",
+    "Recuperación de indicadores de llamada y confesión en guardados antiguos",
+    "Explicación de requisitos pendientes sin adelantar la llamada",
+    "Continuación real desde una partida cargada hasta la reunión y sus 16 enemigos"
+  ],
+  "revision_visual": {
+    "capturas": 5,
+    "resolucion": "1280x720",
+    "renderizado": "OpenGL Compatibility, llvmpipe"
+  },
+  "conservados": [
+    "Cinco espacios y progreso anterior",
+    "Tres días previos a la llamada",
+    "Requisitos y pago único de La última carga",
+    "Inmovilidad y ragdoll de la fiesta",
+    "Modelos, texturas, audio y project.godot originales"
+  ]
+}

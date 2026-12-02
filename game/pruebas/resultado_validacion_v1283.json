@@ -1,0 +1,44 @@
+{
+  "version": "1.28.3",
+  "motor": "Godot 4.7.2",
+  "comprobaciones": 372,
+  "fallos": [],
+  "resultados": [
+    {
+      "informe": "pruebas/resultado_introduccion.json",
+      "comprobaciones": 47,
+      "fallos": []
+    },
+    {
+      "informe": "pruebas/resultado_acto_tres.json",
+      "comprobaciones": 78,
+      "fallos": []
+    },
+    {
+      "informe": "pruebas/resultado_menu_partidas.json",
+      "comprobaciones": 11,
+      "fallos": []
+    },
+    {
+      "informe": "pruebas/resultado_fiesta_sigilo_y_poses.json",
+      "comprobaciones": 37,
+      "fallos": []
+    },
+    {
+      "informe": "pruebas/resultado_progresion_partidas.json",
+      "comprobaciones": 160,
+      "fallos": []
+    },
+    {
+      "informe": "pruebas/resultado_referencias_vehiculos.json",
+      "comprobaciones": 39,
+      "fallos": []
+    }
+  ],
+  "revision_visual": {
+    "capturas": 12,
+    "resolucion": "1280x720",
+    "renderizado": "OpenGL Compatibility, llvmpipe",
+    "recorrido": "vista aérea, barrio, ocho escenas, contraplanos familiares y llegada jugable a la plaza"
+  }
+}

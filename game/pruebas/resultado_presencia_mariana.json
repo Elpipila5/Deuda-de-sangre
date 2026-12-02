@@ -1,0 +1,10 @@
+{
+	"comprobaciones": 39,
+	"fallos": [],
+	"guardados": "carga, migración de flags y espacios independientes",
+	"llamada": "flujo real después de 72 horas, sin adelantarla",
+	"modelo": "res://characters/fiesta/mariana.glb",
+	"motor": "4.7.2-stable (official)",
+	"regresion": "Mariana oculta antes de la llamada, entre misiones y después de la decisión",
+	"version": "1.29.1"
+}

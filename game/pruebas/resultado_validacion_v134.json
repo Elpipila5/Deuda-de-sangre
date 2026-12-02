@@ -1,0 +1,39 @@
+{
+  "version": "V1.34",
+  "edicion": "normal",
+  "motor": "Godot 4.7.2-stable (official)",
+  "comprobaciones": 110,
+  "fallos": [],
+  "suites": {
+    "borrado_partidas": {
+      "informe": "pruebas/resultado_borrado_partidas.json",
+      "comprobaciones": 15,
+      "fallos": []
+    },
+    "menu_partidas": {
+      "informe": "pruebas/resultado_menu_partidas.json",
+      "comprobaciones": 11,
+      "fallos": []
+    },
+    "voces_introduccion": {
+      "informe": "pruebas/resultado_voces_introduccion.json",
+      "comprobaciones": 84,
+      "fallos": []
+    }
+  },
+  "contenido": {
+    "voces": 41,
+    "espacios": 5,
+    "borrado": "Confirmación por espacio; elimina principal, recuperación y temporal e impide recuperar una partida eliminada desde un archivo antiguo",
+    "progresion": "Se conservan los requisitos y desbloqueos de V1.33",
+    "menu_especial_de_misiones_incluido": false
+  },
+  "conservacion": {
+    "main_gd_identico": true,
+    "sistema_misiones_identico": true,
+    "controles_identicos": true,
+    "project_godot_identico": true,
+    "modelos_texturas_musica_y_audio_identicos": true
+  },
+  "limites": "Pruebas automatizadas en Linux con audio Dummy; sin sesión manual en Windows ni mando físico"
+}

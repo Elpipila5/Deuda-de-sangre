@@ -1,0 +1,26 @@
+[
+  {
+    "adjunto": "AUD-20260926-WA0015.mp3",
+    "recurso": "music/radio_wa0015.mp3",
+    "bytes": 4290575,
+    "sha256": "ff06d57980166ca427bfb924d15263e142e77a88cf07d5447eaac57c11b39e6e"
+  },
+  {
+    "adjunto": "AUD-20260926-WA0012.mp3",
+    "recurso": "music/radio_wa0012.mp3",
+    "bytes": 4333207,
+    "sha256": "641e6a32509b854f58c17d61b6f2a564dd23dc1706116964c71bf6a566ae7daf"
+  },
+  {
+    "adjunto": "AUD-20260926-WA0013.mp3",
+    "recurso": "music/radio_wa0013.mp3",
+    "bytes": 4220985,
+    "sha256": "71c0f40384a808e4e0149c501c5715754b4107acbd6cf0f7e1c1ab1ca3d1cccf"
+  },
+  {
+    "adjunto": "barrio_royalty.mp3",
+    "recurso": "music/radio_barrio_royalty.mp3",
+    "bytes": 3834791,
+    "sha256": "0897807cac2f3f890918ecb5dca3e5c0f46bc9cada1b43f2adabee58545d6822"
+  }
+]

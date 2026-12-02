@@ -1,0 +1,29 @@
+{
+  "version_juego": "14.17",
+  "comprobaciones": 294,
+  "fallos": [],
+  "grupos": {
+    "fiesta": {
+      "comprobaciones": 60,
+      "fallos": []
+    },
+    "modelos_y_cuchillo": {
+      "comprobaciones": 23,
+      "fallos": []
+    },
+    "encargos_repetibles": {
+      "comprobaciones": 102,
+      "fallos": []
+    },
+    "armas_radio": {
+      "comprobaciones": 93,
+      "fallos": []
+    },
+    "conduccion_camara": {
+      "comprobaciones": 16,
+      "fallos": []
+    }
+  },
+  "metodo": "Godot 4.7.2 sin renderizador; interacciones reales desde El Carnicero, cinemáticas, guardados, repetición sin doble pago, piel importada, arma enviada y eventos de entrada Xbox. Modelos revisados con renderizados de Blender.",
+  "limite": "No es una medición de FPS en Windows ni una prueba con mando físico."
+}

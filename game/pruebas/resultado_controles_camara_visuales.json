@@ -1,0 +1,213 @@
+{
+  "motor": "Godot 4.7.2",
+  "modo": "headless",
+  "comprobaciones": 850,
+  "suites": {
+    "optimizacion": {
+      "agrupacion": {
+        "batches": 582,
+        "boxes": 2123,
+        "build_ms": 39.771,
+        "shapes": 687,
+        "static_bodies": 687
+      },
+      "comprobaciones": 28,
+      "fallos": []
+    },
+    "clima": {
+      "comprobaciones": 77,
+      "distribucion": {
+        "0": 30073,
+        "2": 24878,
+        "3": 25059,
+        "4": 19990
+      },
+      "fallos": []
+    },
+    "poblacion_audio": {
+      "comprobaciones": 61,
+      "fallos": [],
+      "final": {
+        "car_active": 0,
+        "car_saved": 57,
+        "loaded_total": 301,
+        "npc_active": 0,
+        "npc_saved": 138,
+        "unloaded_total": 496
+      },
+      "inicial": {
+        "car_active": 32,
+        "car_saved": 25,
+        "loaded_total": 0,
+        "npc_active": 58,
+        "npc_saved": 78,
+        "unloaded_total": 103
+      }
+    },
+    "armas_radio": {
+      "comprobaciones": 93,
+      "fallos": []
+    },
+    "mando": {
+      "comprobaciones": 83,
+      "fallos": []
+    },
+    "nuevos_encargos": {
+      "comprobaciones": 102,
+      "fallos": [],
+      "recintos": {
+        "carnicero": {
+          "0": true,
+          "1": true,
+          "2": true
+        },
+        "llaves": {
+          "0": true,
+          "1": true,
+          "2": true
+        }
+      }
+    },
+    "revision_misiones": {
+      "comprobaciones": 64,
+      "decorados": {
+        "carnicero": {
+          "grupos": 28,
+          "piezas": 278
+        },
+        "llaves": {
+          "grupos": 24,
+          "piezas": 187
+        },
+        "zen": {
+          "grupos": 36,
+          "piezas": 351
+        }
+      },
+      "fallos": []
+    },
+    "suministros": {
+      "comprobaciones": 87,
+      "expendedoras": 33,
+      "fallos": [],
+      "frentes_accesibles": 33,
+      "pickups": {
+        "ammo": 8,
+        "armor": 6,
+        "health": 0
+      },
+      "reservas": [
+        160,
+        120,
+        200,
+        240,
+        240,
+        96,
+        60,
+        20
+      ]
+    },
+    "cuerpos_vehiculos": {
+      "comprobaciones": 115,
+      "fallos": [],
+      "motor": "4.7.2-stable (official)",
+      "ragdolls": [
+        {
+          "altura_pelvis": 120.127502441406,
+          "error_rotacion": 0.0,
+          "extension": 1.75596928596497,
+          "huesos_intactos": true,
+          "impacto": 90.0,
+          "modelo": "npc men.glb"
+        },
+        {
+          "altura_pelvis": 120.128944396973,
+          "error_rotacion": 0.0,
+          "extension": 1.80770111083984,
+          "huesos_intactos": true,
+          "impacto": 1000.0,
+          "modelo": "npc men.glb"
+        },
+        {
+          "altura_pelvis": 120.127029418945,
+          "error_rotacion": 0.000690533954184502,
+          "extension": 1.48621714115143,
+          "huesos_intactos": true,
+          "impacto": 90.0,
+          "modelo": "nuevos/civil_mujer.glb"
+        },
+        {
+          "altura_pelvis": 120.127754211426,
+          "error_rotacion": 0.0,
+          "extension": 1.37673711776733,
+          "huesos_intactos": true,
+          "impacto": 1000.0,
+          "modelo": "nuevos/civil_mujer.glb"
+        },
+        {
+          "altura_pelvis": 120.129264831543,
+          "error_rotacion": 0.000690533954184502,
+          "extension": 1.8046669960022,
+          "huesos_intactos": true,
+          "impacto": 90.0,
+          "modelo": "npc gangsta woman.glb"
+        },
+        {
+          "altura_pelvis": 120.130477905273,
+          "error_rotacion": 0.000690533954184502,
+          "extension": 1.85825777053833,
+          "huesos_intactos": true,
+          "impacto": 1000.0,
+          "modelo": "npc gangsta woman.glb"
+        },
+        {
+          "altura_pelvis": 120.130363464355,
+          "error_rotacion": 0.0009765625,
+          "extension": 1.57800948619843,
+          "huesos_intactos": true,
+          "impacto": 90.0,
+          "modelo": "nuevos/rival_hombre.glb"
+        },
+        {
+          "altura_pelvis": 120.126983642578,
+          "error_rotacion": 0.000690533954184502,
+          "extension": 1.62400960922241,
+          "huesos_intactos": true,
+          "impacto": 1000.0,
+          "modelo": "nuevos/rival_hombre.glb"
+        }
+      ]
+    },
+    "conduccion_camara": {
+      "bucle": "fisica real con eventos Xbox",
+      "comprobaciones": 16,
+      "fallos": [],
+      "motor": "4.7.2-stable (official)"
+    },
+    "entrega_pistas": {
+      "combinaciones": 12,
+      "comprobaciones": 98,
+      "fallos": []
+    },
+    "efectos_visuales": {
+      "capacidad_efectos": 8,
+      "comprobaciones": 14,
+      "fallos": [],
+      "limite": "prueba funcional sin renderizador GPU",
+      "particulas_baja": 34,
+      "particulas_ultra": 82
+    },
+    "shaders": {
+      "comprobaciones": 12,
+      "fallos": [],
+      "validador": "compilador nativo Godot; sin imagen GPU"
+    }
+  },
+  "causas_corregidas": [
+    "El bloqueo de entrada esperaba liberar botones compartidos con conducción y vuelo.",
+    "El seguimiento de la cámara se detenía durante ese bloqueo.",
+    "La entrega del candidato correcto sólo se comprobaba desde dentro del auto."
+  ],
+  "limites_verificacion": "Eventos Xbox simulados con bucle de física real y compilación nativa de shaders. Sin partida visual en Windows, mando físico ni FPS de renderizado medidos.",
+  "recursos_visuales": "Materiales procedurales y partículas compartidas; no se descargaron texturas externas."
+}

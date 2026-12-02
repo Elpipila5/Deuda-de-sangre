@@ -1,0 +1,25 @@
+CLIMA DINAMICO - AJUSTE SOBRE DEUDA DE SANGRE 14
+
+Opciones > Juego > Clima > Dinamico (clima + dia/noche).
+
+- El reloj avanza durante el juego: amanecer, dia, atardecer, noche y vuelta a amanecer.
+  Un ciclo de 24 horas dura 12 minutos reales de juego. En pausa, diario y cinematicas se detiene.
+- La nubosidad y las precipitaciones no dependen de la hora: nublado, lluvia y nieve funcionan de dia y noche.
+- El sorteo inicial y los posteriores usan la misma distribucion: despejado 30%, nublado 25%, lluvia 25%, nieve 20%.
+  Se sortea cada 90-200 segundos de simulacion y se permite repetir el clima actual. El 20% es una probabilidad por
+  sorteo; no garantiza una nevada cada cinco cambios ni exactamente el 20% del tiempo de una partida corta.
+- El atardecer sucede de forma natural por la hora; el modo dinamico ya no lo selecciona como un clima que cambia el reloj.
+- De noche, el HUD llama Despejado al clima sin precipitaciones en lugar de Soleado.
+- En modo dinamico, el control del ciclo dia/noche aparece marcado automaticamente. En los climas fijos sigue siendo opcional.
+  La opcion manual Atardecer conserva su hora fija y la opcion Nevado permite elegir nieve directamente.
+- Se conservan las zonas bajo techo, el terreno, las carreteras, los materiales mojados, la musica, los modelos y las misiones de la v14.
+
+Parametros: main.gd, DAY_LENGTH_SECONDS y DYNAMIC_WEATHER_WEIGHTS.
+Comprobacion automatica: godot --headless --path . --script res://pruebas/verificar_clima.gd
+
+VERIFICACION DE ESTA ENTREGA
+Godot 4.6.3, sin ventana: 77 comprobaciones del clima correctas, incluyendo todas las condiciones de dia y noche,
+medianoche, pausas, opciones, materiales mojados y zonas techadas. En 100000 sorteos con semilla fija hubo 19990
+resultados de nieve (19.99%). Tambien pasaron las 49 comprobaciones de regresion de misiones, radio, diario y armeria.
+No se realizo una partida manual ni una comprobacion visual en Windows.
+El error previo !is_inside_tree() al alinear modelos de NPC se corrigio en la optimizacion posterior; ver LEEME_OPTIMIZACION.txt.

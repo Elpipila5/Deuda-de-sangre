@@ -1,0 +1,6 @@
+{
+  "comprobaciones": 22,
+  "fallos": [],
+  "motor": "4.7.2-stable (official)",
+  "alcance": "Métodos reales de daño y muerte del jugador, con dependencias mínimas; prioridad del chaleco, sobrantes, tiros sucesivos, vehículos e invulnerabilidad."
+}

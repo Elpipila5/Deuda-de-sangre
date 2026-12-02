@@ -1,0 +1,80 @@
+{
+	"barriles_encadenados": 36,
+	"carreras_repetidas": 24,
+	"comprobaciones": 28,
+	"encargos_conjuntos_recreados": 8,
+	"enemigos_procesados": 128,
+	"fallos": [],
+	"limites": {
+		"escombros": 96,
+		"explosiones_por_cuadro": 4,
+		"mallas_ragdoll": 16,
+		"modelos": 16,
+		"sonidos": 32,
+		"texturas": 24,
+		"trazadoras": 72
+	},
+	"motor": "4.7.2-stable (official)",
+	"muestras": [
+		{
+			"cache_personajes": 8,
+			"cache_ragdoll": 0,
+			"cache_texturas": 1,
+			"continuacion": "",
+			"etapa": "inicio",
+			"explosiones_pendientes": 0,
+			"fecha": "2026-12-02T14:50:01",
+			"memoria_estatica_bytes": 259772437,
+			"mision": "",
+			"nodos": 9727,
+			"npc": 22,
+			"objetos": 17490,
+			"vehiculos": 17
+		},
+		{
+			"cache_personajes": 8,
+			"cache_ragdoll": 1,
+			"cache_texturas": 24,
+			"continuacion": "",
+			"etapa": "calentamiento",
+			"explosiones_pendientes": 0,
+			"fecha": "2026-12-02T14:50:02",
+			"memoria_estatica_bytes": 263328847,
+			"mision": "",
+			"nodos": 9753,
+			"npc": 22,
+			"objetos": 17852,
+			"vehiculos": 17
+		},
+		{
+			"cache_personajes": 8,
+			"cache_ragdoll": 1,
+			"cache_texturas": 24,
+			"continuacion": "",
+			"etapa": "sesion_repetida",
+			"explosiones_pendientes": 0,
+			"fecha": "2026-12-02T14:50:02",
+			"memoria_estatica_bytes": 263406919,
+			"mision": "",
+			"nodos": 9753,
+			"npc": 22,
+			"objetos": 17948,
+			"vehiculos": 17
+		},
+		{
+			"cache_personajes": 8,
+			"cache_ragdoll": 1,
+			"cache_texturas": 24,
+			"continuacion": "",
+			"etapa": "combate_intenso",
+			"explosiones_pendientes": 0,
+			"fecha": "2026-12-02T14:50:02",
+			"memoria_estatica_bytes": 266519663,
+			"mision": "",
+			"nodos": 10113,
+			"npc": 22,
+			"objetos": 19173,
+			"vehiculos": 17
+		}
+	]
+}

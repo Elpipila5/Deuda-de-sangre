@@ -1,0 +1,96 @@
+{
+  "version": "V1.31",
+  "motor": "Godot 4.7.2-stable (official)",
+  "comprobaciones": 609,
+  "fallos": [],
+  "informes_ejecutados_en_esta_version": {
+    "redencion": {
+      "comprobaciones": 69,
+      "fallos": [],
+      "informe": "resultado_redencion.json"
+    },
+    "desenlace": {
+      "comprobaciones": 62,
+      "fallos": [],
+      "informe": "resultado_desenlace.json"
+    },
+    "cita_y_final_v131": {
+      "comprobaciones": 49,
+      "fallos": [],
+      "informe": "resultado_cita_y_final_v131.json"
+    },
+    "presencia_mariana": {
+      "comprobaciones": 39,
+      "fallos": [],
+      "informe": "resultado_presencia_mariana.json"
+    },
+    "acto_tres": {
+      "comprobaciones": 79,
+      "fallos": [],
+      "informe": "resultado_acto_tres.json"
+    },
+    "fiesta_sigilo_y_poses": {
+      "comprobaciones": 37,
+      "fallos": [],
+      "informe": "resultado_fiesta_sigilo_y_poses.json"
+    },
+    "estabilidad_sesion": {
+      "comprobaciones": 28,
+      "fallos": [],
+      "informe": "resultado_estabilidad_sesion.json"
+    },
+    "referencias_vehiculos": {
+      "comprobaciones": 39,
+      "fallos": [],
+      "informe": "resultado_referencias_vehiculos.json"
+    },
+    "introduccion": {
+      "comprobaciones": 47,
+      "fallos": [],
+      "informe": "resultado_introduccion.json"
+    },
+    "progresion_partidas": {
+      "comprobaciones": 160,
+      "fallos": [],
+      "informe": "resultado_progresion_partidas.json"
+    }
+  },
+  "compilacion_editor": "importacion y registro completados sin errores de GDScript",
+  "recursos_originales_identicos": 436,
+  "project_godot_identico": true,
+  "musica_del_final": {
+    "archivo": "music/menu_theme.ogg",
+    "identico_a_la_apertura": true,
+    "sha256": "37ce51d0e4f2b386056a11fa4f56bf2c8ea96a2d0acad995c3dcabcab573ecad"
+  },
+  "revision_visual": {
+    "renderizador": "OpenGL 4.5, Mesa llvmpipe, 1280x720",
+    "capturas_revisadas": [
+      "01_auto_y_pasajera.png",
+      "02_cita_conducir.png",
+      "03_charla_en_puesto.png",
+      "04_regreso_jugable.png",
+      "05_llaves_ultimas_palabras.png",
+      "06_carnicero_ultimas_palabras.png",
+      "07_tornillo_ultimas_palabras.png",
+      "08_familia_natalia.png",
+      "09_familia_alejandro.png",
+      "10_despedida_familiar.png",
+      "11_salida_de_la_ciudad.png",
+      "12_tarjeta_final.png"
+    ],
+    "resultado": "auto, objetivos, dialogos, tres ultimas palabras, familia, salida y tarjeta final revisados"
+  },
+  "avisos_del_motor": {
+    "tipo": "Parameter material is null al retirar actores durante transiciones",
+    "ocurrencias": {
+      "qa_desenlace.log": 9,
+      "qa_presencia_mariana.log": 1,
+      "qa_acto_tres.log": 6,
+      "qa_cita_final.log": 2
+    },
+    "recaptura_opengl_ocurrencias": 8,
+    "contexto": "Mensajes de material en el renderizador Dummy y en una recaptura OpenGL acelerada. Sin error de script ni cierre; las capturas se completaron. Se conservan como observacion pendiente del motor."
+  },
+  "limites_de_validacion": "Pruebas automatizadas y renderizado por software en Linux. No mide rendimiento de GPU ni sustituye una sesion larga en Windows con mando fisico."
+}

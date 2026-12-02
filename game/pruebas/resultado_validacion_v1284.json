@@ -1,0 +1,67 @@
+{
+  "version": "1.28.4",
+  "motor": "Godot 4.7.2",
+  "comprobaciones": 573,
+  "fallos": [],
+  "resultados": [
+    {
+      "informe": "pruebas/resultado_limpieza.json",
+      "comprobaciones": 47,
+      "fallos": []
+    },
+    {
+      "informe": "pruebas/resultado_fiesta.json",
+      "comprobaciones": 66,
+      "fallos": []
+    },
+    {
+      "informe": "pruebas/resultado_poblacion_audio.json",
+      "comprobaciones": 61,
+      "fallos": []
+    },
+    {
+      "informe": "pruebas/resultado_acto_tres.json",
+      "comprobaciones": 78,
+      "fallos": []
+    },
+    {
+      "informe": "pruebas/resultado_fiesta_sigilo_y_poses.json",
+      "comprobaciones": 37,
+      "fallos": []
+    },
+    {
+      "informe": "pruebas/resultado_introduccion.json",
+      "comprobaciones": 47,
+      "fallos": []
+    },
+    {
+      "informe": "pruebas/resultado_progresion_partidas.json",
+      "comprobaciones": 160,
+      "fallos": []
+    },
+    {
+      "informe": "pruebas/resultado_referencias_vehiculos.json",
+      "comprobaciones": 39,
+      "fallos": []
+    },
+    {
+      "informe": "pruebas/resultado_guia_misiones.json",
+      "comprobaciones": 38,
+      "fallos": []
+    }
+  ],
+  "rotulos_de_actos_en_interfaz": [],
+  "tiempos_segundos": {
+    "vehiculos": 60,
+    "dinero": 20
+  },
+  "revision_visual": {
+    "capturas": 4,
+    "resolucion": "1280x720",
+    "renderizado": "OpenGL Compatibility, llvmpipe"
+  },
+  "contenido_guion": [
+    "Conversación con Armando antes de la fiesta",
+    "Intercambio completo del apodo Moisex"
+  ]
+}

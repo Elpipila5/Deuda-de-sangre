@@ -1,0 +1,59 @@
+DDS V1.27  (sobre Deuda de Sangre 19)
+=========================================
+ARMAS NUEVAS (guns/*.glb, modelos 3D con textura, escala real)
+  AK-47 .......... fusil, auto, 30 balas      ($4800)
+  Beretta APX A1 . pistola, 17 balas          ($1200)
+  Beretta PMX .... subfusil, auto, 30 balas   ($3200)
+  Beretta BRX1 ... rifle de cerrojo lineal, 5 balas, apunta sin mira de francotirador ($6800)
+  RPG-7 .......... REEMPLAZA al lanzacohetes anterior ($9000, mismo slot 8)
+- Todas están en la Armería (la lista se compactó para que quepan las 12 armas + chaleco).
+- Animaciones: recarga propia por arma (cargador, cerrojo/corredera, granada del RPG que
+  desaparece al disparar y se vuelve a meter con la mano izquierda), retroceso, casquillos, fogonazo.
+- Teclas 1-9 eligen las primeras 9 armas; el resto con la rueda de armas o la rueda del ratón.
+RPG / MIRA
+- Al apuntar (clic derecho) la mira es UN CUADRADO. Al fijar un vehículo, el cuadrado se cierra
+  sobre él y se pone verde; el cohete lo persigue (anticipa su movimiento, giro más rápido).
+- El proyectil es la granada PG-7 del modelo.
+SANGRE (blood_fx.gd)
+- Charcos de forma irregular que se expanden, salpicaduras de gotas alargadas al impactar
+  y manchas en suelo y paredes. Sin discos perfectos.
+VEHÍCULOS
+- Antes la caja de colisión quedaba 0.2 m bajo las ruedas: los coches estaban hundidos en el suelo.
+  Ahora las ruedas apoyan sobre el suelo (camión también).
+- Cámara de conducción centrada en el vehículo y ligeramente inclinada hacia abajo.
+NOTA: no pude abrir Godot en mi entorno; al abrir el proyecto la primera vez Godot importa los
+.glb nuevos (tarda un poco). Si algún arma se ve mal posicionada, ajusta "hand", "hand2",
+"sight" y "muzzle" en player.gd (WEAPONS).
+Pruebas automáticas: verificar_suministros.gd se ajustó a 12 armas.
+PEATONES: tope de 34 vivos a la vez, carga a 110 m, por defecto 60 (antes 100). El resto se guarda y reaparece al acercarte.
+PASOS (audio/pasos/*.wav, recortados de tus grabaciones): concreto en calles, césped en el parque,
+grava en los senderos del parque y fuera de la ciudad, agua en el estanque (y a veces con lluvia fuerte),
+nieve cuando nieva. Cada paso elige una toma al azar con tono ligeramente distinto.
+INSPECCIÓN: con un arma en mano pulsa F (sin nada cercano con lo que interactuar) para verla por ambos
+lados y por arriba. Se cancela al apuntar, disparar o recargar.
+V1.24: inspección con F más suave: el arma se aleja de la cámara y gira menos, para que brazos y manos no tapen la pantalla.
+
+V1.25 - TANQUE JUGABLE
+- Hay UN solo tanque T-62 jugable, escondido en la colonia Los Pinos (noreste): entra por la calle de la
+  colonia, pasa entre las dos últimas casas del lado sur y busca detrás, bajo una red de camuflaje entre pinos.
+- F para subir/bajar. W/S avanzan/retroceden, A/D giran el casco, el ratón gira la torreta (cámara libre),
+  clic izquierdo dispara el cañón (recarga 2.6 s), Espacio frena. Aplasta coches y peatones.
+- Es inmune a sus propios obuses; los disparos normales le hacen poco daño. Subirte te da 0.5 de búsqueda.
+- Si lo destruyen reaparece en su escondite a los ~2.5 min (cuando estés a más de 70 m).
+- No cuenta como tanque enemigo (los del ejército con 5 estrellas siguen igual).
+
+V1.26 - TANQUE MEJORADO
+- Mando: RT avanzar, LT retroceder (analógicos), stick izq. girar, stick der. torreta, RB disparar,
+  LB apuntar: el cuadrado fija vehículos y el obús los persigue (teledirigido, como el RPG).
+  Teclado: W/S/A/D, ratón, clic izq. disparar, clic der. apuntar y fijar, Espacio freno.
+- Animación: cabeceo al acelerar/frenar, balanceo al girar, se inclina con el terreno, vibración de orugas,
+  retroceso del cañón y polvo de las orugas.
+- El escondite (losa de concreto, red de camuflaje, postes y pinos) ahora tiene colisión.
+DONDE VA CADA SCRIPT: player_tank.gd (nuevo) en la raíz del proyecto junto a tank.gd; el resto reemplaza
+a los del mismo nombre en la raíz: player.gd, hud.gd, main.gd, rocket_targeting.gd, world_extra.gd.
+
+V1.27 - ORUGAS Y TERRENO
+- Orugas animadas: una cinta con eslabones recorre cada oruga; cada lado gira a su velocidad
+  (al girar en el sitio una avanza y la otra retrocede). Se detiene cuando el tanque se detiene.
+- Tanque parejo al terreno: 4 rayos bajo las orugas calculan cabeceo, balanceo y altura, así el casco
+  se apoya en pendientes y bordillos sin hundirse ni flotar.

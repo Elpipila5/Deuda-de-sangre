@@ -1,0 +1,77 @@
+DEUDA DE SANGRE — SUMINISTROS, EXPENDEDORAS Y CAMIÓN DE ZEN
+
+CONTENIDO
+Se integraron los modelos proporcionados de chaleco, caja de municiones, dinero, botiquín y camión.
+Los suministros del mapa ya usan esos modelos, en lugar de cubos de color. No hay cubos de vida:
+el botiquín se muestra dentro de las expendedoras. La interfaz añade iconos y valores de vida/escudo,
+y muestra la reserva actual y su máximo debajo de la munición.
+El tanque del ejército usa el nuevo modelo T-62 aportado. Conserva sus 600 de salud, resistencia a balas, torreta, disparos y recompensa.
+
+RESERVAS MÁXIMAS (SIN CONTAR EL CARGADOR)
+Pistola Coonan: 160 balas.
+Revólver Python: 120 balas.
+Uzi: 200 balas.
+MP5: 240 balas.
+MP5X: 240 balas.
+Escopeta: 96 cartuchos.
+Francotirador: 60 balas.
+Lanzacohetes: 20 cohetes.
+No se cambiaron las capacidades de los cargadores. Compras, recogidas, reaparición y carga de partida
+respetan estos máximos. Las reservas antiguas que excedan el máximo se ajustan al nuevo límite.
+Las cajas reponen munición sólo de las armas compradas. Si no recibes balas, la caja no desaparece.
+
+ARMERÍA
+Se mantienen sus armas y se añadió una opción de chaleco con vista previa del modelo.
+Chaleco completo (hasta 100 puntos de escudo): $80.
+Munición por paquete:
+- Pistola: 24 por $25.
+- Revólver: 18 por $35.
+- Uzi: 96 por $45.
+- MP5: 90 por $50.
+- MP5X: 90 por $55.
+- Escopeta: 18 por $45.
+- Francotirador: 15 por $60.
+- Lanzacohetes: 4 por $120.
+Si falta menos que un paquete, se cobran sólo las balas recibidas, proporcionalmente y redondeando
+al peso siguiente. Una reserva llena no cobra. Un chaleco completo tampoco cobra otro chaleco.
+Los precios de las armas se conservaron. Comprar protección no modifica los espacios de armas.
+Selecciona con ratón, flechas, cruceta o stick. Enter / A compra; R / X compra balas; Esc / B cierra.
+
+EXPENDEDORAS Y VIDA
+Hay 33 máquinas: 28 en las banquetas de la ciudad, cuatro en accesos del parque y una junto a la armería.
+El minimapa muestra una cruz verde cuando hay una cerca. Acércate al frente y pulsa F / Y.
+Bebida: $15, recupera hasta 50 de vida. Nunca supera 100. Puedes comprar otra después de medio segundo.
+Si estás a vida completa o no tienes dinero, no se cobra nada. No se puede comprar desde un coche,
+a distancia, a través de paredes, desde atrás de la máquina ni durante otra interfaz o cinemática.
+No hay límite de existencias para evitar tener que recorrer toda la ciudad buscando vida.
+
+SUMINISTROS GRATUITOS
+Se redujo el total inicial a seis chalecos y ocho cajas de municiones, contando casas y campamentos.
+Se conservan algunos en el parque y en lugares importantes; el resto se compra en la armería.
+Los suministros gratuitos conservan su reaparición. El dinero de peatones mantiene
+su valor original; las recompensas de misiones aumentaron (ver LEEME_CUERPOS_VEHICULOS.txt); sólo cambia el aspecto del dinero que aparece en el suelo.
+
+ZEN: ÚLTIMA SALIDA
+La SUV se reemplazó por el MilitaryTruck aportado, ensamblado con su carrocería, capota y seis ruedas.
+Cuatro cajas de droga van sobre una tarima apoyada en el piso del cajón del camión. Hay seis guardias y 3:30 desde que termina la conversación.
+Despeja el almacén, sube al camión y estaciónalo en el cajón pintado de la calle frente al acceso norte
+del parque. Detente, baja y camina hasta el contacto para entregar con E / RB. Se conservan las alertas, el reloj, la radio por vehículo y el pago ahora es de $3500.
+El camión es más robusto (180 de salud) y algo más lento; sus ruedas y faros siguen la conducción.
+Las partidas de la versión SUV siguen cargando: la clave guardada del vehículo se conserva y ahora
+restaura el camión, su posición, salud, radio y el plazo que quedaba.
+
+RECURSOS Y RENDIMIENTO
+Los modelos nuevos están en assets/suministros/. Se conservaron sus licencias y se añadieron los
+créditos en CREDITOS_MODELOS_SUMINISTROS.txt. No se eliminaron los recursos anteriores del juego.
+Sus texturas se prepararon con un máximo de 1024 píxeles para evitar cargar archivos de 4K en objetos
+pequeños. Las mallas y texturas se comparten entre instancias. La geometría estática de las máquinas
+se agrupa y las bebidas usan dos MultiMesh; las máquinas no ejecutan lógica individual por cuadro.
+El tanque usa dos mallas detalladas con materiales de daño propios para cada tanque.
+
+VERIFICACIÓN
+850 comprobaciones automáticas correctas en Godot 4.7.2 sin ventana en la revisión conjunta actual,
+incluyendo las 87 de suministros. Ver pruebas/resultado_controles_camara_visuales.json y pruebas/verificar_suministros.gd.
+Se comprobaron compras, cobros, límites, partidas antiguas, modelos compartidos, acceso a las 33
+máquinas, conducción y ruedas del camión, guardado y comportamiento del tanque, además de las
+misiones, clima, población, armas, radio, optimización y controles anteriores.
+Se revisaron vistas previas 3D de los modelos. No se midieron FPS ni se probó visualmente la partida en Windows.

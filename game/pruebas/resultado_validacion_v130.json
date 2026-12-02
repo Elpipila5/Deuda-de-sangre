@@ -1,0 +1,100 @@
+{
+  "version": "V1.30",
+  "motor": "Godot 4.7.2-stable (official)",
+  "comprobaciones": 700,
+  "fallos": [],
+  "informes_ejecutados_en_esta_version": {
+    "desenlace": {
+      "comprobaciones": 51,
+      "fallos": [],
+      "informe": "resultado_desenlace.json"
+    },
+    "estabilidad_sesion": {
+      "comprobaciones": 28,
+      "fallos": [],
+      "informe": "resultado_estabilidad_sesion.json"
+    },
+    "redencion": {
+      "comprobaciones": 67,
+      "fallos": [],
+      "informe": "resultado_redencion.json"
+    },
+    "presencia_mariana": {
+      "comprobaciones": 39,
+      "fallos": [],
+      "informe": "resultado_presencia_mariana.json"
+    },
+    "acto_tres": {
+      "comprobaciones": 79,
+      "fallos": [],
+      "informe": "resultado_acto_tres.json"
+    },
+    "progresion_partidas": {
+      "comprobaciones": 160,
+      "fallos": [],
+      "informe": "resultado_progresion_partidas.json"
+    },
+    "fiesta_sigilo_y_poses": {
+      "comprobaciones": 37,
+      "fallos": [],
+      "informe": "resultado_fiesta_sigilo_y_poses.json"
+    },
+    "introduccion": {
+      "comprobaciones": 47,
+      "fallos": [],
+      "informe": "resultado_introduccion.json"
+    },
+    "limpieza": {
+      "comprobaciones": 47,
+      "fallos": [],
+      "informe": "resultado_limpieza.json"
+    },
+    "referencias_vehiculos": {
+      "comprobaciones": 39,
+      "fallos": [],
+      "informe": "resultado_referencias_vehiculos.json"
+    },
+    "poblacion_audio": {
+      "comprobaciones": 61,
+      "fallos": [],
+      "informe": "resultado_poblacion_audio.json"
+    },
+    "combate_reticula": {
+      "comprobaciones": 31,
+      "fallos": [],
+      "informe": "resultado_combate_reticula.json"
+    },
+    "presupuesto_explosiones": {
+      "comprobaciones": 14,
+      "fallos": [],
+      "informe": "resultado_presupuesto_explosiones.json"
+    }
+  },
+  "compilacion_editor": "importacion y registro completados sin errores de GDScript",
+  "recursos_originales_identicos": 436,
+  "project_godot_identico": true,
+  "revision_visual": {
+    "renderizador": "OpenGL 4.5, Mesa llvmpipe, 1280x720",
+    "capturas_revisadas": [
+      "01_zen_se_va.png",
+      "02_llaves_traicion.png",
+      "03_carnicero_amenaza.png",
+      "04_tornillo_ak47.png",
+      "05_arena_entrada.png",
+      "06_maquina_vida.png",
+      "07_tornillo_arma_en_mano.png",
+      "08_cierre_con_zen_mariana.png"
+    ],
+    "resultado": "camaras, pose fija, arma y zonas de recuperacion revisadas"
+  },
+  "avisos_del_motor": {
+    "tipo": "Parameter material is null al retirar actores con el renderizador Dummy",
+    "ocurrencias": {
+      "qa_desenlace.log": 3,
+      "qa_presencia_mariana.log": 1,
+      "qa_acto_tres.log": 6
+    },
+    "contexto": "Aviso de Godot ya observado en la base; sin error de script ni cierre. No aparecio en las ocho capturas OpenGL de esta revision."
+  },
+  "limites_de_validacion": "Repeticiones aceleradas y renderizado por software en Linux. No es una sesion de varias horas en Windows; no mide RAM total, VRAM ni FPS en el equipo del jugador."
+}

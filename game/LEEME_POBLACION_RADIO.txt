@@ -1,0 +1,55 @@
+POBLACION POR DISTANCIA, TRAFICO Y AUDIO - DEUDA DE SANGRE 14
+
+AHORRO DE MEMORIA
+Los NPC ambientales se descargan al superar 210 metros tanto de jugador como de camara. Vuelven a cargarse
+cuando alguno de esos puntos se aproxima a 160 metros. Los autos usan radios de 310 y 230 metros.
+La diferencia entre radios evita el parpadeo y las cargas repetidas al moverse cerca del limite.
+
+Se destruyen los nodos lejanos: sus mallas por instancia, esqueletos, animaciones, colisiones, materiales propios,
+sonidos y efectos. El catalogo solo conserva datos simples y referencias debiles a los nodos activos.
+Los recursos compartidos por otros personajes, el mundo y las texturas aun necesarias pueden seguir residentes.
+El catalogo es de la sesion actual; las misiones y checkpoints mantienen su guardado existente.
+
+Al volver se conserva posicion, modelo, salud y estado de asalto de cada NPC, y carroceria, color, salud y
+trayectoria de cada auto. Los objetos reaparecen en grupos pequenos; no se crean duplicados al volver varias veces.
+Se evita colocar un auto encima del jugador u otro vehiculo. Un auto destruido o personaje muerto no resucita.
+Los contactos, guardias, objetivos y autos de mision quedan fuera de la descarga. Tambien se protege el vehiculo
+ocupado y a los NPC en persecucion, huida o con las manos arriba. Helicopteros y tanques conservan sus sistemas.
+
+TRAFICO
+El preset Alto pasa de 22 a 28 autos en el catalogo de trafico. Bajo: 14, Medio: 22 y Ultra: 34.
+Los ajustes de trafico anteriores se actualizan una sola vez; los personalizados suben aproximadamente un 25%,
+con el limite existente de 40. La cantidad fisicamente cargada depende de la distancia, no de todo el mapa.
+
+RADIO
+Se copiaron sin convertir los archivos MP3 originales proporcionados:
+- Alex Syntek x Diva Virtual [Ron Damon x Hatsune Miku tribute 2023].mp3 -> music/radio_syntek_diva.mp3
+- videoplayback.mp3 -> music/radio_videoplayback.mp3
+- Suicidal-Idol x El rap de Fernanfloo.mp3 -> music/radio_fernanfloo.mp3
+R / T o la cruceta cambian la cancion. Cada seleccion nueva empieza desde cero; al bajar del vehiculo se guarda
+la posicion de la pista seleccionada y se retoma al subir. Solo se carga la pista activa. El tema de menu se conserva.
+Los archivos originales de radio anteriores permanecen como recursos sin uso; no se precargan.
+
+SONIDO DE MENU
+select menu.mp3 -> audio/ui/select_menu.mp3, sin conversion ni bucle, con volumen moderado.
+Se activa al pasar el raton o mover el foco por opciones interactivas de menu principal, pausa, opciones, diario
+y armeria. Se usa un solo reproductor y una breve proteccion contra sonidos duplicados al mover el cursor.
+
+SE CONSERVA
+Las optimizaciones anteriores, los modelos y texturas, relieve, bosques, carreteras, vehiculos, controles,
+misiones, calidad grafica y clima dinamico: ciclo dia/noche de 12 minutos y nieve al 20% por sorteo.
+
+PRUEBAS
+godot --headless --path . --script res://pruebas/verificar_poblacion_audio.gd
+godot --headless --path . --script res://pruebas/verificar_optimizacion.gd
+godot --headless --path . --script res://pruebas/verificar_clima.gd
+Se comprueban descargas y regreso, estado y modelos, limites de distancia, ciclos sin duplicados, autos ocupados,
+objetivos y pagos de las tres misiones, codecs MP3 y conexiones del sonido de menu. Son pruebas sin ventana;
+no sustituyen una partida manual en Windows ni una comprobacion auditiva en los altavoces del usuario.
+
+RESULTADO DE ESTA ENTREGA
+Godot 4.6.3: 61 comprobaciones de poblacion/audio, 28 de optimizacion y 77 de clima correctas (166 en total).
+En el inicio de la prueba quedaron 58 NPC y 32 autos ambientales activos y se descargaron 78 NPC y 25 autos.
+Al alejarse hacia una zona sin poblacion, los esqueletos residentes bajaron de 61 a 3 y los nodos de 9765 a 8699.
+La memoria estatica observada bajo de unos 191.8 a 169.9 millones de bytes en esa prueba sin GPU; no es una
+promesa de consumo o FPS en Windows. Datos en pruebas/resultado_poblacion_audio.json.

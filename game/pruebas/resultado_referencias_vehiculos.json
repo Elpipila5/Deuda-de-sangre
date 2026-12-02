@@ -1,0 +1,6 @@
+{
+	"comprobaciones": 39,
+	"fallos": [],
+	"motor": "4.7.2-stable (official)",
+	"reproduccion": "HUD actualizado tras borrar los vehículos y antes de otro paso de física del jugador"
+}

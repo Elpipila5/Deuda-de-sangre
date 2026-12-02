@@ -1,0 +1,123 @@
+{
+  "version": "V1.32",
+  "motor": "Godot 4.7.2-stable (official)",
+  "comprobaciones": 375,
+  "fallos": [],
+  "informes_ejecutados_en_esta_version": {
+    "radio_y_escena_conjunta": {
+      "comprobaciones": 24,
+      "fallos": [],
+      "informe": "resultado_radio_y_escena_conjunta.json"
+    },
+    "desenlace": {
+      "comprobaciones": 60,
+      "fallos": [],
+      "informe": "resultado_desenlace.json"
+    },
+    "cita_y_final_v131": {
+      "comprobaciones": 48,
+      "fallos": [],
+      "informe": "resultado_cita_y_final_v131.json"
+    },
+    "introduccion": {
+      "comprobaciones": 47,
+      "fallos": [],
+      "informe": "resultado_introduccion.json"
+    },
+    "redencion": {
+      "comprobaciones": 69,
+      "fallos": [],
+      "informe": "resultado_redencion.json"
+    },
+    "fiesta_sigilo_y_poses": {
+      "comprobaciones": 37,
+      "fallos": [],
+      "informe": "resultado_fiesta_sigilo_y_poses.json"
+    },
+    "estabilidad_sesion": {
+      "comprobaciones": 28,
+      "fallos": [],
+      "informe": "resultado_estabilidad_sesion.json"
+    },
+    "poblacion_audio": {
+      "comprobaciones": 62,
+      "fallos": [],
+      "informe": "resultado_poblacion_audio.json"
+    }
+  },
+  "dialogos": {
+    "version": "V1.32",
+    "escenas": 53,
+    "intervenciones": 296,
+    "escenas_solicitadas": 29,
+    "intervenciones_solicitadas": 182,
+    "audios_a_grabar": 293,
+    "variantes_pista_auto": 12,
+    "personajes": 19,
+    "ids_unicos": true,
+    "textos_extraidos_del_codigo": true,
+    "sin_marcadores_pendientes": true,
+    "hashes_fuente": {
+      "historia/acto_tres_guion.gd": "a47bf4945f29bb2c0bba5664ddd66cd320501977d43a812aae856552d30208f7",
+      "historia/desenlace_guion.gd": "573a75bd2f5bfafc7f976ab4ee31f5e6ed066845b027e8815783a3bd54dbacc3",
+      "historia/fiesta_guion.gd": "71cd84589242a8111226b1cb2f832224c1a70be3a7729ee204483659065d1f39",
+      "historia/introduccion_guion.gd": "e0ebf5151c605d7778bea7b967ce7c38573e8153a5f7d244720a903b1acc78ac",
+      "historia/redencion_guion.gd": "4be9924de442b3f3f75b6b709a379679d70a612cd6bc85a2a94fc37ca207ffe3",
+      "misiones/encargos.gd": "38ffad272aed1ffaa86552c3670716ec8f4ba7689f95f715473cedeb7878d6cd"
+    },
+    "archivo_principal_coincide_con_paquete": true,
+    "zip_crc": "correcto",
+    "fallos": []
+  },
+  "radio": {
+    "pistas_nuevas": [
+      {
+        "adjunto": "AUD-20260926-WA0015.mp3",
+        "recurso": "music/radio_wa0015.mp3",
+        "bytes": 4290575,
+        "sha256": "ff06d57980166ca427bfb924d15263e142e77a88cf07d5447eaac57c11b39e6e"
+      },
+      {
+        "adjunto": "AUD-20260926-WA0012.mp3",
+        "recurso": "music/radio_wa0012.mp3",
+        "bytes": 4333207,
+        "sha256": "641e6a32509b854f58c17d61b6f2a564dd23dc1706116964c71bf6a566ae7daf"
+      },
+      {
+        "adjunto": "AUD-20260926-WA0013.mp3",
+        "recurso": "music/radio_wa0013.mp3",
+        "bytes": 4220985,
+        "sha256": "71c0f40384a808e4e0149c501c5715754b4107acbd6cf0f7e1c1ab1ca3d1cccf"
+      },
+      {
+        "adjunto": "barrio_royalty.mp3",
+        "recurso": "music/radio_barrio_royalty.mp3",
+        "bytes": 3834791,
+        "sha256": "0897807cac2f3f890918ecb5dca3e5c0f46bc9cada1b43f2adabee58545d6822"
+      }
+    ],
+    "fuentes_anteriores_retiradas": 7,
+    "importaciones_anteriores_retiradas": 7,
+    "tema_de_apertura_identico": true,
+    "fiesta": "Barrio Royalty"
+  },
+  "archivos_originales_conservados": 422,
+  "project_godot_identico": true,
+  "revision_visual": {
+    "renderizador": "OpenGL 4.5 Mesa llvmpipe, 1280x720",
+    "capturas_revisadas": [
+      "01_primero_sin_interrupcion.png",
+      "02_escena_conjunta_llaves.png",
+      "03_escena_conjunta_carnicero.png",
+      "04_radio_barrio_royalty.png"
+    ]
+  },
+  "avisos_del_motor": {
+    "tipo": "Parameter material is null al retirar actores con el renderizador Dummy",
+    "ocurrencias": {
+      "qa_desenlace.log": 5
+    },
+    "contexto": "Sin error de GDScript ni cierre; aviso tambien observado en versiones anteriores."
+  },
+  "limites": "Pruebas y renderizado por software en Linux. No mide FPS de GPU ni sustituye una sesion larga en Windows con mando fisico."
+}

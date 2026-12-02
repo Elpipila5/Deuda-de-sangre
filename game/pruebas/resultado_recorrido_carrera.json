@@ -1,0 +1,22 @@
+{
+	"fallos": [],
+	"motor": "4.7.2-stable (official)",
+	"primer_tiempo_segundos": 66.8999999999983,
+	"rivales": [
+		{
+			"control": 7,
+			"posicion": "(130.2159, 0.000942, 121.8957)",
+			"tiempo": 66.8999999999983
+		},
+		{
+			"control": 8,
+			"posicion": "(194.8576, 0.000942, 121.9893)",
+			"tiempo": 66.8999999999983
+		},
+		{
+			"control": 7,
+			"posicion": "(124.8151, 0.000942, 121.8719)",
+			"tiempo": 66.8999999999983
+		}
+	]
+}

@@ -1,0 +1,23 @@
+{
+	"comprobaciones": 60,
+	"fallos": [],
+	"grupos": 3,
+	"hombres": 30,
+	"maximo_enemigos_vivos": 11,
+	"misiones_finales": 2,
+	"motor": "4.7.2-stable (official)",
+	"servicios": {
+		"chalecos": 4,
+		"maquinas": 4,
+		"municion": 4
+	},
+	"tornillo": {
+		"arma": "guns/ak47.glb",
+		"disparos_por_rafaga": 3,
+		"impactos_observados_de_80": 71,
+		"intervalo": 0.65,
+		"modelo": "characters/tornillo.glb",
+		"pausa": 4.0
+	},
+	"zen": "sale vivo de los Necios"
+}

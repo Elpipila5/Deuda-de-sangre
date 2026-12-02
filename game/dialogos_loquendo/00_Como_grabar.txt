@@ -1,0 +1,35 @@
+﻿DEUDA DE SANGRE V1.32 — GUÍA PARA GRABAR LOS AUDIOS
+
+01_Dialogos_solicitados.txt contiene lo que pediste: la introducción, el comienzo
+de todas las misiones y la última conversación donde hablan Mariana, Zen y la
+familia de Moisés. Incluye los preparativos de la fiesta, la mudanza, el apodo
+y las escenas que abren la continuación de la historia.
+
+02_Resto_cinematicas.txt reúne por separado las entregas y las conversaciones
+durante las misiones. También incluye la confesión en el puesto, la advertencia
+CONJUNTA de Llaves y Carnicero y las últimas palabras de Tornillo.
+
+Los textos se extrajeron de las estructuras que lee el juego; no son un resumen
+ni una reescritura. Se conserva la escritura del guion actual.
+
+1. Elige una voz por personaje. Moisés y Moisex son la misma persona.
+2. Graba un MP3 por intervención. Usa exactamente el nombre indicado en Archivo.
+3. Lee sólo el texto. No leas los nombres, títulos, identificadores ni notas.
+4. Las líneas Pensando son pensamientos de Moisés; esa palabra es una indicación.
+5. Una línea que sólo dice ... es una pausa y no necesita audio. Los mensajes
+   de WhatsApp se incluyen como texto de pantalla, marcados sin voz.
+6. La pista de Llaves cambia: se incluyen las 12 combinaciones reales de color
+   y carrocería. Son alternativas de la misma frase, no una conversación larga.
+7. Cuando estén listos, envía los MP3 juntos en un ZIP conservando sus nombres.
+
+por_escena/ permite revisar cada conversación en su orden.
+por_personaje/ agrupa las intervenciones para mantener una voz constante.
+frases_para_grabar/ contiene un TXT limpio por audio, listo para copiar en Loquendo.
+03_Catalogo_audios.csv relaciona el nombre del MP3, escena, personaje y texto.
+04_Catalogo_audios.json conserva además los identificadores y el origen del guion.
+
+La narración de la introducción se marca como Narrador. Los títulos de pantalla,
+botones, objetivos de misión y créditos no forman parte del texto a leer.
+El montaje de salida después de la conversación familiar usa música, sin líneas
+adicionales habladas. Este paquete no añade voces al juego todavía: prepara los
+textos y sus nombres para incorporar tus grabaciones cuando las envíes.

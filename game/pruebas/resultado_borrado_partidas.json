@@ -1,0 +1,7 @@
+{
+	"comprobaciones": 15,
+	"eliminacion": "Archivo principal, recuperación y temporal; protección ante remigración antigua",
+	"espacios": 5,
+	"fallos": [],
+	"motor": "4.7.2-stable (official)"
+}

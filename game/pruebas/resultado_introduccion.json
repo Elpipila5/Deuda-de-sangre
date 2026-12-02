@@ -1,0 +1,16 @@
+{
+	"comprobaciones": 47,
+	"escenas": [
+		"turno",
+		"cena",
+		"conocido",
+		"auto",
+		"entrega",
+		"despensa",
+		"base",
+		"plaza"
+	],
+	"fallos": [],
+	"metodo": "selector real, recorrido completo, cámaras, reparto inmóvil, omisión y carga de cuatro espacios aislados",
+	"motor": "4.7.2-stable (official)"
+}

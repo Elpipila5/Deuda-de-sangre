@@ -1,0 +1,16 @@
+{
+  "comprobaciones": 102,
+  "fallos": [],
+  "recintos": {
+    "carnicero": {
+      "0": true,
+      "1": true,
+      "2": true
+    },
+    "llaves": {
+      "0": true,
+      "1": true,
+      "2": true
+    }
+  }
+}

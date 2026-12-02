@@ -1,0 +1,19 @@
+{
+  "area_720p": "(172.8, 172.8)",
+  "comprobaciones": 31,
+  "fallos": [],
+  "muestra_tiros": {
+    "foot": {
+      "aciertos": 41,
+      "disparos": 200
+    },
+    "guard": {
+      "aciertos": 45,
+      "disparos": 200
+    },
+    "heli": {
+      "aciertos": 18,
+      "disparos": 200
+    }
+  }
+}

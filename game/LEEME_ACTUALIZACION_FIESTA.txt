@@ -1,0 +1,60 @@
+DEUDA DE SANGRE · LA FIESTA Y GUÍA DE MISIONES
+
+NUEVA REVISIÓN: pulsa I o usa el botón de pausa para ocultar indicaciones.
+La fiesta requiere 5 normales y 5 intermedias de cada contacto. Hay cinco partidas
+independientes. Lee LEEME_PROGRESION_Y_PARTIDAS.md para los detalles.
+
+Extrae el ZIP completo y abre el project.godot de esta carpeta.
+El número de desarrollo ya no aparece debajo del título del menú.
+
+CÓMO EMPEZAR
+1. Habla con El Carnicero en el acceso sur del parque: E / RB.
+2. Elige «Empezar La fiesta». Recibes el cuchillo del encargo.
+3. La conversación cambia de plano según quién hable. El Carnicero se queda
+   en el parque; el anfitrión del Salón Aurora es el objetivo de la fiesta.
+4. Sigue el panel de tareas, la distancia y la flecha del destino.
+
+MAPA Y OBJETIVOS
+- M / cruceta arriba: mapa ampliado. También está en el menú de pausa.
+- «Ampliar zona del destino» muestra la ubicación cercana y el plano del salón.
+- M / Esc / B: volver al juego. El mapa pausa y restaura la partida.
+- El rombo señala el destino activo; la flecha blanca indica tu posición.
+- La distancia se muestra en el panel, en la pantalla y debajo del minimapa.
+- Los encargos de los tres contactos usan la misma guía. La búsqueda del auto
+  conserva sus pistas y su zona sin revelar cuál de los candidatos es correcto.
+- J / R3: diario, reintentar o abandonar. El diario permite marcar al Carnicero
+  para ir a aceptar la fiesta; no acepta la misión a distancia.
+
+LA FIESTA
+- Tareas: entrar, hablar con el invitado, conocer a Mariana, seguir al anfitrión,
+  esperar a que esté solo, usar el cuchillo por detrás y salir discretamente.
+- Ernesto, padre de Mariana, está en la recepción desde la entrada. Usa el modelo
+  Diesel aportado al proyecto, con espera, caminata, reacción y caída.
+- Su marcador sigue su posición real cuando se dirige al despacho.
+- El escolta usa un modelo de guardia distinto al de El Carnicero.
+- El cuchillo se entrega al aceptar, se muestra dentro de la fiesta y se utiliza
+  con clic izquierdo / RT o E / RB cuando el objetivo está solo y de espaldas.
+- El cuchillo sólo pertenece a esta misión: no ocupa un espacio permanente ni
+  pasa a la armería. Se retira al atacar, fallar, abandonar o completar.
+- El salto permite superar las bardas de 1.6 m de la casa sin daño al aterrizar.
+
+GUARDADO Y SALIDA
+Los puntos de reintento de la fiesta duran la sesión actual. Al salir al menú
+principal o cerrar el juego se descarta una fiesta incompleta. Guardar mientras
+está en curso conserva una ubicación y hora anteriores al encargo, sin guardar
+el cuchillo ni reactivar sus personajes al continuar.
+Las partidas antiguas con una fiesta a medias también descartan ese encargo.
+La historia completada y su pago sí se conservan. La fiesta ya no es repetible.
+Los encargos repetibles mantienen su propio sistema de guardado.
+
+RECURSOS
+Mariana y Moisés: recursos del proyecto. Ernesto: Diesel.glb aportado al proyecto.
+Cuchillo: deerKnife.blend convertido a GLB. No requiere Blender para jugar.
+Créditos y detalles de los recursos: characters/fiesta/ORIGEN.txt y
+assets/historia/ORIGEN_CUCHILLO.txt.
+
+PRUEBAS
+Scripts y resultados actuales en pruebas/verificar_fiesta.gd,
+pruebas/verificar_guia_misiones.gd y pruebas/verificar_modelos_fiesta.gd.
+La navegación y los controles se verificaron con eventos de teclado/mando en el
+motor; la interfaz se inspeccionó a 1280×720. No se usó un mando físico en Windows.

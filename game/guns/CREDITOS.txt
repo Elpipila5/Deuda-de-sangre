@@ -1,0 +1,6 @@
+Modelos 3D de Sketchfab (revisa la licencia original de cada uno):
+ak_47_weapon, beretta_apx_a1_full_size_tactical_green, beretta_brx1, beretta_pmx_pmxs_comune, low_poly_rpg_7.
+Convertidos a GLB (orientación, escala, texturas reducidas) para el juego.
+
+Autores: AK 47 Weapon - Hafizh_Mohamad (CC-BY-4.0, requiere crédito);
+Beretta APX A1 / BRX1 - geyges (licencia Sketchfab Standard); PMX y RPG-7: ver licencias originales de sus autores en Sketchfab.

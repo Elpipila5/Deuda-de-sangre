@@ -1,0 +1,20 @@
+{
+  "comprobaciones": 62,
+  "fallos": [],
+  "final": {
+    "car_active": 0,
+    "car_saved": 57,
+    "loaded_total": 203,
+    "npc_active": 0,
+    "npc_saved": 93,
+    "unloaded_total": 353
+  },
+  "inicial": {
+    "car_active": 35,
+    "car_saved": 22,
+    "loaded_total": 0,
+    "npc_active": 22,
+    "npc_saved": 69,
+    "unloaded_total": 91
+  }
+}

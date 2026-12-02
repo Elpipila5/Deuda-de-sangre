@@ -1,0 +1,9 @@
+{
+	"comprobaciones": 24,
+	"escena": "Una sola advertencia después de vencer a ambos",
+	"fallos": [],
+	"migracion": "V1.31 parcial y guardado entre bajas",
+	"motor": "4.7.2-stable (official)",
+	"pistas_antiguas_retiradas": 7,
+	"pistas_nuevas": 4
+}

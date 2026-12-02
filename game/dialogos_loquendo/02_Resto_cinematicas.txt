@@ -1,0 +1,608 @@
+﻿DEUDA DE SANGRE V1.32 — RESTO DE LAS CINEMÁTICAS
+
+Material complementario separado del guion solicitado: entregas, conversaciones
+intermedias, confesión de Mariana, últimas palabras y mensajes de texto.
+La advertencia de Llaves y Carnicero corresponde a UNA escena conjunta.
+
+
+CAMBIO DE DUEÑO · ENTREGA
+Escena: normal_llaves_cierre
+
+01. El Llaves
+Archivo: normal_llaves_cierre_001_llaves.mp3
+Ese es. Y todavía tiene las cuatro ruedas. Vas mejorando.
+
+02. Moisés
+Archivo: normal_llaves_cierre_002_moises.mp3
+Ahora sí, suelta lo mío.
+
+03. El Llaves
+Archivo: normal_llaves_cierre_003_llaves.mp3
+Trato hecho. El resto lo arreglo yo.
+
+
+========================================================================
+
+SIN FOTO, CON PISTAS · ENTREGA
+Escena: intermedia_llaves_cierre
+
+01. El Llaves
+Archivo: intermedia_llaves_cierre_001_llaves.mp3
+Ahora sí: coincide con lo que pidió el patrón. Color y carrocería, los dos.
+
+02. Moisés
+Archivo: intermedia_llaves_cierre_002_moises.mp3
+La próxima guarda la foto, no nada más el chisme.
+
+03. El Llaves
+Archivo: intermedia_llaves_cierre_003_llaves.mp3
+Ya, ya. Aquí está lo tuyo. Bien trabajado.
+
+
+========================================================================
+
+PAQUETES PERDIDOS · ENTREGA
+Escena: normal_zen_cierre
+
+01. Moisés
+Archivo: normal_zen_cierre_001_moises.mp3
+Ya recuperé tus paquetes.
+
+02. Zen
+Archivo: normal_zen_cierre_002_zen.mp3
+Con madre, Moi. Gracias por recuperarlos. Aquí está tu parte.
+
+03. Moisés
+Archivo: normal_zen_cierre_003_moises.mp3
+Avísame cuando tengas otro encargo.
+
+
+========================================================================
+
+ÚLTIMA SALIDA · ENTREGA
+Escena: intermedia_zen_cierre
+
+01. Moisés
+Archivo: intermedia_zen_cierre_001_moises.mp3
+Le entregué todo antes de que se fuera. La próxima avisa con tiempo.
+
+02. Zen
+Archivo: intermedia_zen_cierre_002_zen.mp3
+Con madre, Moi. Hasta me mandó mensaje. Aquí va tu pago, con extra por la carrera.
+
+03. Moisés
+Archivo: intermedia_zen_cierre_003_moises.mp3
+Ese extra sí te lo cobro.
+
+
+========================================================================
+
+UNA DEUDA PENDIENTE · ENTREGA
+Escena: normal_carnicero_cierre
+
+01. Moisés
+Archivo: normal_carnicero_cierre_001_moises.mp3
+El Cobrador ya no va a molestar.
+
+02. El Carnicero
+Archivo: normal_carnicero_cierre_002_carnicero.mp3
+Entonces esa cuenta está saldada. Aquí tienes lo acordado.
+
+03. Moisés
+Archivo: normal_carnicero_cierre_003_moises.mp3
+Una deuda menos.
+
+
+========================================================================
+
+LA LISTA COMPLETA · ENTREGA
+Escena: intermedia_carnicero_cierre
+
+01. Moisés
+Archivo: intermedia_carnicero_cierre_001_moises.mp3
+Los tres están fuera. La lista está completa.
+
+02. El Carnicero
+Archivo: intermedia_carnicero_cierre_002_carnicero.mp3
+Así se trabaja. Aquí tienes el pago por los tres.
+
+03. Moisés
+Archivo: intermedia_carnicero_cierre_003_moises.mp3
+Ahora sí quedó saldada esa cuenta.
+
+
+========================================================================
+
+LA FIESTA · ENTRADA
+Escena: fiesta_entrada
+
+01. Seguridad
+Archivo: fiesta_entrada_001_portero.mp3
+Tu nombre está en la lista. Adelante. Las armas se quedan guardadas.
+
+02. Moisés
+Archivo: fiesta_entrada_002_moises.mp3
+El nivel de seguridad de aquí es una locura. ¿Cómo se supone que voy a matar a este tipo?
+
+
+========================================================================
+
+LA FIESTA · INFORMACION
+Escena: fiesta_informacion
+
+01. Invitado
+Archivo: fiesta_informacion_001_invitado.mp3
+El anfitrión está recibiendo a sus invitados. El salón y la terraza están abiertos.
+
+02. Invitado
+Archivo: fiesta_informacion_002_invitado.mp3
+El despacho del fondo es privado. El anfitrión suele ir solo a revisar sus asuntos; seguridad se queda en la entrada.
+
+03. Moisés
+Archivo: fiesta_informacion_003_moises.mp3
+Entendido. Voy a esperar un momento.
+
+
+========================================================================
+
+LA FIESTA · MARIANA
+Escena: fiesta_mariana
+
+01. Moisés
+Archivo: fiesta_mariana_001_moises.mp3
+Oh, lo siento mucho, ¿está bien?
+
+02. Mariana
+Archivo: fiesta_mariana_002_mariana.mp3
+¿Qué? ¿El golpe te afectó mucho y ya no puedes hablar?
+
+03. Moisés
+Archivo: fiesta_mariana_003_moises.mp3
+Ah sí, lo siento, es que usted es muy bonita. ¿Acabo de decir eso en voz alta, verdad?
+
+04. Mariana
+Archivo: fiesta_mariana_004_mariana.mp3
+Jajajaja, eres algo tonto. ¿No eres alguien recurrente en este tipo de fiestas, cierto?
+
+05. Moisés
+Archivo: fiesta_mariana_005_moises.mp3
+¿Qué?
+
+06. Mariana
+Archivo: fiesta_mariana_006_mariana.mp3
+Se te nota, tu ropa es de calidad, pero tu forma de ser no es nada parecida a la de los demás.
+
+07. Moisés
+Archivo: fiesta_mariana_007_moises.mp3
+¿Eso es malo?
+
+08. Mariana
+Archivo: fiesta_mariana_008_mariana.mp3
+Bueno, para la mayoría de aquí quizás, pero yo lo encuentro bastante refrescante. Ya perdí la cuenta de los idiotas que intentaron coquetear conmigo diciendo sólo el nombre de su empresa.
+
+09. Moisés
+Archivo: fiesta_mariana_009_moises.mp3
+Jajajaja, eso sí que es tener confianza en uno mismo, supongo.
+
+10. Mariana
+Archivo: fiesta_mariana_010_mariana.mp3
+No de la que me interesa, eso sí. Y bueno, ¿no te presentas?
+
+11. Moisés
+Archivo: fiesta_mariana_011_moises.mp3
+Ah, sí, perdón, me llamo Moisés.
+
+12. Mariana
+Archivo: fiesta_mariana_012_mariana.mp3
+Un gusto, Moisés. Yo me llamo Mariana Ortega. ¿De dónde vienes, Moisés?
+
+13. Moisés
+Archivo: fiesta_mariana_013_moises.mp3
+Eh... no sé si decirte, me da vergüenza.
+
+14. Mariana
+Archivo: fiesta_mariana_014_mariana.mp3
+Hey, tranquilo, yo no juzgo. Si vienes de abajo está bien, yo igual. Papá tiene dinero ahora, pero hace unos años vivíamos horrible.
+
+15. Moisés
+Archivo: fiesta_mariana_015_moises.mp3
+Vaya, qué bueno que hayan podido salir adelante.
+
+16. Mariana
+Archivo: fiesta_mariana_016_mariana.mp3
+Supongo, aunque ahora él y mamá son bastante engreídos. Igual los quiero, pero yo intento mantenerme humilde y esas cosas.
+
+17. Mariana
+Archivo: fiesta_mariana_017_mariana.mp3
+Oye, ¿te puedo dar mi número? En serio me encantó hablar contigo. Podríamos ir a algún lado mañana, quizás un café.
+
+18. Moisés
+Archivo: fiesta_mariana_018_moises.mp3
+Oh, bueno, sí, claro, con gusto.
+
+19. Moisés
+Archivo: fiesta_mariana_019_moises.mp3
+Eso estuvo increíble, casi olvido por lo que vine realmente.
+
+
+========================================================================
+
+LA FIESTA · OBJETIVO
+Escena: fiesta_objetivo
+
+01. Moisés
+Archivo: fiesta_objetivo_001_moises.mp3
+Ahí está el anfitrión. Bueno, de vuelta al trabajo, supongo. Debo esperar a que se quede solo.
+
+
+========================================================================
+
+LA FIESTA · REVELACION
+Escena: fiesta_revelacion
+
+01. El anfitrión
+Archivo: fiesta_revelacion_001_ernesto.mp3
+Eres... de la banda, ¿verdad?
+
+02. Moisés
+Archivo: fiesta_revelacion_002_moises.mp3
+Lo siento, don, pero rompió la única regla. No se abandona la banda.
+
+03. El anfitrión
+Archivo: fiesta_revelacion_003_ernesto.mp3
+¡Ja! Ese cobarde ni siquiera lo hizo personalmente. Siempre le faltó visión, por eso lo abandoné y por eso lo superé.
+
+04. Moisés
+Archivo: fiesta_revelacion_004_moises.mp3
+Ajá, sí, ajá. Oiga, conocí a una hermosa chica y quiero ver si la encuentro de nuevo en la fiesta. ¿Podría morirse ya?
+
+05. El anfitrión
+Archivo: fiesta_revelacion_005_ernesto.mp3
+Imbécil... No puedo creer que yo, Ernesto Ortega, vaya a morir por un novato idiota como tú...
+
+06. Moisés
+Archivo: fiesta_revelacion_006_moises.mp3
+Espera, ¿qué? ¿Cómo dices que te apellidas?
+
+07. Moisés
+Archivo: fiesta_revelacion_007_moises.mp3
+Carajo, carajo... Seguro sólo fue una coincidencia. No creo que sea su padre... ¿o sí? Al carajo, debo salir de aquí rápido.
+
+
+========================================================================
+
+LA FIESTA · MENSAJES
+Escena: fiesta_mensajes
+
+01. Mariana · Mensaje de texto
+Archivo: fiesta_mensajes_001_mensaje.mp3
+TEXTO EN PANTALLA: mensaje de WhatsApp; no tiene voz en esta escena.
+Oye, lo siento, pero debo cancelar nuestra pequeña cita. Pasó algo horrible ayer.
+
+02. Moisés
+Archivo: fiesta_mensajes_002_moises.mp3
+Ay, mierda... Sí era su papá.
+
+03. Moisés
+Archivo: fiesta_mensajes_003_moises.mp3
+No te preocupes, ¿puedo saber qué pasó?
+
+04. Mariana · Mensaje de texto
+Archivo: fiesta_mensajes_004_mensaje.mp3
+TEXTO EN PANTALLA: mensaje de WhatsApp; no tiene voz en esta escena.
+No quiero hablar de eso. Hablamos luego, ¿sí? Estaré fuera de la ciudad un tiempo. Te avisaré cuando me encuentre bien, si aún te interesa.
+
+05. Moisés
+Archivo: fiesta_mensajes_005_moises.mp3
+Claro, tómate tu tiempo.
+
+
+========================================================================
+
+PAQUETE EQUIVOCADO · ENTREGA
+Escena: posterior_zen_cierre
+
+01. Moisés
+Archivo: posterior_zen_cierre_001_moises.mp3
+Era el paquete equivocado. El vecino te lo devolvió sin problema.
+
+02. Zen
+Archivo: posterior_zen_cierre_002_zen.mp3
+Qué alivio. Ya voy a dejar de poner todo en cajas iguales. Aquí está lo tuyo.
+
+
+========================================================================
+
+LA PRIMERA BANDERA · ENTREGA
+Escena: posterior_llaves_cierre
+
+01. El Llaves
+Archivo: posterior_llaves_cierre_001_llaves.mp3
+¡Primero! Sabía que ese motor todavía tenía con qué.
+
+02. Moisés
+Archivo: posterior_llaves_cierre_002_moises.mp3
+También ayudó quien iba manejando.
+
+03. El Llaves
+Archivo: posterior_llaves_cierre_003_llaves.mp3
+Está bien, está bien. Aquí tienes tu parte.
+
+
+========================================================================
+
+LA CUADRILLA DEL ESTE · ENTREGA
+Escena: posterior_carnicero_cierre
+
+01. Moisés
+Archivo: posterior_carnicero_cierre_001_moises.mp3
+El refugio está despejado. Eran veinte.
+
+02. El Carnicero
+Archivo: posterior_carnicero_cierre_002_carnicero.mp3
+Bien. Aquí está tu pago. Después de estos encargos, ya todos saben quién eres.
+
+
+========================================================================
+
+DESPUÉS DE LA FIESTA · VECINO
+Escena: historia_vecino
+
+01. Moisés
+Archivo: historia_vecino_001_moises.mp3
+Disculpe, ¿se llevó una caja que estaba junto a los pedidos?
+
+02. Vecino
+Archivo: historia_vecino_002_vecino.mp3
+Sí, pensé que era la mía, pero no reconozco nada de lo que trae.
+
+03. Moisés
+Archivo: historia_vecino_003_moises.mp3
+La dejaron ahí por error. Vengo a recogerla; su pedido sigue en el local.
+
+04. Vecino
+Archivo: historia_vecino_004_vecino.mp3
+Ah, con razón. Aquí la tienes. Gracias por avisarme.
+
+05. Moisés
+Archivo: historia_vecino_005_moises.mp3
+Gracias a usted. Le aviso a Zen que ya apareció.
+
+
+========================================================================
+
+DESPUÉS DE LA FIESTA · HERMANOS
+Escena: historia_hermanos
+
+01. Armando
+Archivo: historia_hermanos_001_armando.mp3
+¿Sí te vas de verdad, mano? No es justo, vivimos bien gracias a ti.
+
+02. Moisés
+Archivo: historia_hermanos_002_moises.mp3
+No insultes a papá. Yo fui un tonto por perder el control.
+
+03. Luis
+Archivo: historia_hermanos_003_luis.mp3
+¿Vas a volver a vernos?
+
+04. Moisés
+Archivo: historia_hermanos_004_moises.mp3
+Sí, Luis. Esto no es culpa de ustedes. Armando, quédate a cuidarlos; ahora eres el mayor aquí.
+
+05. Armando
+Archivo: historia_hermanos_005_armando.mp3
+Simón, Moi. Yo me encargo.
+
+06. Moisés
+Archivo: historia_hermanos_006_moises.mp3
+Voy a cargar mis cosas en el camión. Nos hablamos.
+
+
+========================================================================
+
+DESPUÉS DE LA FIESTA · MUDANZA
+Escena: historia_mudanza
+
+01. Moisés
+Archivo: historia_mudanza_001_moises.mp3
+Al menos ya tengo dónde quedarme. Los de la banda me dejaron las llaves de esta casa.
+
+02. Moisés
+Archivo: historia_mudanza_002_moises.mp3
+Se siente enorme estando solo. No arregla lo que pasó con mi familia, pero tengo que empezar por algún lado.
+
+
+========================================================================
+
+DESPUÉS DE LA FIESTA · LLAMADA
+Escena: historia_llamada
+
+01. Mariana
+Archivo: historia_llamada_001_mariana.mp3
+Hola, Moisés. ¿Cómo has estado? Ya volví a la ciudad.
+
+02. Moisés
+Archivo: historia_llamada_002_moises.mp3
+Hola, Mariana. Bien... ¿y tú? ¿Cómo sigues después de lo que pasó?
+
+03. Mariana
+Archivo: historia_llamada_003_mariana.mp3
+He estado muy triste y encerrada. Creo que necesito salir un poco. Eres de las pocas personas con las que sentí que podía hablar de verdad.
+
+04. Moisés
+Archivo: historia_llamada_004_moises.mp3
+Podemos ir a comer. Yo invito.
+
+05. Mariana
+Archivo: historia_llamada_005_mariana.mp3
+Gracias. Prefiero algo tranquilo, unos tacos o unas hamburguesas. Pasa por mi casa y de ahí nos vamos al puesto junto al parque.
+
+06. Moisés
+Archivo: historia_llamada_006_moises.mp3
+Va. Paso a buscarte.
+
+07. Moisés
+Archivo: historia_llamada_007_moises.mp3
+Indicación (no leer): Pensamiento de Moisés. No leer la palabra Pensando.
+No sabe lo que hice. Me alegra escucharla, pero ocultarle esto puede terminar muy mal.
+
+
+========================================================================
+
+SIN MENTIRAS · LA VERDAD
+Escena: mariana_confesion
+
+01. Mariana
+Archivo: mariana_confesion_001_mariana.mp3
+Desde la fiesta todos me dicen cómo debería sentirme. Nadie pregunta qué pasaba de verdad en mi casa.
+
+02. Moisés
+Archivo: mariana_confesion_002_moises.mp3
+¿Tú sabías en qué estaba metido tu papá?
+
+03. Mariana
+Archivo: mariana_confesion_003_mariana.mp3
+Sí. La droga, los negocios, la gente a la que hacía daño... Nos daba de todo, pero eso no borraba lo demás.
+
+04. Moisés
+Archivo: mariana_confesion_004_moises.mp3
+Mariana, no puedo seguir acercándome a ti escondiendo esto. Yo maté a tu papá esa noche.
+
+05. Moisés
+Archivo: mariana_confesion_005_moises.mp3
+Fue un encargo del Carnicero. Lo seguí al cuarto y lo hice. No te estoy pidiendo que me justifiques.
+
+06. Mariana
+Archivo: mariana_confesion_006_mariana.mp3
+Mírame, Moisés. No te odio por decírmelo. Mi papá sabía lo que hacía y aun así siguió.
+
+07. Mariana
+Archivo: mariana_confesion_007_mariana.mp3
+Por todos esos negocios ilícitos y por el daño que causó, él mismo se buscó ese final. Se lo merecía. No voy a culparte por sus decisiones.
+
+08. Moisés
+Archivo: mariana_confesion_008_moises.mp3
+Pensé que al saberlo no ibas a querer volver a verme.
+
+09. Mariana
+Archivo: mariana_confesion_009_mariana.mp3
+Sí quiero verte. Que haya sido mi papá no me obliga a defender todo lo que hizo. Prefiero esta verdad a que sigas mintiéndome.
+
+10. Moisés
+Archivo: mariana_confesion_010_moises.mp3
+No quiero seguir siendo el que acepta cualquier cosa por dinero. Pero estoy bien metido con los Necios.
+
+11. Mariana
+Archivo: mariana_confesion_011_mariana.mp3
+Entonces empieza por decidir quién quieres ser. Yo quiero conocer a ese Moisés, al que puede elegir algo distinto.
+
+12. Moisés
+Archivo: mariana_confesion_012_moises.mp3
+Gracias por escucharme. De aquí en adelante, contigo no habrá más mentiras.
+
+
+========================================================================
+
+SIN MENTIRAS · DE REGRESO
+Escena: mariana_regreso
+
+01. Mariana
+Archivo: mariana_regreso_001_mariana.mp3
+Me hizo bien salir contigo. Y que por fin me hablaras de frente.
+
+02. Moisés
+Archivo: mariana_regreso_002_moises.mp3
+A mí también. ¿Te puedo volver a buscar?
+
+03. Mariana
+Archivo: mariana_regreso_003_mariana.mp3
+Claro. Pasa por mi casa cuando puedas. Todavía tenemos mucho de qué hablar.
+
+
+========================================================================
+
+LA ÚLTIMA CARGA · LA ENTREGA
+Escena: mariana_entrega
+
+01. El Llaves
+Archivo: mariana_entrega_001_llaves.mp3
+Es el carro que pedimos. Bien, déjalo ahí.
+
+02. Zen
+Archivo: mariana_entrega_002_zen.mp3
+La carga está completa. Con esto recuperamos todo de una sola vez.
+
+03. El Carnicero
+Archivo: mariana_entrega_003_carnicero.mp3
+Y ya no queda nadie de esa banda para reclamarla. Buen trabajo, Moisex.
+
+04. Moisés
+Archivo: mariana_entrega_004_moises.mp3
+Ya cumplí con los tres.
+
+05. El Llaves
+Archivo: mariana_entrega_005_llaves.mp3
+Aquí están tus seis mil. Descansa; luego habrá más.
+
+06. Moisés
+Archivo: mariana_entrega_006_moises.mp3
+Indicación (no leer): Pensamiento de Moisés. No leer la palabra Pensando.
+Siempre va a haber más. Si sigo esperando a terminar todos sus trabajos, nunca voy a salir de aquí.
+
+
+========================================================================
+
+LA RUPTURA · ÚLTIMAS PALABRAS
+Escena: traidores_fin
+
+01. El Llaves
+Archivo: traidores_fin_001_llaves.mp3
+¿Crees que ya ganaste, Moisex? Tornillo va a buscarte. No va a dejar esto así.
+
+02. El Carnicero
+Archivo: traidores_fin_002_carnicero.mp3
+Traidor... Tornillo va a buscarte, Moisex. Aunque nosotros ya no estemos.
+
+03. Moisés
+Archivo: traidores_fin_003_moises.mp3
+Ya no voy a vivir haciendo sus encargos.
+
+04. El Llaves
+Archivo: traidores_fin_004_llaves.mp3
+El jefe va a ir por ti... Acuérdate de lo que te dije.
+
+05. Moisés
+Archivo: traidores_fin_005_moises.mp3
+Si viene por mí, lo voy a enfrentar. A mi familia la dejan en paz.
+
+06. El Carnicero
+Archivo: traidores_fin_006_carnicero.mp3
+La Herradura, al sur... Ahí está el jefe. Esto todavía no termina.
+
+
+========================================================================
+
+LA ÚLTIMA DEUDA · EL FINAL DE TORNILLO
+Escena: tornillo_fin
+
+01. Tornillo
+Archivo: tornillo_fin_001_tornillo.mp3
+Moisex... Pensé que siempre ibas a volver por otro encargo.
+
+02. Moisés
+Archivo: tornillo_fin_002_moises.mp3
+Yo también lo pensé. Hasta que entendí lo que estaba perdiendo.
+
+03. Tornillo
+Archivo: tornillo_fin_003_tornillo.mp3
+No vas a borrar lo que hiciste trabajando para mí.
+
+04. Moisés
+Archivo: tornillo_fin_004_moises.mp3
+No. Pero desde hoy decido lo que hago con mi vida.
+
+05. Tornillo
+Archivo: tornillo_fin_005_tornillo.mp3
+Entonces vete... Mientras todavía tengas a dónde volver.
+

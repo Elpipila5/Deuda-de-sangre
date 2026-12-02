@@ -1,0 +1,56 @@
+ACTUALIZACIÓN: la entrega de Zen usa estacionamiento en la calle; aumentaron todos los pagos.
+Ver LEEME_CUERPOS_VEHICULOS.txt para las cifras y las instrucciones actuales.
+
+ACTUALIZACIÓN DE SUMINISTROS: ver LEEME_SUMINISTROS.txt.
+
+NOTA DE LA REVISIÓN ACTUAL
+Los encargos adicionales fueron revisados: camión de Zen (3:30 y seis guardias), búsqueda
+del Llaves sin marcas en los autos, tres zonas para el Carnicero y escenas de detección.
+Se mejoraron las salas de conversación. Ver LEEME_NUEVOS_ENCARGOS.txt y
+pruebas/resultado_controles_camara_visuales.json: 850 comprobaciones en Godot 4.7.2 sin ventana.
+El resto de este archivo documenta la integración original de las misiones clásicas.
+
+DEUDA DE SANGRE 11 - ENCARGOS Y CINEMATICAS DE LA VERSION 10
+
+Abre project.godot en Godot 4.6, espera la importacion (nuevos modelos y OGG) y pulsa F5.
+
+QUE SE MIGRO DESDE deuda_de_sangre10_armeria
+- misiones/ (encargos, locaciones, guardias, sistema_misiones) y cinematicas/ (director, escenario, actor, dialogo)
+  copiados sin cambios, salvo: el diario tambien se abre con R3 en mando y menciona el minimapa.
+- characters/nuevos/ (Zen, El Carnicero, pandillero y civil mujer) y la alternancia hombre/mujer de civiles y
+  rivales en npc.gd. Se conserva el rediseno de policias de la v11.
+- Sustituye al sistema anterior de ocho misiones (mission_manager.gd, eliminado). cutscene.gd, story_data.gd y
+  story_actor.gd siguen en el proyecto sin uso.
+- Enlaces en main.gd y player.gd identicos a la v10: contactos con E, bloqueo de entrada durante cinematicas y
+  diario, carro cerrado hasta recoger las llaves, fallo al morir, guardado/carga y reinicio en partida nueva.
+
+- main.gd: la musica ahora sigue cambiando mientras el juego esta en pausa (cinematicas, diario y menu de pausa).
+  Antes main no se procesaba en pausa, asi que el tema de menu no podia entrar en esas pantallas.
+
+LO QUE SE CONSERVA DE LA V11
+- Sin mapa a pantalla completa: los contactos, el objetivo y el destino se ven en el minimapa (puntos de color).
+- Armeria en el parque con su tienda original (la armeria del sur y su menu nuevo de la v10 NO se migraron).
+- Radio, bosques, rocas, clima dinamico y policias.
+
+CONTROLES
+E / RB: hablar con un contacto, recuperar paquetes, recoger llaves.   J / R3: diario de encargos.
+E / Espacio o A: continuar la conversacion.   Esc o Menu: omitirla.   F / Y: vehiculos.   R / T o cruceta derecha / izquierda: radio.
+RB: hablar, recoger paquetes o llaves. R3: diario. En el diario, cruceta o stick para navegar, A para aceptar y B para volver.
+
+MUSICA
+La cinematica y el diario usan el tema de menu (mafia noir). Ver README.md para las tres canciones actuales de radio.
+
+NOVEDADES DE LA ULTIMA VERSION
+Terreno con relieve fuera de la ciudad, montanas, calles exteriores nuevas, letreros con diseno, lluvia que no atraviesa
+techos, alertas del HUD, ragdolls corregidos, recargas por arma y faro del helicoptero. Ver README.md.
+Las calles exteriores se definen en outer_roads.gd y el relieve en terrain.gd (parametros al inicio de cada archivo).
+
+MODELOS REDISENADOS
+Autos (3 carrocerias), helicopteros, lanzacohetes, cohete y manos: ver README.md y tools/diseno/vista_previa/.
+Las vistas previas son aproximaciones (matplotlib); el aspecto real depende de la luz y materiales de Godot.
+
+VERIFICACION REALIZADA
+Revision estatica: sin referencias rotas, sin indentacion mezclada, parentesis balanceados y todas las funciones
+que usa el sistema de misiones existen en esta version. NO se ejecuto en Godot ni se hizo una partida completa.
+Los tests de pruebas/ de la v10 no se incluyen porque dependian del mapa y de la armeria del sur.
+La musica se midio (tempo, tonalidad, clipping, espectro y union del bucle) pero no se escucho.

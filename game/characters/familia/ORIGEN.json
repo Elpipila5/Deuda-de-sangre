@@ -1,0 +1,41 @@
+{
+  "repository": "https://github.com/Elpipila5/Deuda-de-sangre/tree/main/game/assets/characters",
+  "models": {
+    "alejandro": {
+      "source": "Moisex_Padre.obj",
+      "sha256": "1e868d6f0a34c01b4a7f9959364b9471beb5b05f2ae2165d075f3f201a6d6901",
+      "texture": "Moisex_Padre_texture.png",
+      "height": 1.76,
+      "animations": [
+        "idle"
+      ]
+    },
+    "natalia": {
+      "source": "Moisex_Madre.obj",
+      "sha256": "88d5a1c851ee4ad9495abd84bda4ae18e47aa02406175dccb0dcfbd4dee9db9c",
+      "texture": "Moisex_Madre_texture.png",
+      "height": 1.64,
+      "animations": [
+        "idle"
+      ]
+    },
+    "armando": {
+      "source": "Armando_Modelos.obj",
+      "sha256": "d468939b0fd3cff931f647f8b2c4b24aa25497ee424b47ecfbcd72b1365d9ab4",
+      "texture": "Armando_texture.png",
+      "height": 1.68,
+      "animations": [
+        "idle"
+      ]
+    },
+    "luis": {
+      "source": "Luis_Models.obj",
+      "sha256": "9f2efb62f34c3f009aa99e02744da7f44e4868610678d2785a05f01b34c8439a",
+      "texture": "Luis_texture.png",
+      "height": 1.37,
+      "animations": [
+        "idle"
+      ]
+    }
+  }
+}

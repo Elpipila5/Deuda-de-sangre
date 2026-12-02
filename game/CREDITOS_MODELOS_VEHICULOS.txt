@@ -1,0 +1,10 @@
+MODELOS T-62 Y KA-52 APORTADOS PARA ESTA REVISIÓN
+
+This work is based on "Low poly T-62" (https://sketchfab.com/3d-models/low-poly-t-62-82a85290a17e47b0be91d0f172efbeb5) by SIpriv (https://sketchfab.com/S1Priv) licensed under CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/).
+
+This work is based on "Lowpoly Ka-52" (https://sketchfab.com/3d-models/lowpoly-ka-52-1b47fb709d634ea987a3bb1a30c1507b) by SIpriv (https://sketchfab.com/S1Priv) licensed under CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/).
+
+Adaptaciones de integración: orientación y escala al mundo del juego; agrupación de geometría por
+material; separación de la torreta del tanque y de los dos rotores del helicóptero para animarlos.
+Se conservan texturas y licencias originales en assets/vehiculos_nuevos/t62/ y ka52/.
+Los créditos de los suministros anteriores permanecen en CREDITOS_MODELOS_SUMINISTROS.txt.

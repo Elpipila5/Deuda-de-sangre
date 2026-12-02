@@ -1,0 +1,71 @@
+REVISIÓN POSTERIOR: explosiones optimizadas, combate más accesible y mira de cuadrícula.
+Ver LEEME_EXPLOSIONES_COMBATE_MIRA.md y pruebas/resultado_explosiones_combate_mira.json.
+
+DEUDA DE SANGRE — CONTROLES, CÁMARA, PISTAS Y EFECTOS
+
+MANDO Y CÁMARA
+Se eliminó el bloqueo que esperaba indefinidamente a que soltaras RT, LT, RB o A al cerrar las
+misiones. Esos botones comparten acciones con las armas a pie y retenían la cámara del jugador.
+Ahora el bloqueo breve termina por tiempo y la cámara sigue al vehículo incluso durante ese intervalo.
+Cerrar el diario restablece la vista del vehículo inmediatamente. Entrar también reactiva sus físicas.
+No es necesario soltar todos los botones para volver a conducir ni esperar varios segundos.
+
+Automóvil: RT acelera, LT frena y retrocede, stick izquierdo gira, RB freno de mano, Y entrar/salir.
+Helicóptero: RT sube, LT baja, stick izquierdo avanza/retrocede y gira; RB ametralladora, LB cohete.
+Stick derecho mueve la cámara. R3 abre/cierra el diario; B vuelve. A salta a pie y L3 activa carrera.
+Se conservan teclado y ratón: WASD, Espacio/Shift en helicóptero, F para subir/bajar.
+
+EL LLAVES: SIN FOTO, CON PISTAS
+La respuesta se guarda como color y carrocería, además del índice del candidato. Al cargar, se
+reconcilia el índice con esas pistas. La comprobación del auto usa su carrocería y pintura reales.
+Los señuelos conservan una sola característica del pedido; sólo uno cumple ambas.
+Se aclararon las siluetas: sedán sin alerón, cupé con alerón trasero y SUV alto de carrocería cuadrada.
+No se añaden marcas ni etiquetas que revelen la respuesta sobre los coches.
+
+Conduce el candidato al taller y detente. Si bajas mientras termina de frenar, se comprobará cuando
+quede detenido; antes esa entrega podía quedarse sin registrar. Después habla con El Llaves con E / RB.
+Guardar/cargar conserva la elección y permite continuar también con partidas anteriores a este campo nuevo.
+Los pagos no se duplican y se mantienen los importes aumentados de la entrega anterior.
+
+BANCAS Y FACHADAS
+Las bancas tienen vetas, juntas, desgaste y rugosidad en la madera, más apoyos de metal pintado.
+El material de madera se comparte entre bancas. Se conservan posiciones y colisiones.
+Las fachadas tienen grano de estuco/hormigón y ladrillo visible desde calidad Alta. El detalle fino
+se desvanece a distancia; se conservan ventanas, toldos, iluminación nocturna, lluvia y nieve.
+Son materiales procedurales, sin añadir texturas fotográficas pesadas ni cambiar la calidad predeterminada.
+
+EXPLOSIONES
+Se sustituyó la esfera naranja por tres capas: ráfaga de fuego irregular, humo que crece y asciende,
+y chispas/fragmentos con gravedad. Hay un destello breve y la estela del cohete usa humo de bordes suaves.
+Los materiales y mallas se comparten. Máximo ocho efectos simultáneos; cada uno termina en 3.8 segundos.
+Calidad Baja usa 28 partículas y Ultra 58, sin sombras individuales. El daño, alcance y recompensas
+de las explosiones se conservan. Se respeta la pausa del juego.
+
+DÓNDE CONSEGUIR RECURSOS ADICIONALES
+Para madera, ladrillo, concreto o estuco:
+- Poly Haven: https://polyhaven.com/textures
+- ambientCG: https://ambientcg.com/
+Ambos distribuyen sus materiales bajo CC0. Conviene descargar en 1K o 2K, en un ZIP con los mapas
+Color/Albedo, Normal y Roughness. No hace falta descargar 4K/8K ni archivos de proyectos de otro motor.
+
+Para humo y fuego:
+- Kenney Smoke Particles: https://kenney.nl/assets/smoke-particles
+- Kenney Particle Pack: https://kenney.nl/assets/particle-pack
+Sirven imágenes PNG con transparencia o una hoja de animación de explosión (spritesheet/flipbook).
+Si envías una hoja, incluye también cuántas columnas/filas tiene y los FPS si el paquete los indica.
+Incluye la licencia o el enlace original para conservar sus créditos al integrarlo.
+Esta revisión ya mejora los efectos; estos recursos permitirían elegir otro estilo visual más adelante.
+
+VERIFICACIÓN
+850 comprobaciones correctas en Godot 4.7.2: las 710 anteriores, 16 de conducción/cámara con el bucle
+físico real, 98 de las doce combinaciones de pistas, 14 de efectos y 12 de compilación de shaders.
+Resultado conjunto: pruebas/resultado_controles_camara_visuales.json.
+Se simularon eventos de Xbox, aceleración, frenado, reversa, vuelo y aperturas rápidas del diario
+sin soltar los gatillos. También entregas a pie, estados guardados, daño, pausa y limpieza de efectos.
+Los shaders se validaron con el compilador nativo en las cuatro calidades. No se realizó una partida
+visual en Windows, una prueba con mando físico ni una medición de FPS de renderizado.
+
+USO
+Extrae el ZIP en una carpeta nueva, abre su project.godot y espera a que termine la importación.
+El nombre interno del proyecto se conserva para seguir encontrando tus partidas guardadas.
+

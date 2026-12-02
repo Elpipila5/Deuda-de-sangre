@@ -1,0 +1,56 @@
+{
+  "motor": "Godot 4.7.2",
+  "comprobaciones": 485,
+  "fallos": [],
+  "suites": [
+    {
+      "resultado": "resultado_progresion_partidas.json",
+      "comprobaciones": 160,
+      "fallos": []
+    },
+    {
+      "resultado": "resultado_menu_partidas.json",
+      "comprobaciones": 10,
+      "fallos": []
+    },
+    {
+      "resultado": "resultado_agarre_ragdoll.json",
+      "comprobaciones": 27,
+      "fallos": []
+    },
+    {
+      "resultado": "resultado_fiesta.json",
+      "comprobaciones": 61,
+      "fallos": []
+    },
+    {
+      "resultado": "resultado_guia_misiones.json",
+      "comprobaciones": 38,
+      "fallos": []
+    },
+    {
+      "resultado": "resultado_nuevos_encargos.json",
+      "comprobaciones": 102,
+      "fallos": []
+    },
+    {
+      "resultado": "resultado_recintos_actuales.json",
+      "comprobaciones": 64,
+      "fallos": []
+    },
+    {
+      "resultado": "resultado_modelos_fiesta.json",
+      "comprobaciones": 23,
+      "fallos": []
+    }
+  ],
+  "verificacion_visual": "Interfaz a 1280x720 y mallas deformadas de la puñalada renderizadas en una escena aislada de Godot con OpenGL en Linux.",
+  "limites": "Sin prueba manual de la partida completa en Windows ni mando físico; eventos de teclado y mando comprobados en el motor.",
+  "reglas": {
+    "normales": 0,
+    "intermedia_por_personaje": "5 normales del mismo personaje",
+    "fiesta": "5 normales y 5 intermedias de cada uno de los tres personajes",
+    "fiesta_repetible": false,
+    "espacios_guardado": 5
+  }
+}

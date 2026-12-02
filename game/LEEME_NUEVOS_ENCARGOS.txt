@@ -1,0 +1,82 @@
+ACTUALIZACIÓN: modelos T-62 y Ka-52, caídas corregidas, cuatro cajas y estacionamiento de Zen.
+Ver LEEME_CUERPOS_VEHICULOS.txt y pruebas/resultado_controles_camara_visuales.json.
+
+ACTUALIZACIÓN: ver LEEME_SUMINISTROS.txt para el camión de Zen, suministros, reservas y expendedoras.
+
+DEUDA DE SANGRE — ENCARGOS ADICIONALES (REVISADOS)
+
+CÓMO EMPEZAR
+Acércate a Zen, El Llaves o El Carnicero y pulsa E / RB. Elige la variante nueva o el encargo clásico.
+En el selector: ratón / Enter o A para aceptar; Esc / B para volver. El diario J / R3 permite elegir
+qué variante pedir y marcar al contacto. Hay un solo encargo activo y el cobro es presencial.
+
+ZEN: ÚLTIMA SALIDA ($3500)
+Su contacto abandona la ciudad. Tienes 3 minutos y 30 segundos desde el final de la conversación.
+1. Ve al depósito marcado y elimina a los seis guardias. El camión militar con la carga está dentro del almacén.
+2. Despejar la zona desbloquea el camión. Sube con F / Y: los bultos van sujetos en el cajón bajo la capota.
+3. Conduce al acceso norte del parque. Estaciona en el cajón pintado de la calle y detente.
+4. Baja con F / Y, camina hasta el contacto y entrega con E / RB. El camión debe seguir estacionado
+   en el cajón; puede estar a unos 14 metros del contacto. No se requiere meterlo al parque.
+5. Regresa con Zen para cobrar. Entregar detiene el reloj; no necesitas cobrar antes de cero.
+El contacto usa el modelo de gánster masculino, en lugar de una civil. Destruir el camión o dejar
+vencer el tiempo falla el encargo. Cambiar a otro vehículo no transporta la carga.
+El reloj avisa al quedar un minuto. Pausa, diario, armería y cinemáticas congelan el plazo.
+Guardar/cargar conserva tiempo, salud, ubicación y radio del camión. No reinicia el cronómetro.
+Las entregas a pie guardadas en la versión anterior migran a un camión conservando el plazo;
+si no cabe junto al jugador, estará en el almacén indicado. Las entregas ya hechas siguen hechas.
+
+EL LLAVES: SIN FOTO, CON PISTAS ($3200)
+Perdió la foto y recuerda dos cosas: color y carrocería. Ambas pistas permanecen en el HUD.
+1. Ve a la mansión indicada en el minimapa. Recoge las llaves de la casa: sirven para los tres autos.
+2. Compara los autos por su apariencia. No hay aros, flechas ni letreros sobre los candidatos.
+   Un señuelo comparte el color y otro la forma. Sólo uno cumple las dos pistas.
+   Acércate a cada auto para verlo; E / RB permite consultar su color y carrocería.
+3. Entra con F / Y, lleva tu elección al taller y detente para que El Llaves la compruebe.
+4. Si te equivocas, puedes regresar por otro sin perder el encargo. Acertar permite bajar y cobrar.
+No se añaden escenas de detección a este encargo. El minimapa conserva la orientación hasta el patio;
+la guía a las llaves y al taller se mantiene. No revela cuál de los tres autos es el correcto.
+Pistas, respuesta, descartes y estado de los autos se conservan al guardar. Reparar no cambia su color.
+Destruir un señuelo permite seguir; destruir el auto correcto falla. Un señuelo destruido no revive.
+
+EL CARNICERO: LA LISTA COMPLETA ($5000)
+El Cobrador, La Sombra y El Contador se reparten entre tres zonas distintas:
+- Refugio del norte.
+- Rancho La Herradura.
+- Escondite del camino del este.
+Hay un objetivo y dos escoltas por recinto. Puedes eliminarlos en cualquier orden; el marcador guía
+al blanco pendiente más cercano y el HUD indica la zona y el contador de bajas 0/3, 1/3, 2/3.
+Las bajas deben ser del jugador. Matar a todas las escoltas es opcional en esta variante.
+Al eliminar a los tres blancos, vuelve con El Carnicero para cobrar.
+La partida conserva zonas asignadas, salud y bajas; los muertos no reaparecen al cargar.
+Una lista guardada en el diseño anterior redistribuye los supervivientes conservando las bajas.
+
+CINEMÁTICAS AL SER DESCUBIERTO
+Zen: «¡Ese güey quiere nuestra droga! ¡Mátenlo!».
+Carnicero: «¡Ahí está un cabrón! ¡No lo dejen salir!».
+Un enemigo debe estar cerca y tener visión sin una pared de por medio. La escena sucede en el lugar
+real, con un plano del enemigo, contraplano del jugador y subtítulos. Aparece una vez por zona y ese
+registro se guarda. Dura aproximadamente 4 segundos; A / Espacio / E continúa, Esc / Menú omite.
+Durante la escena se pausa el mundo y el cronómetro, y se protege al jugador. Después se restablecen
+cámara, interfaz y controles, también si estabas conduciendo. El Llaves no tiene estas escenas.
+Los diálogos de alerta son subtítulos provisionales; no se inventaron archivos de voz del equipo.
+
+SALAS DE CONVERSACIÓN
+El Llaves: taller con auto del juego sobre elevador, portón, herramientas, banco, cajonera y neumáticos.
+Zen: sala urbana con sofá y cojines, alfombra, ladrillo, neón, tocadiscos, discos, mezclador y ventana.
+El Carnicero: trastienda industrial con azulejos, drenaje, mesa de acero, cámara fría, bultos y expedientes.
+La luz de los rostros se mantiene blanca; los colores temáticos se usan principalmente en el fondo.
+Las piezas estáticas se agrupan por material. Cada sala se construye al utilizarla y queda desactivada
+al cerrar la conversación. El mundo exterior no se dibuja detrás del decorado independiente.
+
+COMPATIBILIDAD
+Se conservan los tres encargos clásicos, sus guiones originales y todos los recursos de la entrega
+anterior. También los controles Xbox, manos libres, orden de armas, radio, clima y población a distancia.
+Los objetivos de misión siguen protegidos de la descarga ambiental y se liberan al finalizar o fallar.
+No se cambió el nombre interno del proyecto, para conservar la ubicación de las partidas guardadas.
+
+GUIONES Y PRUEBAS
+Los guiones nuevos están en misiones/encargos.gd, constante VARIANTS. El plazo de Zen es 210 segundos.
+La lógica adicional está en misiones/variantes.gd; las alertas en cinematicas/alerta.gd y los decorados
+en cinematicas/escenario.gd. Los campos de voz quedan disponibles para incorporar los audios del equipo.
+Las pruebas automáticas y sus resultados están en pruebas/resultado_revision_misiones.json.
+La revisión conjunta actual pasó 850 comprobaciones en Godot 4.7.2 sin ventana. No se midieron FPS ni se hizo una revisión visual en Windows.

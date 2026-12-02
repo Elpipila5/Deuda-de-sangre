@@ -1,0 +1,78 @@
+{
+  "version": "1.29",
+  "motor": "Godot 4.7.2",
+  "comprobaciones": 641,
+  "fallos": [],
+  "resultados": [
+    {
+      "informe": "pruebas/resultado_limpieza.json",
+      "comprobaciones": 47,
+      "fallos": []
+    },
+    {
+      "informe": "pruebas/resultado_fiesta.json",
+      "comprobaciones": 66,
+      "fallos": []
+    },
+    {
+      "informe": "pruebas/resultado_poblacion_audio.json",
+      "comprobaciones": 61,
+      "fallos": []
+    },
+    {
+      "informe": "pruebas/resultado_acto_tres.json",
+      "comprobaciones": 79,
+      "fallos": []
+    },
+    {
+      "informe": "pruebas/resultado_fiesta_sigilo_y_poses.json",
+      "comprobaciones": 37,
+      "fallos": []
+    },
+    {
+      "informe": "pruebas/resultado_introduccion.json",
+      "comprobaciones": 47,
+      "fallos": []
+    },
+    {
+      "informe": "pruebas/resultado_progresion_partidas.json",
+      "comprobaciones": 160,
+      "fallos": []
+    },
+    {
+      "informe": "pruebas/resultado_referencias_vehiculos.json",
+      "comprobaciones": 39,
+      "fallos": []
+    },
+    {
+      "informe": "pruebas/resultado_guia_misiones.json",
+      "comprobaciones": 38,
+      "fallos": []
+    },
+    {
+      "informe": "pruebas/resultado_redencion.json",
+      "comprobaciones": 67,
+      "fallos": []
+    }
+  ],
+  "enemigos_encargo": {
+    "rivales": 15,
+    "cabecilla": 1
+  },
+  "mariana": {
+    "misiones_cinematicas": 2,
+    "inicio": "Casa de Mariana",
+    "confesion": "Aceptada por Mariana",
+    "cierre": "Decisión de dejar a los Necios y marcharse juntos"
+  },
+  "compatibilidad": "Cinco espacios independientes, migración desde V1.28.4 sin reiniciar la fiesta ni los contadores",
+  "revision_visual": {
+    "capturas": 9,
+    "resolucion": "1280x720",
+    "renderizado": "OpenGL Compatibility, llvmpipe",
+    "encuadres": "Hablante visible, poses fijas, cita fuera del helipuerto"
+  },
+  "notas_del_motor": [
+    "El verificador de escenas anteriores todavía registra avisos de material_get_instance_shader_parameters al retirar modelos temporales; no hubo errores de GDScript ni fallos funcionales. Las nuevas escenas se comprobaron también mediante capturas OpenGL."
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "version": "V1.32",
+  "archivos_radio_retirados": [
+    "music/radio_boombap.ogg",
+    "music/radio_boombap.ogg.import",
+    "music/radio_fernanfloo.mp3",
+    "music/radio_fernanfloo.mp3.import",
+    "music/radio_gfunk.ogg",
+    "music/radio_gfunk.ogg.import",
+    "music/radio_lowrider.ogg",
+    "music/radio_lowrider.ogg.import",
+    "music/radio_syntek_diva.mp3",
+    "music/radio_syntek_diva.mp3.import",
+    "music/radio_trap.ogg",
+    "music/radio_trap.ogg.import",
+    "music/radio_videoplayback.mp3",
+    "music/radio_videoplayback.mp3.import"
+  ],
+  "limpieza_del_parche": "main.gd llama radio_library.gd al iniciar desde el editor; sólo elimina esta lista cerrada."
+}

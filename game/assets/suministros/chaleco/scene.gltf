@@ -1,0 +1,518 @@
+{
+  "accessors": [
+    {
+      "bufferView": 2,
+      "componentType": 5126,
+      "count": 1420,
+      "max": [
+        19.296825408935547,
+        18.717819213867188,
+        154.52716064453125
+      ],
+      "min": [
+        -19.354249954223633,
+        -15.993133544921875,
+        115.91744995117188
+      ],
+      "type": "VEC3"
+    },
+    {
+      "bufferView": 2,
+      "byteOffset": 17040,
+      "componentType": 5126,
+      "count": 1420,
+      "max": [
+        0.9999790191650391,
+        0.9999779462814331,
+        0.9995338916778564
+      ],
+      "min": [
+        -0.999975323677063,
+        -0.9999998211860657,
+        -0.9975506663322449
+      ],
+      "type": "VEC3"
+    },
+    {
+      "bufferView": 3,
+      "componentType": 5126,
+      "count": 1420,
+      "max": [
+        0.9999997019767761,
+        0.9996179342269897,
+        0.9999833703041077,
+        1.0
+      ],
+      "min": [
+        -0.9999966025352478,
+        -0.9999298453330994,
+        -0.9999784231185913,
+        1.0
+      ],
+      "type": "VEC4"
+    },
+    {
+      "bufferView": 1,
+      "componentType": 5126,
+      "count": 1420,
+      "max": [
+        0.9889525175094604,
+        0.9801214933395386
+      ],
+      "min": [
+        0.014585375785827637,
+        0.007290655747056007
+      ],
+      "type": "VEC2"
+    },
+    {
+      "bufferView": 0,
+      "componentType": 5125,
+      "count": 7260,
+      "type": "SCALAR"
+    },
+    {
+      "bufferView": 2,
+      "byteOffset": 34080,
+      "componentType": 5126,
+      "count": 2389,
+      "max": [
+        8.526171684265137,
+        8.436748504638672,
+        5.63123893737793
+      ],
+      "min": [
+        -10.485601425170898,
+        -0.8038942813873291,
+        -2.315265655517578
+      ],
+      "type": "VEC3"
+    },
+    {
+      "bufferView": 2,
+      "byteOffset": 62748,
+      "componentType": 5126,
+      "count": 2389,
+      "max": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "min": [
+        -1.0,
+        -1.0,
+        -1.0
+      ],
+      "type": "VEC3"
+    },
+    {
+      "bufferView": 3,
+      "byteOffset": 22720,
+      "componentType": 5126,
+      "count": 2389,
+      "max": [
+        0.9999997019767761,
+        0.9999886751174927,
+        0.9957915544509888,
+        1.0
+      ],
+      "min": [
+        -0.9999983906745911,
+        -0.9999820590019226,
+        -0.999670684337616,
+        -1.0
+      ],
+      "type": "VEC4"
+    },
+    {
+      "bufferView": 1,
+      "byteOffset": 11360,
+      "componentType": 5126,
+      "count": 2389,
+      "max": [
+        0.989950954914093,
+        0.9983801245689392
+      ],
+      "min": [
+        0.010173240676522255,
+        0.009711306542158127
+      ],
+      "type": "VEC2"
+    },
+    {
+      "bufferView": 0,
+      "byteOffset": 29040,
+      "componentType": 5125,
+      "count": 9012,
+      "type": "SCALAR"
+    }
+  ],
+  "asset": {
+    "extras": {
+      "author": "DanlyVostok (https://sketchfab.com/1799danly)",
+      "license": "CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)",
+      "source": "https://sketchfab.com/3d-models/low-poly-game-ready-armor-vest-90c084b9a56441b1afcfa9293b6fe4af",
+      "title": "Low Poly Game Ready Armor Vest"
+    },
+    "generator": "Sketchfab-16.59.0",
+    "version": "2.0"
+  },
+  "bufferViews": [
+    {
+      "buffer": 0,
+      "byteLength": 65088,
+      "name": "floatBufferViews",
+      "target": 34963
+    },
+    {
+      "buffer": 0,
+      "byteLength": 30472,
+      "byteOffset": 65088,
+      "byteStride": 8,
+      "name": "floatBufferViews",
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteLength": 91416,
+      "byteOffset": 95560,
+      "byteStride": 12,
+      "name": "floatBufferViews",
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteLength": 60944,
+      "byteOffset": 186976,
+      "byteStride": 16,
+      "name": "floatBufferViews",
+      "target": 34962
+    }
+  ],
+  "buffers": [
+    {
+      "byteLength": 247920,
+      "uri": "scene.bin"
+    }
+  ],
+  "extensionsRequired": [
+    "KHR_materials_pbrSpecularGlossiness"
+  ],
+  "extensionsUsed": [
+    "KHR_materials_pbrSpecularGlossiness"
+  ],
+  "images": [
+    {
+      "uri": "textures/Material_34_diffuse.jpeg"
+    },
+    {
+      "uri": "textures/Material_34_specularGlossiness.png"
+    },
+    {
+      "uri": "textures/Material_34_normal.png"
+    },
+    {
+      "uri": "textures/Material_34_occlusion.png"
+    },
+    {
+      "uri": "textures/Material_35_diffuse.jpeg"
+    },
+    {
+      "uri": "textures/Material_35_specularGlossiness.png"
+    },
+    {
+      "uri": "textures/Material_35_normal.png"
+    },
+    {
+      "uri": "textures/Material_35_occlusion.png"
+    }
+  ],
+  "materials": [
+    {
+      "doubleSided": true,
+      "extensions": {
+        "KHR_materials_pbrSpecularGlossiness": {
+          "diffuseFactor": [
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ],
+          "diffuseTexture": {
+            "index": 0
+          },
+          "glossinessFactor": 1.0,
+          "specularFactor": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "specularGlossinessTexture": {
+            "index": 1
+          }
+        }
+      },
+      "name": "Material_34",
+      "normalTexture": {
+        "index": 2
+      },
+      "occlusionTexture": {
+        "index": 3
+      }
+    },
+    {
+      "doubleSided": true,
+      "extensions": {
+        "KHR_materials_pbrSpecularGlossiness": {
+          "diffuseFactor": [
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ],
+          "diffuseTexture": {
+            "index": 4
+          },
+          "glossinessFactor": 1.0,
+          "specularFactor": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "specularGlossinessTexture": {
+            "index": 5
+          }
+        }
+      },
+      "name": "Material_35",
+      "normalTexture": {
+        "index": 6
+      },
+      "occlusionTexture": {
+        "index": 7
+      }
+    }
+  ],
+  "meshes": [
+    {
+      "name": "Plate Low Poly_Material #34_0",
+      "primitives": [
+        {
+          "attributes": {
+            "NORMAL": 1,
+            "POSITION": 0,
+            "TANGENT": 2,
+            "TEXCOORD_0": 3
+          },
+          "indices": 4,
+          "material": 0,
+          "mode": 4
+        }
+      ]
+    },
+    {
+      "name": "Podsumki_Material #35_0",
+      "primitives": [
+        {
+          "attributes": {
+            "NORMAL": 6,
+            "POSITION": 5,
+            "TANGENT": 7,
+            "TEXCOORD_0": 8
+          },
+          "indices": 9,
+          "material": 1,
+          "mode": 4
+        }
+      ]
+    }
+  ],
+  "nodes": [
+    {
+      "children": [
+        1
+      ],
+      "matrix": [
+        1.4321720600128174,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        3.1800607925021426e-16,
+        -1.4321720600128174,
+        0.0,
+        0.0,
+        1.4321720600128174,
+        3.1800607925021426e-16,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "name": "Sketchfab_model"
+    },
+    {
+      "children": [
+        2
+      ],
+      "matrix": [
+        0.02539999969303608,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.02539999969303608,
+        0.0,
+        0.0,
+        -0.02539999969303608,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "name": "Plate carrier 1221.fbx"
+    },
+    {
+      "children": [
+        3,
+        6
+      ],
+      "name": "RootNode"
+    },
+    {
+      "children": [
+        4
+      ],
+      "matrix": [
+        0.395577996969223,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        8.783596005406636e-17,
+        -0.395577996969223,
+        0.0,
+        0.0,
+        0.395577996969223,
+        8.783596005406636e-17,
+        0.0,
+        -0.010662078857421875,
+        52.487361907958984,
+        -0.19895410537719727,
+        1.0
+      ],
+      "name": "Plate Low Poly"
+    },
+    {
+      "children": [
+        5
+      ],
+      "matrix": [
+        1.0,
+        0.0,
+        -0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        -0.032135009765625,
+        -1.0834197998046875,
+        -133.30499267578125,
+        1.0
+      ],
+      "name": "Object_4"
+    },
+    {
+      "mesh": 0,
+      "name": "Plate Low Poly_Material #34_0"
+    },
+    {
+      "children": [
+        7
+      ],
+      "matrix": [
+        0.9995067572567178,
+        0.0314044277344835,
+        -6.41625292611206e-05,
+        0.0,
+        -6.41941924485051e-05,
+        0.0,
+        -0.999999997939553,
+        0.0,
+        -0.03140442766977634,
+        0.9995067593161487,
+        2.015981877656614e-06,
+        0.0,
+        1.093029499053955,
+        46.92716598510742,
+        7.690319538116455,
+        1.0
+      ],
+      "name": "Podsumki"
+    },
+    {
+      "mesh": 1,
+      "name": "Podsumki_Material #35_0"
+    }
+  ],
+  "samplers": [
+    {
+      "magFilter": 9729,
+      "minFilter": 9987,
+      "wrapS": 10497,
+      "wrapT": 10497
+    }
+  ],
+  "scene": 0,
+  "scenes": [
+    {
+      "name": "Sketchfab_Scene",
+      "nodes": [
+        0
+      ]
+    }
+  ],
+  "textures": [
+    {
+      "sampler": 0,
+      "source": 0
+    },
+    {
+      "sampler": 0,
+      "source": 1
+    },
+    {
+      "sampler": 0,
+      "source": 2
+    },
+    {
+      "sampler": 0,
+      "source": 3
+    },
+    {
+      "sampler": 0,
+      "source": 4
+    },
+    {
+      "sampler": 0,
+      "source": 5
+    },
+    {
+      "sampler": 0,
+      "source": 6
+    },
+    {
+      "sampler": 0,
+      "source": 7
+    }
+  ]
+}

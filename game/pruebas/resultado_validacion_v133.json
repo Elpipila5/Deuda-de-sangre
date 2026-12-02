@@ -1,0 +1,94 @@
+{
+  "version": "V1.33",
+  "fecha_utc": "2026-12-02T20:53:59.368031+00:00",
+  "motor": "Godot 4.7.2-stable (official)",
+  "comprobaciones": 461,
+  "fallos": [],
+  "informes_ejecutados": {
+    "voces_introduccion": {
+      "informe": "resultado_voces_introduccion.json",
+      "comprobaciones": 84,
+      "fallos": []
+    },
+    "voces_fiesta_mudanza": {
+      "informe": "resultado_voces_fiesta_mudanza.json",
+      "comprobaciones": 33,
+      "fallos": []
+    },
+    "introduccion": {
+      "informe": "resultado_introduccion.json",
+      "comprobaciones": 47,
+      "fallos": []
+    },
+    "fiesta_sigilo_y_poses": {
+      "informe": "resultado_fiesta_sigilo_y_poses.json",
+      "comprobaciones": 37,
+      "fallos": []
+    },
+    "acto_tres": {
+      "informe": "resultado_acto_tres.json",
+      "comprobaciones": 79,
+      "fallos": []
+    },
+    "redencion": {
+      "informe": "resultado_redencion.json",
+      "comprobaciones": 69,
+      "fallos": []
+    },
+    "desenlace": {
+      "informe": "resultado_desenlace.json",
+      "comprobaciones": 60,
+      "fallos": []
+    },
+    "radio_y_escena_conjunta": {
+      "informe": "resultado_radio_y_escena_conjunta.json",
+      "comprobaciones": 24,
+      "fallos": []
+    },
+    "estabilidad_sesion": {
+      "informe": "resultado_estabilidad_sesion.json",
+      "comprobaciones": 28,
+      "fallos": []
+    }
+  },
+  "grabaciones": {
+    "total": 41,
+    "escenas": {
+      "fiesta_preparativos": 11,
+      "inicio_auto": 4,
+      "inicio_cena": 7,
+      "inicio_conocido": 8,
+      "inicio_turno": 1,
+      "mudanza_inicio": 10
+    },
+    "m4a_convertidos": 25,
+    "mp3_sin_recodificar": 16,
+    "duracion_segundos": 178.62169,
+    "ultimo_audio_mudanza": "mudanza_inicio_010_moises.mp3",
+    "hashes_verificados": true
+  },
+  "comportamiento": [
+    "Una grabación por intervención, con subtítulos y avance manual",
+    "La música y la radio bajan durante cada voz y recuperan el volumen al terminar",
+    "Avanzar, cancelar u omitir corta la voz anterior",
+    "Cambiar o cargar partida no deja voces pendientes",
+    "Los encargos normales, intermedios y posteriores conservan solamente texto"
+  ],
+  "conservacion": {
+    "archivos_originales_sin_cambios": 766,
+    "project_godot_identico": true,
+    "modelos_texturas_musica_y_radio_identicos": true,
+    "guardados": "Se conserva el identificador del proyecto y sus cinco espacios; una introducción completada no se repite al continuar"
+  },
+  "compilacion_editor": "Importación y registro completados sin errores de GDScript",
+  "avisos_anteriores_del_motor": {
+    "mensaje": "Parameter material is null al retirar actores con el renderizador Dummy",
+    "ocurrencias": {
+      "qa_voces_historia.log": 1,
+      "qa_acto_tres.log": 6,
+      "qa_desenlace.log": 5
+    },
+    "contexto": "Aviso del renderizador observado en las versiones anteriores, sin error de script ni fallo funcional en estas pruebas"
+  },
+  "limites": "Pruebas automatizadas en Linux con controlador de audio Dummy. No sustituye escuchar la mezcla en el dispositivo del jugador ni una sesión prolongada en Windows."
+}

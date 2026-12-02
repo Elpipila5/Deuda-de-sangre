@@ -1,0 +1,66 @@
+CONTROLES XBOX — DEUDA DE SANGRE
+
+A PIE
+Stick izquierdo: moverse.
+Stick derecho: camara.
+A: saltar; durante una caida, abrir el paracaidas.
+L3 (pulsar el joystick izquierdo): activar/desactivar carrera mientras te mueves.
+La carrera se cancela al soltar el stick, retroceder, apuntar, abrir la rueda o pausar.
+RT: disparar. LT: apuntar.
+X: recargar. Y: interactuar, entrar al vehiculo, guardar o abrir la armeria.
+LB (mantener): abrir rueda de armas. Elegir con stick derecho y soltar LB para equipar.
+Cruceta izquierda/derecha: cambiar al arma anterior/siguiente del inventario.
+Cruceta abajo: guardar el arma / manos libres.
+RB: hablar con contactos, recoger objetos de encargo o asaltar peatones.
+R3 (pulsar joystick derecho): abrir/cerrar el diario de encargos.
+View: mostrar/ocultar ayuda. Menu: pausa.
+
+COCHE
+RT: acelerar. LT: frenar / marcha atras.
+Stick izquierdo: direccion. Stick derecho: mirar alrededor.
+RB: freno de mano. Y: entrar/salir.
+Cruceta abajo: radio encendida/apagada.
+Cruceta derecha/izquierda: siguiente/anterior emisora.
+R3: diario. View: ayuda. Menu: pausa.
+
+HELICOPTERO
+Stick izquierdo: inclinar adelante/atras y girar. Stick derecho: camara.
+RT: subir. LT: bajar altura. Los gatillos permiten graduar la altura.
+RB: ametralladora. LB: cohete guiado.
+Y: bajar en tierra o saltar; A abre el paracaidas despues del salto.
+Cruceta abajo: encender/apagar radio. Derecha/izquierda: cambiar emisora.
+Los gatillos de altura no disparan armas del helicoptero.
+
+MENUS, DIARIO Y ARMERIA
+Cruceta o stick izquierdo: navegar.
+A: aceptar, comprar o equipar. B: volver/cerrar.
+X en armeria: comprar municion.
+Menu: pausar o volver desde la pausa.
+
+CONVERSACIONES
+A: revelar el texto y continuar a la siguiente linea.
+Menu: omitir escena. Se conserva la proteccion para no saltar/disparar al cerrar un dialogo.
+Las conversaciones generales con elecciones conservan X/Y/B para las opciones 1/2/3.
+
+TECLADO
+Se conservan las teclas: WASD, raton, Shift, Espacio, clic izquierdo/derecho, R, F, E, J, Tab,
+1-8, 0, G, T, H y Esc. Shift sigue funcionando al mantenerlo, sin activar un interruptor de carrera.
+
+AYUDA
+Opciones > Controles muestra el esquema actualizado y una seccion de menus/dialogos.
+Los indicadores de misiones, conversaciones y HUD usan los botones correspondientes al dispositivo.
+Las flechas de la cruceta distinguen izquierda, derecha y abajo.
+Las asignaciones admiten cualquier identificador de mando y no se duplican al recargar el juego.
+
+VERIFICACION
+342 comprobaciones correctas: 83 nuevas de mando y 259 de regresion de las funciones anteriores.
+Godot 4.6.3 sin ventana, con eventos InputEventJoypadButton/InputEventJoypadMotion simulados.
+Se comprueban las acciones, salto, carrera, paracaidas, conduccion, altura del helicoptero,
+rueda de armas, radio, compras con A/X/B, navegacion del diario, dialogos y pausa.
+El entorno sin ventana no captura el raton: en los disparos se verifica la accion de entrada;
+las pruebas de armas previas comprueban por separado el cohete, su fijacion y seguimiento.
+No se ha probado un mando fisico ni la sensacion de uso en Windows.
+
+Desde la carpeta del proyecto:
+godot --headless --path . --script res://pruebas/verificar_mando.gd
+Para aislar configuracion de pruebas en Linux, usar un XDG_DATA_HOME temporal.

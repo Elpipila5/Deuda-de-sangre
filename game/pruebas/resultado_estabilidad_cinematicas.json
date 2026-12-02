@@ -1,0 +1,39 @@
+{
+	"comprobaciones": 26,
+	"fallos": [],
+	"mediciones": {
+		"familia/alejandro.glb": {
+			"desplazamiento_cuerpo_m": 0.0,
+			"oscilacion_pies_m": 0.0
+		},
+		"familia/armando.glb": {
+			"desplazamiento_cuerpo_m": 0.0,
+			"oscilacion_pies_m": 0.0
+		},
+		"familia/luis.glb": {
+			"desplazamiento_cuerpo_m": 0.0,
+			"oscilacion_pies_m": 0.0
+		},
+		"familia/natalia.glb": {
+			"desplazamiento_cuerpo_m": 0.0,
+			"oscilacion_pies_m": 0.0
+		},
+		"fiesta/ernesto.glb": {
+			"desplazamiento_cuerpo_m": 0.0,
+			"oscilacion_pies_m": 0.0
+		},
+		"fiesta/mariana.glb": {
+			"desplazamiento_cuerpo_m": 0.0,
+			"oscilacion_pies_m": 0.0
+		},
+		"fiesta/moises.glb": {
+			"desplazamiento_cuerpo_m": 0.0,
+			"oscilacion_pies_m": 0.0
+		},
+		"nuevos/carnicero.glb": {
+			"desplazamiento_cuerpo_m": 0.0,
+			"oscilacion_pies_m": 0.0
+		}
+	},
+	"motor": "4.7.2-stable (official)"
+}

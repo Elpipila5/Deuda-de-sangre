@@ -1,0 +1,8 @@
+{
+	"comprobaciones": 47,
+	"dinero_segundos": 20,
+	"fallos": [],
+	"metodo": "recolección, explosión, entrada y salida del jugador, pausa, streaming, retorno y fotogramas reales",
+	"motor": "4.7.2-stable (official)",
+	"vehiculos_segundos": 60
+}

@@ -1,0 +1,10 @@
+{
+  "archivo_git": "https://github.com/Elpipila5/Deuda-de-sangre/blob/main/game/assets/characters/models/tornillo.obj",
+  "sha_git": "acb59ca00f5be50c6560e241d42534c1204219e4",
+  "modelo_jugable": "characters/tornillo.glb",
+  "nombre_malla": "Meshy_AI_The_Watchful_Sentinel_20261022_texture",
+  "caras_obj": 15748,
+  "caras_glb": 15747,
+  "caras_uv_coincidentes": 15261,
+  "fraccion_uv_coincidente": 0.9690754381508763
+}

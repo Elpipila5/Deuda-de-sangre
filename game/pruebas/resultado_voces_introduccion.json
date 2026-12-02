@@ -1,0 +1,17 @@
+{
+	"audios_en_intro": 20,
+	"audios_validados": 41,
+	"comprobaciones": 84,
+	"control": "avance manual, omisión por teclado y mando, cancelación y carga",
+	"escenas": [
+		"turno",
+		"cena",
+		"conocido",
+		"auto"
+	],
+	"fallos": [],
+	"m4a_convertidos": 25,
+	"motor": "4.7.2-stable (official)",
+	"mp3_conservados": 16,
+	"musica_durante_voz": 0.22
+}
